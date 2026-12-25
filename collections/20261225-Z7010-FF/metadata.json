@@ -1,0 +1,183 @@
+{
+  "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+  "slot_indices": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "repeats": 5,
+  "designs": {
+    "ff_24_40": {
+      "bitstream_sha256": "b4f7c0ce3b65d2f48e0a2de6382df4e45d2dbf3a743b411770a8f71621e633cd",
+      "raw_sha256": "4738a88afbed07b90a478931463311ed1a625adf60c0deca0e778c291d411abd",
+      "started_utc": "2020-12-04T12:50:42Z",
+      "finished_utc": "2020-12-04T12:50:48Z",
+      "hardware_id": "0x1402008",
+      "timing_register": "0x20200810",
+      "hardware_measurements": 5120,
+      "xadc_before": {
+        "die_temp_c": 54.384,
+        "vccint_v": 0.9917,
+        "vccaux_v": 1.7893,
+        "vccbram_v": 0.9924,
+        "vccpint_v": 0.9902,
+        "vccpaux_v": 1.79,
+        "vccoddr_v": 1.3367
+      },
+      "xadc_after": {
+        "die_temp_c": 54.7531,
+        "vccint_v": 0.9924,
+        "vccaux_v": 1.79,
+        "vccbram_v": 0.9924,
+        "vccpint_v": 0.991,
+        "vccpaux_v": 1.7893,
+        "vccoddr_v": 1.3359
+      },
+      "file": "ff_24_40.npy",
+      "tap_stage_zero_based": 24,
+      "driven_stage_zero_based": 40
+    },
+    "ff_8_12": {
+      "bitstream_sha256": "74906ec04da09a63c229b61d9b2addd6bcd4ab428a82914fed1bb978781933da",
+      "raw_sha256": "87db947c73f01ebece7ae6646daba1ba6755041ee788d319215ef269701e15d3",
+      "started_utc": "2020-12-04T12:50:48Z",
+      "finished_utc": "2020-12-04T12:50:54Z",
+      "hardware_id": "0x1402008",
+      "timing_register": "0x20200810",
+      "hardware_measurements": 5120,
+      "xadc_before": {
+        "die_temp_c": 54.261,
+        "vccint_v": 0.9924,
+        "vccaux_v": 1.79,
+        "vccbram_v": 0.9924,
+        "vccpint_v": 0.9895,
+        "vccpaux_v": 1.7893,
+        "vccoddr_v": 1.3359
+      },
+      "xadc_after": {
+        "die_temp_c": 54.7531,
+        "vccint_v": 0.9932,
+        "vccaux_v": 1.79,
+        "vccbram_v": 0.9932,
+        "vccpint_v": 0.9902,
+        "vccpaux_v": 1.7893,
+        "vccoddr_v": 1.3359
+      },
+      "file": "ff_8_12.npy",
+      "tap_stage_zero_based": 8,
+      "driven_stage_zero_based": 12
+    },
+    "ff_4_8": {
+      "bitstream_sha256": "2d47c4803f97a3aee2a5feb5c28e4ec5f8435e1ddce45975ff7024d7665e20dd",
+      "raw_sha256": "2293276643b843d8d7aa12357c50b395121cdd4a17e3eafcba79f21e2afbec43",
+      "started_utc": "2020-12-04T12:50:54Z",
+      "finished_utc": "2020-12-04T12:51:00Z",
+      "hardware_id": "0x1402008",
+      "timing_register": "0x20200810",
+      "hardware_measurements": 5120,
+      "xadc_before": {
+        "die_temp_c": 54.5071,
+        "vccint_v": 0.9932,
+        "vccaux_v": 1.7908,
+        "vccbram_v": 0.9924,
+        "vccpint_v": 0.9902,
+        "vccpaux_v": 1.7893,
+        "vccoddr_v": 1.3359
+      },
+      "xadc_after": {
+        "die_temp_c": 54.8762,
+        "vccint_v": 0.9924,
+        "vccaux_v": 1.7908,
+        "vccbram_v": 0.9924,
+        "vccpint_v": 0.9902,
+        "vccpaux_v": 1.7893,
+        "vccoddr_v": 1.3359
+      },
+      "file": "ff_4_8.npy",
+      "tap_stage_zero_based": 4,
+      "driven_stage_zero_based": 8
+    }
+  },
+  "original_image_restored": true,
+  "original_bitstream_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+  "purpose": "Same-boot repeatability and within-chip uniqueness",
+  "board_id": "Z7010",
+  "board": "Zybo Z7-10",
+  "part": "xc7z010clg400-1",
+  "physical_board_count": 1,
+  "challenges": {
+    "file": "challenges.npy",
+    "axes": [
+      "challenge",
+      "bit"
+    ],
+    "shape": [
+      1024,
+      64
+    ],
+    "bit_order": "LSB first",
+    "source": "../20261225-Z7010/challenges.npy"
+  },
+  "responses": {
+    "axes": [
+      "repeat",
+      "challenge",
+      "placement"
+    ],
+    "shape": [
+      5,
+      1024,
+      8
+    ],
+    "dtype": "int8",
+    "repeat_order": "Consecutive repeats for each challenge",
+    "placements": [
+      {
+        "slot": 0,
+        "xl": 2,
+        "r0": 2
+      },
+      {
+        "slot": 4,
+        "xl": 2,
+        "r0": 13
+      },
+      {
+        "slot": 8,
+        "xl": 2,
+        "r0": 27
+      },
+      {
+        "slot": 12,
+        "xl": 2,
+        "r0": 38
+      },
+      {
+        "slot": 16,
+        "xl": 2,
+        "r0": 52
+      },
+      {
+        "slot": 20,
+        "xl": 2,
+        "r0": 63
+      },
+      {
+        "slot": 24,
+        "xl": 2,
+        "r0": 79
+      },
+      {
+        "slot": 28,
+        "xl": 2,
+        "r0": 90
+      }
+    ]
+  },
+  "collector_sha256": "388bfc52183657a8705c531bfbf8a18720246e2f6f4127c8f0da60f62a265927"
+}
