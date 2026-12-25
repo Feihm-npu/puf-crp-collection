@@ -3,7 +3,7 @@
 
 import argparse
 import csv
-from datetime import datetime
+from datetime import datetime, timezone
 import hashlib
 from itertools import combinations
 import json
@@ -51,6 +51,21 @@ def telemetry(device):
         return xrt_report(device, "thermal", "electrical")
     except (RuntimeError, OSError, ValueError, subprocess.SubprocessError) as error:
         return {"error": str(error), "time": timestamp()}
+
+
+def warmup_observation(path, device):
+    report = json.loads(path.read_text(encoding="utf-8"))
+    if len(report["devices"]) != 1 or report["devices"][0]["device_id"] != device:
+        raise RuntimeError("warmup observation refers to a different U200")
+    if not any(sensor["location_id"] == "fpga0" and sensor["is_present"] == "true"
+               for sensor in report["devices"][0]["thermals"]):
+        raise RuntimeError("warmup observation has no FPGA temperature reading")
+    observed = datetime.strptime(report["schema_version"]["creation_date"],
+                                 "%a %b %d %H:%M:%S %Y GMT").replace(tzinfo=timezone.utc)
+    elapsed = (datetime.now(timezone.utc) - observed).total_seconds()
+    if elapsed < 0:
+        raise RuntimeError("warmup observation is dated in the future")
+    return elapsed
 
 
 def route_signature(route):
@@ -152,6 +167,8 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--device", default="0000:44:00.1")
     parser.add_argument("--preflight-only", action="store_true")
+    parser.add_argument("--warmup-report", type=Path,
+                        help="earlier XRT thermal JSON for the same continuously powered card")
     args = parser.parse_args()
     host = args.host.resolve(strict=True)
     image = args.image.resolve(strict=True)
@@ -163,6 +180,10 @@ def main():
         host_sha256 = hashlib.file_digest(stream, "sha256").hexdigest()
     args.out.mkdir(parents=True)
     shutil.copyfile(routes, args.out / "placement_routes.tsv")
+    warmup_start = None
+    if args.warmup_report:
+        warmup_start = time.monotonic() - warmup_observation(args.warmup_report, args.device)
+        shutil.copyfile(args.warmup_report, args.out / "warmup_telemetry.json")
 
     initial = xrt_report(args.device, "dynamic-regions", "platform")
     if initial["dynamic_regions"]:
@@ -179,7 +200,8 @@ def main():
     preflight = {}
     try:
         subprocess.run([host, image, args.device, "load"], check=True, timeout=120)
-        warmup_start = time.monotonic()
+        if warmup_start is None:
+            warmup_start = time.monotonic()
         status["stage"] = "preflight"
         write_json(status_file, status)
         for design in ("apuf", "ffpuf"):
@@ -206,6 +228,7 @@ def main():
                     "image_sha256": image_sha256, "host_sha256": host_sha256,
                     "start_time": start_time, "end_time": end_time,
                     "warmup_seconds": int(time.monotonic() - warmup_start),
+                    "warmup_basis": "earlier_board_telemetry" if args.warmup_report else "image_load",
                     "ambient_temperature_c": None, "telemetry_before": first, "telemetry_after": last,
                     "routing": routing, "classification": "hardware_pilot",
                     "preflight_accepted": preflight[design]["accepted"],

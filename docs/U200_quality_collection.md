@@ -59,7 +59,7 @@
 make -C hardware/u200_quality test all
 ```
 
-然后以生成的镜像和同一次构建的 `puf_placement_routes.tsv` 运行。程序先检查目标板和活动上下文，再加载临时加速镜像，执行两组预检和两组实测。正式采集距加载至少 10 分钟。加上 `--preflight-only` 可只运行两组 32 挑战的实板预检。
+然后以生成的镜像和同一次构建的 `puf_placement_routes.tsv` 运行。程序先检查目标板和活动上下文，再加载临时加速镜像，执行两组预检和两组实测。预热默认从镜像加载后起算。同一块板在构建期间持续通电时，可用 `--warmup-report` 提供较早的 XRT 温度 JSON，从该记录起算并随批次保留。加上 `--preflight-only` 可只运行两组 32 挑战的实板预检。
 
 ```sh
 build=hardware/u200_quality/build
