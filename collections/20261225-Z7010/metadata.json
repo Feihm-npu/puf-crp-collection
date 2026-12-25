@@ -1,0 +1,132 @@
+{
+  "purpose": "Same-boot repeatability and within-chip uniqueness",
+  "started_utc": "2026-12-25T03:37:16+00:00",
+  "finished_utc": "2026-12-25T03:37:21+00:00",
+  "board_id": "Z7010",
+  "board": "Zybo Z7-10",
+  "part": "xc7z010clg400-1",
+  "physical_board_count": 1,
+  "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+  "power_cycles_during_capture": 0,
+  "firmware_version": "pynq-ps-apuf64-multifamily-1.2-apuf-xor-ff",
+  "configured_bitstream_file": "system_wrapper_apuf_ff_20260917.bit",
+  "configured_files_sha256": {
+    "system_wrapper_apuf_ff_20260917.bit": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+    "puf_server_apuf_ff_20260917.py": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5"
+  },
+  "configuration_provenance": "Running server arguments, matching on-disk hashes and operating FPGA Manager state",
+  "xadc_before": {
+    "die_temperature_C": 54.753143310380004,
+    "vccint_mV": 993.1640625
+  },
+  "xadc_after": {
+    "die_temperature_C": 54.999224853348004,
+    "vccint_mV": 993.1640625
+  },
+  "configuration": {
+    "protocol": "PUF-COLP v1",
+    "instance_id": 0,
+    "protocol_seed": 20260917
+  },
+  "challenges": {
+    "file": "challenges.npy",
+    "axes": [
+      "challenge",
+      "bit"
+    ],
+    "count": 1024,
+    "width": 64,
+    "bit_order": "LSB first",
+    "generator": "NumPy PCG64",
+    "seed": 20261225,
+    "numpy_version": "2.5.0"
+  },
+  "responses": {
+    "axes": [
+      "repeat",
+      "challenge",
+      "lane"
+    ],
+    "repeats": 5,
+    "lanes_per_bank": 4,
+    "dtype": "int8",
+    "lane_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "banks": {
+      "apuf_lanes.npy": {
+        "design": "64-stage APUF"
+      },
+      "ff_lanes.npy": {
+        "design": "64-stage feed-forward APUF",
+        "tap_stage_zero_based": 15,
+        "driven_stage_zero_based": 32
+      }
+    }
+  },
+  "reads": [
+    {
+      "file": "apuf_lanes.npy",
+      "repeat_index": 0,
+      "started_utc": "2026-12-25T03:37:18+00:00",
+      "duration_s": 0.132485
+    },
+    {
+      "file": "ff_lanes.npy",
+      "repeat_index": 0,
+      "started_utc": "2026-12-25T03:37:18+00:00",
+      "duration_s": 0.129059
+    },
+    {
+      "file": "apuf_lanes.npy",
+      "repeat_index": 1,
+      "started_utc": "2026-12-25T03:37:18+00:00",
+      "duration_s": 0.130844
+    },
+    {
+      "file": "ff_lanes.npy",
+      "repeat_index": 1,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.12111
+    },
+    {
+      "file": "apuf_lanes.npy",
+      "repeat_index": 2,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.148395
+    },
+    {
+      "file": "ff_lanes.npy",
+      "repeat_index": 2,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.126558
+    },
+    {
+      "file": "apuf_lanes.npy",
+      "repeat_index": 3,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.118824
+    },
+    {
+      "file": "ff_lanes.npy",
+      "repeat_index": 3,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.120222
+    },
+    {
+      "file": "apuf_lanes.npy",
+      "repeat_index": 4,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.119134
+    },
+    {
+      "file": "ff_lanes.npy",
+      "repeat_index": 4,
+      "started_utc": "2026-12-25T03:37:19+00:00",
+      "duration_s": 0.120738
+    }
+  ]
+}
