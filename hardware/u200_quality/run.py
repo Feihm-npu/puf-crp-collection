@@ -100,10 +100,14 @@ def audit_routes(path):
                             (63, "upper"), (63, "lower")}
     signatures = [{key: route_signature(footprint[key]["route"]) for key in race_nets}
                   for footprint in footprints]
-    matched = all(signature == signatures[0] and None not in signature.values()
-                  for signature in signatures)
+    complete = {tuple(sorted(signature.items())) for signature in signatures
+                if None not in signature.values()}
+    comparable = sum(None not in signature.values() for signature in signatures)
+    comparison = ("matched" if len(complete) == 1 else "different") if comparable == POSITIONS else "unavailable"
     return {
-        "interstage_pip_comparison": "matched" if matched else "different_or_unavailable",
+        "interstage_pip_comparison": comparison,
+        "positions_with_complete_routes": comparable,
+        "distinct_interstage_routes": len(complete),
         "positions": [
             {"placement_id": f"U200-P{p:02}", "first_stage_site": footprint[0, "upper"]["loc"],
              "last_stage_site": footprint[63, "upper"]["loc"]}
