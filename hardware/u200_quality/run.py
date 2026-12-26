@@ -132,10 +132,13 @@ def check_counts(sample):
 
 
 def read_counts(host, image, device, action):
+    started = time.monotonic_ns()
     response = subprocess.run([host, image, device, action], text=True, stdout=subprocess.PIPE,
                               check=True, timeout=45)
+    elapsed_us = (time.monotonic_ns() - started) // 1000
     sample = json.loads(response.stdout)
     check_counts(sample)
+    sample["host_elapsed_us"] = elapsed_us
     return sample
 
 
@@ -158,7 +161,7 @@ def write_capture(directory, design, sample, metadata):
         if design == "ffpuf" else None,
         "status": "complete" if accepted == sample["planned"] else "partial",
         "majority_ones_by_position": dict(zip(ids, (counts[1] for counts in sample["placements"]))),
-        **{key: sample[key] for key in ("planned", "accepted", "skipped", "elapsed_us")},
+        **{key: sample[key] for key in ("planned", "accepted", "skipped", "elapsed_us", "host_elapsed_us")},
         "uncompleted": 0, "signal_check_failures": sample["failed_pulses"],
     })
 
@@ -171,6 +174,8 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--device", default="0000:44:00.1")
     parser.add_argument("--preflight-only", action="store_true")
+    parser.add_argument("--reuse-loaded-image", action="store_true",
+                        help="use the matching xclbin already on an idle U200")
     parser.add_argument("--warmup-report", type=Path,
                         help="earlier XRT thermal JSON for the same continuously powered card")
     args = parser.parse_args()
@@ -189,21 +194,32 @@ def main():
         warmup_start = time.monotonic() - warmup_observation(args.warmup_report, args.device)
         shutil.copyfile(args.warmup_report, args.out / "warmup_telemetry.json")
 
-    initial = xrt_report(args.device, "dynamic-regions", "platform")
-    if initial["dynamic_regions"]:
-        raise RuntimeError("U200 has active hardware contexts")
-    platforms = initial.get("platforms") or [{}]
-    if platforms[0].get("static_region", {}).get("vbnv") != SHELL:
-        raise RuntimeError("unexpected U200 shell")
-
     mode = "preflight-only" if args.preflight_only else "full"
     status_file = args.out / "run_status.json"
-    status = {"stage": "loading", "mode": mode, "device": args.device,
+    status = {"stage": "checking_device", "mode": mode, "device": args.device,
+              "reuse_loaded_image": args.reuse_loaded_image,
               "image_sha256": image_sha256, "start_time": timestamp()}
     write_json(status_file, status)
     preflight = {}
     try:
-        subprocess.run([host, image, args.device, "load"], check=True, timeout=120)
+        initial = xrt_report(args.device, "dynamic-regions", "platform")
+        platforms = initial.get("platforms") or [{}]
+        if platforms[0].get("static_region", {}).get("vbnv") != SHELL:
+            raise RuntimeError("unexpected U200 shell")
+        if args.reuse_loaded_image:
+            # XRT lists a loaded legacy xclbin as a dynamic region even with no clients.
+            scheduler = (Path("/sys/bus/pci/devices") / initial["device_id"] / "kdsstat").read_text()
+            if not initial["dynamic_regions"]:
+                raise RuntimeError("U200 has no loaded image to reuse")
+            if not re.search(r"^contexts:\s+0[ \t]*$", scheduler, re.MULTILINE):
+                raise RuntimeError("U200 scheduler did not report zero hardware contexts")
+            # The host checks the loaded UUID before opening the kernel for each capture.
+        else:
+            if initial["dynamic_regions"]:
+                raise RuntimeError("U200 already has a configured dynamic region")
+            status["stage"] = "loading"
+            write_json(status_file, status)
+            subprocess.run([host, image, args.device, "load"], check=True, timeout=120)
         if warmup_start is None:
             warmup_start = time.monotonic()
         status["stage"] = "preflight"
@@ -224,6 +240,7 @@ def main():
                 write_json(status_file, status)
                 first = telemetry(args.device)
                 start_time = timestamp()
+                warmup_seconds = int(time.monotonic() - warmup_start)
                 sample = read_counts(host, image, args.device, design)
                 end_time = timestamp()
                 last = telemetry(args.device)
@@ -231,12 +248,14 @@ def main():
                     "board_id": "U200", "device": args.device, "shell": SHELL,
                     "image_sha256": image_sha256, "host_sha256": host_sha256,
                     "start_time": start_time, "end_time": end_time,
-                    "warmup_seconds": int(time.monotonic() - warmup_start),
-                    "warmup_basis": "earlier_board_telemetry" if args.warmup_report else "image_load",
+                    "warmup_seconds": warmup_seconds,
+                    "warmup_basis": "earlier_board_telemetry" if args.warmup_report else (
+                        "loaded_image_observation" if args.reuse_loaded_image else "image_load"),
                     "ambient_temperature_c": None, "telemetry_before": first, "telemetry_after": last,
                     "routing": routing, "classification": "hardware_pilot",
                     "preflight_accepted": preflight[design]["accepted"],
                     "preflight_elapsed_us": preflight[design]["elapsed_us"],
+                    "preflight_host_elapsed_us": preflight[design]["host_elapsed_us"],
                 })
                 print(f"{design}: {sample['accepted']}/{sample['planned']} valid challenges", flush=True)
     except (RuntimeError, OSError, ValueError, subprocess.SubprocessError) as error:

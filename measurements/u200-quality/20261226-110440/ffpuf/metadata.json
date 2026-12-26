@@ -1,0 +1,933 @@
+{
+  "board_id": "U200",
+  "device": "0000:44:00.1",
+  "shell": "xilinx_u200_xdma_201830_2",
+  "image_sha256": "ab5d00c82e39112382a62382504570aaa34d537a1a760d8688f9631b78b8fe63",
+  "host_sha256": "32f24547e4ce828f0bb1819eff8b4368c45939413c1ad734e6cabf67de6cc8da",
+  "start_time": "2026-12-26T11:14:42+08:00",
+  "end_time": "2026-12-26T11:14:43+08:00",
+  "warmup_seconds": 601,
+  "warmup_basis": "loaded_image_observation",
+  "ambient_temperature_c": null,
+  "telemetry_before": {
+    "interface_type": "pcie",
+    "device_id": "0000:44:00.1",
+    "device_status": "HEALTHY",
+    "thermals": [
+      {
+        "location_id": "pcb_top_front",
+        "description": "PCB Top Front",
+        "temp_C": "47",
+        "is_present": "true"
+      },
+      {
+        "location_id": "pcb_top_rear",
+        "description": "PCB Top Rear",
+        "temp_C": "42",
+        "is_present": "true"
+      },
+      {
+        "location_id": "pcb_bottom_front",
+        "description": "PCB Bottom Front",
+        "temp_C": "46",
+        "is_present": "true"
+      },
+      {
+        "location_id": "cage_temp_0",
+        "description": "Cage0",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_1",
+        "description": "Cage1",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_2",
+        "description": "Cage2",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_3",
+        "description": "Cage3",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "fpga0",
+        "description": "FPGA",
+        "temp_C": "50",
+        "is_present": "true"
+      },
+      {
+        "location_id": "int_vcc",
+        "description": "Int Vcc",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "fpga_hbm",
+        "description": "FPGA HBM",
+        "temp_C": "0",
+        "is_present": "false"
+      }
+    ],
+    "electrical": {
+      "power_rails": [
+        {
+          "id": "12v_aux",
+          "description": "12 Volts Auxillary",
+          "voltage": {
+            "volts": "12.178",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "1.301",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "12v_pex",
+          "description": "12 Volts PCI Express",
+          "voltage": {
+            "volts": "12.182",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "1.355",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "3v3_pex",
+          "description": "3.3 Volts PCI Express",
+          "voltage": {
+            "volts": "3.364",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "3v3_aux",
+          "description": "3.3 Volts Auxillary",
+          "voltage": {
+            "volts": "3.320",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vccint",
+          "description": "Internal FPGA Vcc",
+          "voltage": {
+            "volts": "0.850",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "9.258",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "vccint_io",
+          "description": "Internal FPGA Vcc IO",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "ddr_vpp_btm",
+          "description": "DDR Vpp Bottom",
+          "voltage": {
+            "volts": "2.500",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "ddr_vpp_top",
+          "description": "DDR Vpp Top",
+          "voltage": {
+            "volts": "2.500",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "5v5_system",
+          "description": "5.5 Volts System",
+          "voltage": {
+            "volts": "5.505",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "1v2_top",
+          "description": "Vcc 1.2 Volts Top",
+          "voltage": {
+            "volts": "1.209",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_1v2_btm",
+          "description": "Vcc 1.2 Volts Bottom",
+          "voltage": {
+            "volts": "1.205",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "1v8_top",
+          "description": "1.8 Volts Top",
+          "voltage": {
+            "volts": "1.836",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "0v9_vcc",
+          "description": "0.9 Volts Vcc",
+          "voltage": {
+            "volts": "0.911",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "12v_sw",
+          "description": "12 Volts SW",
+          "voltage": {
+            "volts": "12.161",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "mgt_vtt",
+          "description": "Mgt Vtt",
+          "voltage": {
+            "volts": "1.205",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "3v3_vcc",
+          "description": "3.3 Volts Vcc",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "hbm_1v2",
+          "description": "1.2 Volts HBM",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vpp2v5",
+          "description": "Vpp 2.5 Volts",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "12v_aux1",
+          "description": "12 Volts Aux1",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc1v2_i",
+          "description": "Vcc 1.2 Volts i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_i",
+          "description": "V12 in i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_aux0_i",
+          "description": "V12 in Aux0 i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_aux1_i",
+          "description": "V12 in Aux1 i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_aux",
+          "description": "Vcc Auxillary",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_aux_pmc",
+          "description": "Vcc Auxillary Pmc",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_ram",
+          "description": "Vcc Ram",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "0v9_vccint_vcu",
+          "description": "0.9 Volts Vcc Vcu",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        }
+      ],
+      "power_consumption_max_watts": "225",
+      "power_consumption_watts": "32.350188",
+      "power_consumption_warning": "false"
+    }
+  },
+  "telemetry_after": {
+    "interface_type": "pcie",
+    "device_id": "0000:44:00.1",
+    "device_status": "HEALTHY",
+    "thermals": [
+      {
+        "location_id": "pcb_top_front",
+        "description": "PCB Top Front",
+        "temp_C": "47",
+        "is_present": "true"
+      },
+      {
+        "location_id": "pcb_top_rear",
+        "description": "PCB Top Rear",
+        "temp_C": "42",
+        "is_present": "true"
+      },
+      {
+        "location_id": "pcb_bottom_front",
+        "description": "PCB Bottom Front",
+        "temp_C": "46",
+        "is_present": "true"
+      },
+      {
+        "location_id": "cage_temp_0",
+        "description": "Cage0",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_1",
+        "description": "Cage1",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_2",
+        "description": "Cage2",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "cage_temp_3",
+        "description": "Cage3",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "fpga0",
+        "description": "FPGA",
+        "temp_C": "50",
+        "is_present": "true"
+      },
+      {
+        "location_id": "int_vcc",
+        "description": "Int Vcc",
+        "temp_C": "0",
+        "is_present": "false"
+      },
+      {
+        "location_id": "fpga_hbm",
+        "description": "FPGA HBM",
+        "temp_C": "0",
+        "is_present": "false"
+      }
+    ],
+    "electrical": {
+      "power_rails": [
+        {
+          "id": "12v_aux",
+          "description": "12 Volts Auxillary",
+          "voltage": {
+            "volts": "12.160",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "1.299",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "12v_pex",
+          "description": "12 Volts PCI Express",
+          "voltage": {
+            "volts": "12.167",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "1.364",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "3v3_pex",
+          "description": "3.3 Volts PCI Express",
+          "voltage": {
+            "volts": "3.361",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "3v3_aux",
+          "description": "3.3 Volts Auxillary",
+          "voltage": {
+            "volts": "3.316",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vccint",
+          "description": "Internal FPGA Vcc",
+          "voltage": {
+            "volts": "0.851",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "9.132",
+            "is_present": "true"
+          }
+        },
+        {
+          "id": "vccint_io",
+          "description": "Internal FPGA Vcc IO",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "ddr_vpp_btm",
+          "description": "DDR Vpp Bottom",
+          "voltage": {
+            "volts": "2.500",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "ddr_vpp_top",
+          "description": "DDR Vpp Top",
+          "voltage": {
+            "volts": "2.500",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "5v5_system",
+          "description": "5.5 Volts System",
+          "voltage": {
+            "volts": "5.504",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "1v2_top",
+          "description": "Vcc 1.2 Volts Top",
+          "voltage": {
+            "volts": "1.215",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_1v2_btm",
+          "description": "Vcc 1.2 Volts Bottom",
+          "voltage": {
+            "volts": "1.208",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "1v8_top",
+          "description": "1.8 Volts Top",
+          "voltage": {
+            "volts": "1.836",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "0v9_vcc",
+          "description": "0.9 Volts Vcc",
+          "voltage": {
+            "volts": "0.909",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "12v_sw",
+          "description": "12 Volts SW",
+          "voltage": {
+            "volts": "12.162",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "mgt_vtt",
+          "description": "Mgt Vtt",
+          "voltage": {
+            "volts": "1.206",
+            "is_present": "true"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "3v3_vcc",
+          "description": "3.3 Volts Vcc",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "hbm_1v2",
+          "description": "1.2 Volts HBM",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vpp2v5",
+          "description": "Vpp 2.5 Volts",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "12v_aux1",
+          "description": "12 Volts Aux1",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc1v2_i",
+          "description": "Vcc 1.2 Volts i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_i",
+          "description": "V12 in i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_aux0_i",
+          "description": "V12 in Aux0 i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "v12_in_aux1_i",
+          "description": "V12 in Aux1 i",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_aux",
+          "description": "Vcc Auxillary",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_aux_pmc",
+          "description": "Vcc Auxillary Pmc",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "vcc_ram",
+          "description": "Vcc Ram",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        },
+        {
+          "id": "0v9_vccint_vcu",
+          "description": "0.9 Volts Vcc Vcu",
+          "voltage": {
+            "volts": "0.000",
+            "is_present": "false"
+          },
+          "current": {
+            "amps": "0.000",
+            "is_present": "false"
+          }
+        }
+      ],
+      "power_consumption_max_watts": "225",
+      "power_consumption_watts": "32.391628",
+      "power_consumption_warning": "false"
+    }
+  },
+  "routing": {
+    "interstage_pip_comparison": "different",
+    "positions_with_complete_routes": 16,
+    "distinct_interstage_routes": 16,
+    "positions": [
+      {
+        "placement_id": "U200-P00",
+        "first_stage_site": "SLICE_X157Y192",
+        "last_stage_site": "SLICE_X157Y255"
+      },
+      {
+        "placement_id": "U200-P01",
+        "first_stage_site": "SLICE_X152Y183",
+        "last_stage_site": "SLICE_X152Y246"
+      },
+      {
+        "placement_id": "U200-P02",
+        "first_stage_site": "SLICE_X153Y173",
+        "last_stage_site": "SLICE_X153Y236"
+      },
+      {
+        "placement_id": "U200-P03",
+        "first_stage_site": "SLICE_X164Y192",
+        "last_stage_site": "SLICE_X164Y255"
+      },
+      {
+        "placement_id": "U200-P04",
+        "first_stage_site": "SLICE_X158Y193",
+        "last_stage_site": "SLICE_X158Y256"
+      },
+      {
+        "placement_id": "U200-P05",
+        "first_stage_site": "SLICE_X159Y192",
+        "last_stage_site": "SLICE_X159Y255"
+      },
+      {
+        "placement_id": "U200-P06",
+        "first_stage_site": "SLICE_X160Y192",
+        "last_stage_site": "SLICE_X160Y255"
+      },
+      {
+        "placement_id": "U200-P07",
+        "first_stage_site": "SLICE_X165Y176",
+        "last_stage_site": "SLICE_X165Y239"
+      },
+      {
+        "placement_id": "U200-P08",
+        "first_stage_site": "SLICE_X161Y175",
+        "last_stage_site": "SLICE_X161Y238"
+      },
+      {
+        "placement_id": "U200-P09",
+        "first_stage_site": "SLICE_X163Y191",
+        "last_stage_site": "SLICE_X163Y254"
+      },
+      {
+        "placement_id": "U200-P10",
+        "first_stage_site": "SLICE_X162Y176",
+        "last_stage_site": "SLICE_X162Y239"
+      },
+      {
+        "placement_id": "U200-P11",
+        "first_stage_site": "SLICE_X166Y192",
+        "last_stage_site": "SLICE_X166Y255"
+      },
+      {
+        "placement_id": "U200-P12",
+        "first_stage_site": "SLICE_X167Y192",
+        "last_stage_site": "SLICE_X167Y255"
+      },
+      {
+        "placement_id": "U200-P13",
+        "first_stage_site": "SLICE_X155Y192",
+        "last_stage_site": "SLICE_X155Y255"
+      },
+      {
+        "placement_id": "U200-P14",
+        "first_stage_site": "SLICE_X154Y191",
+        "last_stage_site": "SLICE_X154Y254"
+      },
+      {
+        "placement_id": "U200-P15",
+        "first_stage_site": "SLICE_X168Y176",
+        "last_stage_site": "SLICE_X168Y239"
+      }
+    ]
+  },
+  "classification": "hardware_pilot",
+  "preflight_accepted": 32,
+  "preflight_elapsed_us": 6214,
+  "preflight_host_elapsed_us": 75851,
+  "design_id": "ffpuf",
+  "repeats": 11,
+  "challenge_width": 64,
+  "feedback": {
+    "tap_after_stage": 21,
+    "controlled_stage": 47,
+    "launches_per_read": 2
+  },
+  "status": "complete",
+  "majority_ones_by_position": {
+    "U200-P00": 5074,
+    "U200-P01": 8918,
+    "U200-P02": 10000,
+    "U200-P03": 7057,
+    "U200-P04": 7813,
+    "U200-P05": 6910,
+    "U200-P06": 7302,
+    "U200-P07": 8481,
+    "U200-P08": 8436,
+    "U200-P09": 8418,
+    "U200-P10": 6633,
+    "U200-P11": 9654,
+    "U200-P12": 7425,
+    "U200-P13": 7728,
+    "U200-P14": 7194,
+    "U200-P15": 9486
+  },
+  "planned": 10000,
+  "accepted": 10000,
+  "skipped": 0,
+  "elapsed_us": 1302611,
+  "host_elapsed_us": 1369862,
+  "uncompleted": 0,
+  "signal_check_failures": 0
+}

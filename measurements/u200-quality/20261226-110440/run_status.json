@@ -1,0 +1,10 @@
+{
+  "stage": "finished",
+  "mode": "full",
+  "device": "0000:44:00.1",
+  "reuse_loaded_image": true,
+  "image_sha256": "ab5d00c82e39112382a62382504570aaa34d537a1a760d8688f9631b78b8fe63",
+  "start_time": "2026-12-26T11:04:40+08:00",
+  "result": "complete",
+  "end_time": "2026-12-26T11:14:43+08:00"
+}
