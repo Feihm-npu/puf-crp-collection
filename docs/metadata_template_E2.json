@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "batch_id": "YYYYMMDD-E2-01",
+  "experiment": "E2",
+  "synthetic": false,
+  "supersedes": null,
+  "date_measured": "YYYY-MM-DD",
+  "repeats": 11,
+  "hardware": {
+    "board_id": null,
+    "fpga_part": "",
+    "board_model": "",
+    "arbiter_circuit": "D flip-flop arbiter, rail 0 on D, rail 1 on CLK (default of docs/E1_feedforward.md section 3, item 4)",
+    "toolchain": "",
+    "rtl_commit": "",
+    "clock_mhz": null,
+    "notes": ""
+  },
+  "conditions": {
+    "temperature_c": null,
+    "supply_voltage_v": null,
+    "warmup_minutes": null,
+    "notes": "room temperature and nominal voltage only; repeats measured consecutively | interleaved by round"
+  },
+  "designs": [
+    {
+      "design_id": "apuf_k64",
+      "type": "apuf",
+      "k": 64,
+      "challenge_file": "challenges/E2_k64_n100000.csv.gz",
+      "challenge_file_sha256": "a6221bee4e1ab5bc3ba8df3871d0b3218135fd5ed8af0144a573945b3d08e524",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "conventions_confirmed_against_rtl": false,
+      "notes": ""
+    },
+    {
+      "design_id": "apuf_k16",
+      "type": "apuf",
+      "k": 16,
+      "challenge_file": "challenges/E2_k16_all65536.csv.gz",
+      "challenge_file_sha256": "8541e6bf5b03ac1b17b32fce31b5408917d39586c6bbed370c6eb66d60c0195e",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "conventions_confirmed_against_rtl": false,
+      "notes": ""
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "Z7010-P01",
+      "board_id": "Z7010",
+      "placement": "pblock name or site coordinates",
+      "notes": ""
+    },
+    {
+      "device_id": "Z7010-P02",
+      "board_id": "Z7010",
+      "placement": "",
+      "notes": ""
+    }
+  ],
+  "missing": []
+}

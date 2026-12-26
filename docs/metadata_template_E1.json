@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "batch_id": "YYYYMMDD-E1-01",
+  "experiment": "E1",
+  "synthetic": false,
+  "supersedes": null,
+  "date_measured": "YYYY-MM-DD",
+  "repeats": 11,
+  "hardware": {
+    "board_id": null,
+    "fpga_part": "",
+    "board_model": "",
+    "arbiter_circuit": "D flip-flop arbiter, rail 0 on D, rail 1 on CLK (default of docs/E1_feedforward.md section 3, item 4)",
+    "toolchain": "",
+    "rtl_commit": "",
+    "clock_mhz": null,
+    "notes": ""
+  },
+  "conditions": {
+    "temperature_c": null,
+    "supply_voltage_v": null,
+    "warmup_minutes": null,
+    "notes": "room temperature and nominal voltage only; repeats measured consecutively | interleaved by round"
+  },
+  "designs": [
+    {
+      "design_id": "ff_24_40",
+      "type": "ff",
+      "k": 64,
+      "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+      "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "tap_after_stage": 24,
+      "ff_stage": 40,
+      "ff_mode": "replace",
+      "tap_one_means": "cross",
+      "arbiters_same_orientation": true,
+      "conventions_confirmed_against_rtl": false,
+      "tap_output_observed": false,
+      "tap_settling_checked": null,
+      "tap_settling_slack_ns": null,
+      "notes": "default conventions of docs/E1_feedforward.md section 4; confirm every field against the RTL, then set conventions_confirmed_against_rtl to true"
+    },
+    {
+      "design_id": "ff_8_12",
+      "type": "ff",
+      "k": 64,
+      "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+      "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "tap_after_stage": 8,
+      "ff_stage": 12,
+      "ff_mode": "replace",
+      "tap_one_means": "cross",
+      "arbiters_same_orientation": true,
+      "conventions_confirmed_against_rtl": false,
+      "tap_output_observed": false,
+      "tap_settling_checked": null,
+      "tap_settling_slack_ns": null,
+      "notes": "default conventions of docs/E1_feedforward.md section 4; confirm every field against the RTL, then set conventions_confirmed_against_rtl to true"
+    },
+    {
+      "design_id": "ff_4_8",
+      "type": "ff",
+      "k": 64,
+      "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+      "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "tap_after_stage": 4,
+      "ff_stage": 8,
+      "ff_mode": "replace",
+      "tap_one_means": "cross",
+      "arbiters_same_orientation": true,
+      "conventions_confirmed_against_rtl": false,
+      "tap_output_observed": false,
+      "tap_settling_checked": null,
+      "tap_settling_slack_ns": null,
+      "notes": "default conventions of docs/E1_feedforward.md section 4; confirm every field against the RTL, then set conventions_confirmed_against_rtl to true"
+    },
+    {
+      "design_id": "apuf_k64",
+      "type": "apuf",
+      "k": 64,
+      "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+      "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "conventions_confirmed_against_rtl": false,
+      "notes": "same stage macro, same placement locations and same arbiter as the FF designs, no loop"
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "Z7010-P01",
+      "board_id": "Z7010",
+      "placement": "pblock name or site coordinates",
+      "notes": ""
+    },
+    {
+      "device_id": "Z7010-P02",
+      "board_id": "Z7010",
+      "placement": "",
+      "notes": ""
+    }
+  ],
+  "missing": []
+}
