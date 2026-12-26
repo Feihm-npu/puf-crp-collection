@@ -12,4 +12,4 @@ On 2026-12-25, one Zybo Z7-10 (XC7Z010) measured the same 1,024 distinct 64-bit 
 
 All arrays contain binary `int8` values and can be read with `numpy.load(path, allow_pickle=False)`. Run `sha256sum -c SHA256SUMS` from this directory to verify the files.
 
-The single boot and shared challenge set support same-boot reliability and within-chip uniqueness among lanes of the same design. Cross-board uniqueness and reliability across power cycles or varying environmental conditions require further measurements. Die temperature was approximately 54.8–55.0 °C and VCCINT was 993.2 mV at the capture endpoints.
+During the [2026-12-26 retest](../20261226-Z7010-repeatability/README.md), both saved response arrays in this collection were confirmed to contain only zeros. The raw files are retained for provenance. Use the retest arrays for same-boot reliability and within-chip uniqueness. Die temperature was approximately 54.8–55.0 °C and VCCINT was 993.2 mV at the capture endpoints.
