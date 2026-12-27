@@ -1,0 +1,317 @@
+{
+ "model": "STA delays of the routed checkpoint (extras/sta/parsed), arbiter: 1 iff rail 0 reaches D before rail 1 reaches C; feed-forward: tap after stage 15, tap output 1 = cross at stage 32 (replace)",
+ "n_challenges": 10000,
+ "repeats": 11,
+ "accuracy_of_predicted_majority_vs_measured_majority": {
+  "identity, bit 1 = cross (declared) [slow corner]": {
+   "orig_apuf_k64": [
+    0.928,
+    0.9334,
+    0.9472,
+    0.9574
+   ],
+   "orig_ff_15_32_final": [
+    0.9031,
+    0.9256,
+    0.8993,
+    0.9262
+   ],
+   "orig_ff_15_32_tap": [
+    0.9258,
+    0.9405,
+    0.9455,
+    0.919
+   ]
+  },
+  "identity, bit 1 = cross (declared) [fast corner]": {
+   "orig_apuf_k64": [
+    0.904,
+    0.9424,
+    0.9558,
+    0.9458
+   ],
+   "orig_ff_15_32_final": [
+    0.841,
+    0.8725,
+    0.8697,
+    0.9008
+   ],
+   "orig_ff_15_32_tap": [
+    0.7414,
+    0.7754,
+    0.8099,
+    0.827
+   ]
+  },
+  "identity, bit 1 = straight [slow corner]": {
+   "orig_apuf_k64": [
+    0.4339,
+    0.5646,
+    0.4684,
+    0.4713
+   ],
+   "orig_ff_15_32_final": [
+    0.3883,
+    0.4502,
+    0.4078,
+    0.4744
+   ],
+   "orig_ff_15_32_tap": [
+    0.6058,
+    0.6608,
+    0.5052,
+    0.7176
+   ]
+  },
+  "identity, bit 1 = straight [fast corner]": {
+   "orig_apuf_k64": [
+    0.4337,
+    0.5757,
+    0.4661,
+    0.4774
+   ],
+   "orig_ff_15_32_final": [
+    0.4128,
+    0.4593,
+    0.4245,
+    0.4821
+   ],
+   "orig_ff_15_32_tap": [
+    0.5853,
+    0.6131,
+    0.5191,
+    0.6938
+   ]
+  },
+  "reversed bit order, bit 1 = cross [slow corner]": {
+   "orig_apuf_k64": [
+    0.5259,
+    0.5507,
+    0.5138,
+    0.5182
+   ],
+   "orig_ff_15_32_final": [
+    0.5184,
+    0.5122,
+    0.532,
+    0.5114
+   ],
+   "orig_ff_15_32_tap": [
+    0.4945,
+    0.5049,
+    0.5048,
+    0.5342
+   ]
+  },
+  "reversed bit order, bit 1 = cross [fast corner]": {
+   "orig_apuf_k64": [
+    0.5242,
+    0.553,
+    0.5179,
+    0.5169
+   ],
+   "orig_ff_15_32_final": [
+    0.5251,
+    0.5233,
+    0.5333,
+    0.5137
+   ],
+   "orig_ff_15_32_tap": [
+    0.5081,
+    0.48,
+    0.4934,
+    0.5029
+   ]
+  },
+  "reversed bit order, bit 1 = straight [slow corner]": {
+   "orig_apuf_k64": [
+    0.5116,
+    0.5426,
+    0.511,
+    0.508
+   ],
+   "orig_ff_15_32_final": [
+    0.5182,
+    0.5171,
+    0.5124,
+    0.5094
+   ],
+   "orig_ff_15_32_tap": [
+    0.4916,
+    0.5102,
+    0.5033,
+    0.5317
+   ]
+  },
+  "reversed bit order, bit 1 = straight [fast corner]": {
+   "orig_apuf_k64": [
+    0.5124,
+    0.5445,
+    0.51,
+    0.5061
+   ],
+   "orig_ff_15_32_final": [
+    0.5178,
+    0.5216,
+    0.5189,
+    0.5081
+   ],
+   "orig_ff_15_32_tap": [
+    0.5127,
+    0.4793,
+    0.4962,
+    0.5032
+   ]
+  }
+ },
+ "declared_convention_details": {
+  "slow corner": {
+   "apuf_lane0": {
+    "margin_C_minus_D_ns_mean": 0.746,
+    "margin_sd_ns": 3.561,
+    "accuracy_all": 0.928,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.5818,
+    "measured_ones": 0.5218
+   },
+   "ff_lane0": {
+    "final_margin_ns_mean": 0.537,
+    "final_margin_sd_ns": 2.705,
+    "final_accuracy_all": 0.9031,
+    "final_accuracy_quartile_largest_abs_margin": 0.9804,
+    "tap_margin_ns_mean": -0.124,
+    "tap_margin_sd_ns": 1.287,
+    "tap_accuracy_all": 0.9258,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane1": {
+    "margin_C_minus_D_ns_mean": 0.792,
+    "margin_sd_ns": 3.121,
+    "accuracy_all": 0.9334,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.6051,
+    "measured_ones": 0.6069
+   },
+   "ff_lane1": {
+    "final_margin_ns_mean": 0.671,
+    "final_margin_sd_ns": 3.369,
+    "final_accuracy_all": 0.9256,
+    "final_accuracy_quartile_largest_abs_margin": 0.9916,
+    "tap_margin_ns_mean": 0.115,
+    "tap_margin_sd_ns": 1.944,
+    "tap_accuracy_all": 0.9405,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane2": {
+    "margin_C_minus_D_ns_mean": 0.571,
+    "margin_sd_ns": 3.278,
+    "accuracy_all": 0.9472,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.569,
+    "measured_ones": 0.5872
+   },
+   "ff_lane2": {
+    "final_margin_ns_mean": 0.533,
+    "final_margin_sd_ns": 3.003,
+    "final_accuracy_all": 0.8993,
+    "final_accuracy_quartile_largest_abs_margin": 0.9932,
+    "tap_margin_ns_mean": -0.051,
+    "tap_margin_sd_ns": 1.919,
+    "tap_accuracy_all": 0.9455,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane3": {
+    "margin_C_minus_D_ns_mean": 0.64,
+    "margin_sd_ns": 3.908,
+    "accuracy_all": 0.9574,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.5649,
+    "measured_ones": 0.5631
+   },
+   "ff_lane3": {
+    "final_margin_ns_mean": 0.583,
+    "final_margin_sd_ns": 3.515,
+    "final_accuracy_all": 0.9262,
+    "final_accuracy_quartile_largest_abs_margin": 0.9864,
+    "tap_margin_ns_mean": 0.357,
+    "tap_margin_sd_ns": 1.669,
+    "tap_accuracy_all": 0.919,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   }
+  },
+  "fast corner": {
+   "apuf_lane0": {
+    "margin_C_minus_D_ns_mean": 0.262,
+    "margin_sd_ns": 1.198,
+    "accuracy_all": 0.904,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.586,
+    "measured_ones": 0.5218
+   },
+   "ff_lane0": {
+    "final_margin_ns_mean": 0.192,
+    "final_margin_sd_ns": 0.867,
+    "final_accuracy_all": 0.841,
+    "final_accuracy_quartile_largest_abs_margin": 0.9168,
+    "tap_margin_ns_mean": -0.339,
+    "tap_margin_sd_ns": 0.422,
+    "tap_accuracy_all": 0.7414,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane1": {
+    "margin_C_minus_D_ns_mean": 0.277,
+    "margin_sd_ns": 1.025,
+    "accuracy_all": 0.9424,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.6093,
+    "measured_ones": 0.6069
+   },
+   "ff_lane1": {
+    "final_margin_ns_mean": 0.258,
+    "final_margin_sd_ns": 1.145,
+    "final_accuracy_all": 0.8725,
+    "final_accuracy_quartile_largest_abs_margin": 0.9612,
+    "tap_margin_ns_mean": -0.252,
+    "tap_margin_sd_ns": 0.632,
+    "tap_accuracy_all": 0.7754,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane2": {
+    "margin_C_minus_D_ns_mean": 0.21,
+    "margin_sd_ns": 1.05,
+    "accuracy_all": 0.9558,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.5746,
+    "measured_ones": 0.5872
+   },
+   "ff_lane2": {
+    "final_margin_ns_mean": 0.191,
+    "final_margin_sd_ns": 0.976,
+    "final_accuracy_all": 0.8697,
+    "final_accuracy_quartile_largest_abs_margin": 0.9672,
+    "tap_margin_ns_mean": -0.24,
+    "tap_margin_sd_ns": 0.604,
+    "tap_accuracy_all": 0.8099,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   },
+   "apuf_lane3": {
+    "margin_C_minus_D_ns_mean": 0.22,
+    "margin_sd_ns": 1.304,
+    "accuracy_all": 0.9458,
+    "accuracy_quartile_largest_abs_margin": 1.0,
+    "predicted_ones": 0.5661,
+    "measured_ones": 0.5631
+   },
+   "ff_lane3": {
+    "final_margin_ns_mean": 0.208,
+    "final_margin_sd_ns": 1.131,
+    "final_accuracy_all": 0.9008,
+    "final_accuracy_quartile_largest_abs_margin": 0.9736,
+    "tap_margin_ns_mean": -0.008,
+    "tap_margin_sd_ns": 0.535,
+    "tap_accuracy_all": 0.827,
+    "tap_accuracy_quartile_largest_abs_margin": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+host_utc_before=
+b0ba8bdc-2c46-4844-97f8-1f78af736e72
+510069.49 1003433.51
+operating
+ 3420 Sun Dec  6 18:58:05 2020 bash -c echo "host_utc_before=$H1"; cat /proc/sys/kernel/random/boot_id; cat /proc/uptime; cat /sys/class/fpga_manager/fpga0/state; ps -eo pid,lstart,args | grep "[p]uf_server_apuf_ff"; sha256sum /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit /home/xilinx/puf/puf_server_apuf_ff_20260917.py /lib/firmware/puf_flam.bin; ss -tn state established "( sport = :3040 or dport = :3040 )"; sudo -n dmesg | grep fpga_manager | tail -4; ls -la /tmp/orig_e1_20261227/full
+22706 Tue Dec  1 03:46:24 2020 python3 /home/xilinx/puf/puf_server_apuf_ff_20260917.py --bit /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit --port 3040 --base 0x40000000
+224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd  /home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit
+a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5  /home/xilinx/puf/puf_server_apuf_ff_20260917.py
+4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d  /lib/firmware/puf_flam.bin
+Recv-Q     Send-Q            Local Address:Port           Peer Address:Port     
+[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager
+[509300.459053] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager
+[509306.225071] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager
+[509364.848163] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager
+total 1780
+drwxrwxr-x 2 xilinx xilinx   4096 Dec  6 18:57 .
+drwxrwxr-x 5 xilinx xilinx   4096 Dec  6 18:45 ..
+-rw-r--r-- 1 root   root   440000 Dec  6 18:57 apuf_resp_u8.bin
+-rw-r--r-- 1 root   root   220000 Dec  6 18:57 apuf_respword_u16.bin
+-rw-r--r-- 1 root   root    42571 Dec  6 18:57 capture.json
+-rw-r--r-- 1 root   root   440000 Dec  6 18:57 ff_resp_u8.bin
+-rw-r--r-- 1 root   root   220000 Dec  6 18:57 ff_respword_u16.bin
+-rw-r--r-- 1 root   root   440000 Dec  6 18:57 ff_tap_u8.bin
+host_utc_after=2026-12-27T09:51:07Z

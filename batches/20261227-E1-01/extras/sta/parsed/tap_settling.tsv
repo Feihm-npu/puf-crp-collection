@@ -1,0 +1,9 @@
+core	corner	tap_C_arrival_latest_ns	tap_D_arrival_latest_ns	tap_decision_margin_ns(latest C - earliest D)	feed_fdce_cq_ns	net_feed_q_to_stage32_topI2_ns	net_feed_q_to_stage32_botI2_ns	select_arrival_latest_ns	data_stage32_inputs_earliest_ns	data_stage32_inputs_latest_ns	slack_same_corner_ns(earliest data - latest select)	chain_stage15_out_to_stage32_in_ns
+ff_lane0	max	23.361	23.412	3.143	0.658	0.520	0.520	24.539	31.323	42.625	6.784	9.717
+ff_lane0	min	7.767	17.839	-8.030	0.203	0.236	0.236	8.206	11.113	14.733	2.907	4.454
+ff_lane1	max	24.524	24.447	3.113	0.658	0.867	0.867	26.049	29.553	41.625	3.504	10.395
+ff_lane1	min	7.168	18.643	-7.530	0.203	0.378	0.378	7.749	10.643	14.637	2.894	4.267
+ff_lane2	max	23.945	23.822	3.054	0.664	1.837	1.837	26.446	28.480	40.972	2.034	9.193
+ff_lane2	min	7.319	17.475	-6.980	0.208	0.836	0.836	8.363	10.004	13.998	1.641	3.981
+ff_lane3	max	24.486	24.450	3.029	0.664	1.249	1.249	26.399	29.554	41.850	3.155	8.974
+ff_lane3	min	7.451	18.581	-7.506	0.208	0.489	0.489	8.148	10.326	14.313	2.178	3.618

@@ -1,0 +1,1350 @@
+{
+ "after_capture": {
+  "cfg": "0x00080804",
+  "fpga_state": "operating",
+  "kernel_log_fpga": [
+   "[    1.326862] fpga_manager fpga0: Xilinx Zynq FPGA Manager registered",
+   "[    1.386775] of-fpga-region fpga-full: FPGA Region probed",
+   "[   44.403636] fpga_manager fpga0: writing base.bin to Xilinx Zynq FPGA Manager",
+   "[21058.233224] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21069.966217] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21101.034985] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21175.103630] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21588.113535] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21621.835578] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21677.577914] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21733.599282] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21789.548717] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21811.467292] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21823.311348] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21841.569159] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21873.131918] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22875.762168] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22944.508247] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23064.247788] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23215.446206] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23250.970719] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23327.425022] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23372.850279] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[269460.664228] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269492.395168] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269768.888801] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273195.424822] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273264.746559] fpga_manager fpga0: writing puf_E1_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[273307.627010] fpga_manager fpga0: writing puf_E1_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[273350.600546] fpga_manager fpga0: writing puf_E1_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[273393.556993] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273433.734899] fpga_manager fpga0: writing puf_E2_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273474.479522] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[315229.093822] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[315235.292038] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[315241.445412] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[315247.647393] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_restore.bin to Xilinx Zynq FPGA Manager",
+   "[399360.877483] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[399366.927486] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[399372.973764] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[399379.014189] fpga_manager fpga0: writing z7010_rel.EOcH1cic_restore.bin to Xilinx Zynq FPGA Manager",
+   "[421008.935981] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421017.473260] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421026.060416] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421034.643138] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421043.193709] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[509300.459053] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[509306.225071] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[509364.848163] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager"
+  ],
+  "uptime_s": 510004.39,
+  "utc_unaligned": "2020-12-06T18:57:00.552Z",
+  "xadc": {
+   "die_temp_c": 55.737,
+   "vccaux_v": 1.79,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9924,
+   "vccoddr_v": 1.3359,
+   "vccpaux_v": 1.79,
+   "vccpint_v": 0.9902
+  }
+ },
+ "before_programming": {
+  "firmware_files": [
+   {
+    "mtime_utc_unaligned": "2020-06-09T18:19:50Z",
+    "name": "PUF.bin",
+    "sha256": "f0a34b8ec1df01c6e991742f7ce83763cc219509305539a76fceec2f9e269ffb",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T11:32:00Z",
+    "name": "PUF_1020.bin",
+    "sha256": "014fae33bc3df00f3cbcfc6eb0af93cebaae9f32e844a4f180ffb06bc9284c98",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T12:40:21Z",
+    "name": "PUF_XOR.bin",
+    "sha256": "98fd76313c0587ba8a128b6858c74156e483e6d233a8bd836ea95bc3a670e8a5",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T14:22:43Z",
+    "name": "PUF_XOR2.bin",
+    "sha256": "088c1e2faec972e26b44d758696bedc0327f6e897d2698a443deaeccec352049",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-20T06:22:49Z",
+    "name": "PUF_XOR7_stable.bin",
+    "sha256": "91e87c9c80584b45a7312f32ed752044f4b4dd20ce85e380846e2ad4d8df3189",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T16:50:43Z",
+    "name": "PUF_XOR7_stable2.bin",
+    "sha256": "91e87c9c80584b45a7312f32ed752044f4b4dd20ce85e380846e2ad4d8df3189",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T04:20:22Z",
+    "name": "PUF_axi.bin",
+    "sha256": "950d7f5436a85053d043d8b0bfa7b4cebd7a70024958968f7d5b2aa451c362e7",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T05:41:18Z",
+    "name": "PUF_check.bin",
+    "sha256": "5bf3c93c27466593b3ff1340978283e17f91abd776612cefea43da3b8c49a398",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T12:39:06Z",
+    "name": "PUF_debug.bin",
+    "sha256": "0a8148a9b731ddd2cfadb850a5e2723ec62aaf5370d6a0696fbec629154f301f",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T07:55:32Z",
+    "name": "PUF_debug_test.bin",
+    "sha256": "55a12bd80fb827a9b0534c68739c7fc3e73bdcba7a0ded9a996836984e338155",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T06:01:40Z",
+    "name": "PUF_no_opt.bin",
+    "sha256": "3ce0eb65cc488ae87a82f2637825e30444c83716a74fa2731926a3b91f6d4cdb",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T06:33:32Z",
+    "name": "PUF_no_opt_v2.bin",
+    "sha256": "c9022bc0ed6c2f6509e6b8dd9a7dec4181d92ec170a28389e8972738f6420ddd",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T11:20:16Z",
+    "name": "PUF_only_C.bin",
+    "sha256": "11c612c4517f5fa38a6eee7bc396e9bb8e7e3dcc7cfea3306e9340ea3c933960",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T11:42:24Z",
+    "name": "PUF_only_C2.bin",
+    "sha256": "cbf4f639958f7ce47e0076bb8e32f33d75695270341f59b6e7c001f831605161",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T05:13:03Z",
+    "name": "PUF_v10.bin",
+    "sha256": "179bc09131d12abc6e7131280feb2ad6c917b3e6f15d31b65cfff070bd69a612",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-19T12:38:43Z",
+    "name": "PUF_v11.bin",
+    "sha256": "17826a017d63204aca97037be1aae951efe37b9efb96a88325d60256352a6bbe",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T06:20:39Z",
+    "name": "PUF_v12.bin",
+    "sha256": "6ae57ed1cd21110753dde865b75d879bd849b2e9eebf7c93b3daa0f001a70867",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T06:19:55Z",
+    "name": "PUF_v13.bin",
+    "sha256": "622d36e605eefc67f857efc37c8932e71abef62bd4b2392f3933638398075fa3",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T06:37:07Z",
+    "name": "PUF_v14.bin",
+    "sha256": "965d741efa5c8cb72ee54fcf2ece3fb7cfb61d37a4326605dae62f020c0ba285",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T07:19:57Z",
+    "name": "PUF_v15.bin",
+    "sha256": "70165e6bb7a972c561d89175d3a3b9cc234a39561685fcb93fa847cd0ad2a14f",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T07:25:07Z",
+    "name": "PUF_v16.bin",
+    "sha256": "ab076a1872aa378f0a7b0a4f1a3f28e5151a52bac88aff298c6823d84dac3fc7",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-12T07:23:30Z",
+    "name": "PUF_v17.bin",
+    "sha256": "6a93fa2bcefb0841bffbcd86e954db429c5ef0f212d5b59300f717ee3712dc4c",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-19T15:04:13Z",
+    "name": "PUF_v2.bin",
+    "sha256": "17826a017d63204aca97037be1aae951efe37b9efb96a88325d60256352a6bbe",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-25T07:32:35Z",
+    "name": "PUF_v3.bin",
+    "sha256": "0354fb4a13f5c4f2b437cc2c731e79d2c8e2fad3599a138cbc764efac7cec872",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T01:44:08Z",
+    "name": "PUF_v4.bin",
+    "sha256": "377905e1679619be429a8108c09c44d64d5072e4a25e33cd2c14713d8fd7e298",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T01:56:29Z",
+    "name": "PUF_v5.bin",
+    "sha256": "55d7f630ced4ddba56a88f36ff336cef3730050c79f0805e8cefb9175067cbdd",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T02:53:57Z",
+    "name": "PUF_v6.bin",
+    "sha256": "57fafe61712554acced1e3db5bc53385a605c54ba79923a83f402e1f754c243e",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T06:21:08Z",
+    "name": "PUF_v7.bin",
+    "sha256": "469ef75de07f00b5c3b5e9766b20e1d0fe59bc93bd3ecd9bb3749e92047bf4e6",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T02:45:28Z",
+    "name": "PUF_v7_ni.bin",
+    "sha256": "d791b5a8955814bb8193fbda2806556558d38ffc4e6ba6186aba1071ef9cf630",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T03:00:10Z",
+    "name": "PUF_v8.bin",
+    "sha256": "e455cea39db3eb173293b4466b4546569dbb8be6e905f769440c3260edb4ac1b",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T04:23:09Z",
+    "name": "PUF_v9.bin",
+    "sha256": "683377dd65531efadd9debbbffc7b28e649d29a3e1c03273548e71560e1dfc8e",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-09T12:54:24Z",
+    "name": "axi_gpio.bin",
+    "sha256": "ac62f2f0cdb7d68f723bd5f23a573c3e4b1f69fd42b5071fc8d5e482db781b45",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-11-30T21:17:40Z",
+    "name": "base.bin",
+    "sha256": "c73e1ae737496082cc9f2275290ac14233623c9973d0d48782c4654fbef92bef",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T16:38:29Z",
+    "name": "breath_led.bin",
+    "sha256": "6fb8eaf7a6d69806e2fedc85594dd6ccd36a637bc0effb83baeb43da8b55035a",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-29T08:36:25Z",
+    "name": "dma.bin",
+    "sha256": "f80ac718f010d7d0b355277d62f93d82daa98ea22205f59ac73da9bd7a33a5d1",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T20:19:46Z",
+    "name": "dma_tutorial.bin",
+    "sha256": "a60dcba2a3ffa0ceefbeba261b82b29837fc5d6f94c10b3b78b8867f4d46c28e",
+    "size": 4045564
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-20T04:20:17Z",
+    "name": "dma_v3.bin",
+    "sha256": "f80ac718f010d7d0b355277d62f93d82daa98ea22205f59ac73da9bd7a33a5d1",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T20:19:10Z",
+    "name": "fifo.bin",
+    "sha256": "0822c1b04f28e15fadc037ff3d2eb44ba30ac497e06844829147146f585b3d16",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T20:34:12Z",
+    "name": "fifo1018.bin",
+    "sha256": "e612534d897196134b86ad9417d980da4260e760f6963d7e57f25926ee118403",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T10:23:38Z",
+    "name": "fifo_1019.bin",
+    "sha256": "8a134100e1c9a1ea02629b132d0712a0d2c5e61025c7caa9d1bc550b99c0102c",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T10:22:12Z",
+    "name": "fifo_1019_64.bin",
+    "sha256": "9119c7fe4b761e1c384a16c21952f613d033e7165ae564775ef190857a897612",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-11T00:46:14Z",
+    "name": "fifo_intr.bin",
+    "sha256": "00471d26510971c1eae3d86fdedb2a510a6c8244d4cf16e3b534bd63e310df49",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T21:40:08Z",
+    "name": "fifo_tt.bin",
+    "sha256": "41e3bca3d09a39435a5ea73cb3afb532203433975872e255ac7f308820866cf0",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T20:59:55Z",
+    "name": "fifo_ttt.bin",
+    "sha256": "41e3bca3d09a39435a5ea73cb3afb532203433975872e255ac7f308820866cf0",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-09T16:07:12Z",
+    "name": "microblaze.bin",
+    "sha256": "a4a4b188219fd2411b400d09740af723a9df262f72b6a3bb347bbbab8c9b8317",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2017-03-30T00:44:43Z",
+    "name": "phanfw.bin",
+    "sha256": "68a55514b067dda5a1d12b8f8b27ce44a0046486890d2c517a9402b9316c06fb",
+    "size": 1845305
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-09T11:13:12Z",
+    "name": "ps_gpio.bin",
+    "sha256": "da2340d9bc83f1cdf53d3ea3e51872ad2f2885b9ad30382305e4a624b5684765",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T12:50:45Z",
+    "name": "puf-ff-quality.GNyWAQIJ_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T12:50:57Z",
+    "name": "puf-ff-quality.GNyWAQIJ_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T12:50:51Z",
+    "name": "puf-ff-quality.GNyWAQIJ_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T12:51:03Z",
+    "name": "puf-ff-quality.GNyWAQIJ_restore.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T18:19:55Z",
+    "name": "puf1015.bin",
+    "sha256": "449a6cc12a09faaef84e9e491baa2ffb675181aa1f6771b599774e92ea00540f",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T19:14:20Z",
+    "name": "puf1017.bin",
+    "sha256": "099a7c8c5683156b7791b372cf5952b7d611efb8e7fbdb1f86f9dc02db2f2edc",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T20:47:08Z",
+    "name": "puf1018.bin",
+    "sha256": "bc01a9cb35bd60d832dc9d6c3ffaf91664eec0a81f92f3eb972105c593af5450",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:13:29Z",
+    "name": "puf_E1_apuf_k64.bin",
+    "sha256": "922cf1aa1f30a706fe3b33dc37acda40202d09ae2ef1a86705f6f162d9a40514",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:11:20Z",
+    "name": "puf_E1_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:12:46Z",
+    "name": "puf_E1_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:12:03Z",
+    "name": "puf_E1_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:14:50Z",
+    "name": "puf_E2_apuf_k16.bin",
+    "sha256": "01d09580b38249b98be6e4f53183b0ae5e5016b42fb6b8ef08cdb87feb2c5113",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-04T01:14:09Z",
+    "name": "puf_E2_apuf_k64.bin",
+    "sha256": "922cf1aa1f30a706fe3b33dc37acda40202d09ae2ef1a86705f6f162d9a40514",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-06T18:45:22Z",
+    "name": "puf_flam.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T21:28:19Z",
+    "name": "puf_v1.bin",
+    "sha256": "98c0b591be23b19fb331649a905fe1c57b8e4416d67ec13cb79ce5fcf6d471f7",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-10T23:37:51Z",
+    "name": "puf_v2.bin",
+    "sha256": "4990b24907f1ad0814a4b2d1d1f67320f41b79b43c04c46c9ab6e8a2e934f2f5",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-07-01T16:27:09Z",
+    "name": "resizer.bin",
+    "sha256": "e66c69c5d30a39ae059c247b70da3e4c563e0f382d40712954b458438937f39f",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-13T02:45:08Z",
+    "name": "spongepuf.bin",
+    "sha256": "62a3ef525507f80ee6b6d9b3d6df18bebed58967c05314dc39adb21baa5dbb7f",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-13T20:53:14Z",
+    "name": "spongepuf_v2.bin",
+    "sha256": "9c7f87baea0773cf62a0873c46406d6d80cca4d3967b7d35349e95a8539dc030",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-13T20:43:50Z",
+    "name": "spongepuf_v3.bin",
+    "sha256": "8dce6234dd0603ea12277919523003ba9d4e4c8763f555fddb40431cc2609797",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-14T21:20:26Z",
+    "name": "spongepuf_v4.bin",
+    "sha256": "e0b9299286f5bf4467740e5d20608d1db9e862940e7ce2f15ea06bd84d53d425",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-15T15:26:41Z",
+    "name": "spongepuf_v5.bin",
+    "sha256": "58269057baee14dd94370a8591d4611b78e36c81a4164914f0efd241b11a84c9",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-16T18:38:42Z",
+    "name": "spongepuf_v6.bin",
+    "sha256": "0e0264563c3376b86d779dc00ec683529e106f3b00d1089472684362291ca044",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-06-13T00:58:28Z",
+    "name": "spuf.bin",
+    "sha256": "de3424e7df6217cbd23923ece72daf41ccd870d521e740e0cde696bf82af6921",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-07-01T16:24:41Z",
+    "name": "system_wrapper.bin",
+    "sha256": "d645eec9d1b34d9e1d57287712a97304181bbfdc72c77d11d59f9f13a47edb0f",
+    "size": 4045564
+   },
+   {
+    "mtime_utc_unaligned": "2018-03-16T17:25:46Z",
+    "name": "vpu_d.bin",
+    "sha256": "478327265920f8e99104b505aba6765d7570229374374cc012384db6bb50a454",
+    "size": 2977008
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-05T12:12:56Z",
+    "name": "z7010_rel.EOcH1cic_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-05T12:13:09Z",
+    "name": "z7010_rel.EOcH1cic_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-05T12:13:02Z",
+    "name": "z7010_rel.EOcH1cic_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "mtime_utc_unaligned": "2020-12-05T12:13:15Z",
+    "name": "z7010_rel.EOcH1cic_restore.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   }
+  ],
+  "fpga_state": "operating",
+  "kernel_log_fpga": [
+   "[    1.326862] fpga_manager fpga0: Xilinx Zynq FPGA Manager registered",
+   "[    1.386775] of-fpga-region fpga-full: FPGA Region probed",
+   "[   44.403636] fpga_manager fpga0: writing base.bin to Xilinx Zynq FPGA Manager",
+   "[21058.233224] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21069.966217] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21101.034985] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21175.103630] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21588.113535] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21621.835578] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21677.577914] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21733.599282] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21789.548717] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21811.467292] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21823.311348] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21841.569159] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21873.131918] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22875.762168] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22944.508247] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23064.247788] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23215.446206] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23250.970719] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23327.425022] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23372.850279] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[269460.664228] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269492.395168] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269768.888801] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273195.424822] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273264.746559] fpga_manager fpga0: writing puf_E1_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[273307.627010] fpga_manager fpga0: writing puf_E1_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[273350.600546] fpga_manager fpga0: writing puf_E1_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[273393.556993] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273433.734899] fpga_manager fpga0: writing puf_E2_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273474.479522] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[315229.093822] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[315235.292038] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[315241.445412] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[315247.647393] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_restore.bin to Xilinx Zynq FPGA Manager",
+   "[399360.877483] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[399366.927486] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[399372.973764] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[399379.014189] fpga_manager fpga0: writing z7010_rel.EOcH1cic_restore.bin to Xilinx Zynq FPGA Manager",
+   "[421008.935981] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421017.473260] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421026.060416] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421034.643138] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421043.193709] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[509300.459053] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[509306.225071] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager"
+  ],
+  "uptime_s": 509356.16,
+  "utc_unaligned": "2020-12-06T18:46:12.322Z",
+  "xadc": {
+   "die_temp_c": 55.737,
+   "vccaux_v": 1.79,
+   "vccbram_v": 0.9932,
+   "vccint_v": 0.9932,
+   "vccoddr_v": 1.3352,
+   "vccpaux_v": 1.7893,
+   "vccpint_v": 0.991
+  }
+ },
+ "bit_path": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit",
+ "bit_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+ "board_python": "3.6.5",
+ "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+ "capture_finished_utc_unaligned": "2020-12-06T18:57:00.552Z",
+ "challenges_file": "E1_k64_n10000.csv.gz",
+ "challenges_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+ "files": {
+  "apuf_resp_u8.bin": {
+   "bytes": 440000,
+   "sha256": "4390b12e5c0ff70afe1addaac81562ea7df63b7233fa0ebb65254c23e70d9213"
+  },
+  "apuf_respword_u16.bin": {
+   "bytes": 220000,
+   "sha256": "69c777a024492cd618d386400c73fa508764d1efd69a2de502972032daf3a475"
+  },
+  "ff_resp_u8.bin": {
+   "bytes": 440000,
+   "sha256": "3d2b6849bbf2ebcf9a1c5736af8a0c76fc46381497720ff5ebd1d971da6edd82"
+  },
+  "ff_respword_u16.bin": {
+   "bytes": 220000,
+   "sha256": "84ff587dab532f0841fa48d35753398b92570b4fada2fcc0d2667ca191b71e47"
+  },
+  "ff_tap_u8.bin": {
+   "bytes": 440000,
+   "sha256": "03c957b0f04fbf4f3e98606283654ba77cd2fbf088182e60d5e3c4c41a26b25a"
+  }
+ },
+ "finished_utc_unaligned": "2020-12-06T18:57:13.696Z",
+ "host_utc_at_start": "2026-12-27T09:39:11Z",
+ "limit": 0,
+ "n_challenges": 10000,
+ "ones_per_lane": {
+  "apuf": [
+   57377,
+   66749,
+   64580,
+   61947
+  ],
+  "ff": [
+   67407,
+   67286,
+   69446,
+   65957
+  ],
+  "ff_tap": [
+   52879,
+   63019,
+   59223,
+   73477
+  ]
+ },
+ "programmed": true,
+ "programming": {
+  "duration_s": 3.47,
+  "fpga_state_after": "operating",
+  "host_utc": "2026-12-27T09:39:11Z",
+  "method": "Linux FPGA manager (/sys/class/fpga_manager/fpga0/firmware), .bin written by puf_server_apuf_ff_20260917.load_bitstream",
+  "tag": "puf_flam",
+  "uptime_s": 509365.0,
+  "utc_unaligned": "2020-12-06T18:46:21.162Z"
+ },
+ "purpose": "CRP capture of the 2026-09-17 Zybo image: four APUF-64 lanes and four FF(15,32) lanes",
+ "register_checks_after_warmup": {
+  "cfg": "0x00080804",
+  "cfg_after": "0x00080804",
+  "challenge_readback": "ok on 5 patterns",
+  "dbg": "0x00000000",
+  "done_flags": "set after every measurement (16 challenges x 2 banks)",
+  "utc_unaligned": "2020-12-06T18:56:22.254Z",
+  "xadc": {
+   "die_temp_c": 54.63,
+   "vccaux_v": 1.7908,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9924,
+   "vccoddr_v": 1.3359,
+   "vccpaux_v": 1.7893,
+   "vccpint_v": 0.9902
+  }
+ },
+ "register_checks_before_warmup": {
+  "cfg": "0x00080804",
+  "cfg_after": "0x00080804",
+  "challenge_readback": "ok on 5 patterns",
+  "dbg": "0x00000000",
+  "done_flags": "set after every measurement (16 challenges x 2 banks)",
+  "utc_unaligned": "2020-12-06T18:46:22.165Z",
+  "xadc": {
+   "die_temp_c": 55.614,
+   "vccaux_v": 1.79,
+   "vccbram_v": 0.9932,
+   "vccint_v": 0.9924,
+   "vccoddr_v": 1.3345,
+   "vccpaux_v": 1.79,
+   "vccpint_v": 0.9902
+  }
+ },
+ "repeats": 11,
+ "rounds": [
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6326,
+   "round": 0,
+   "us_per_measurement": 163.3,
+   "utc_unaligned": "2020-12-06T18:56:23.909Z",
+   "xadc_end": {
+    "die_temp_c": 55.245,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7908,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 54.63,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7864,
+   "round": 0,
+   "us_per_measurement": 178.6,
+   "utc_unaligned": "2020-12-06T18:56:25.710Z",
+   "xadc_end": {
+    "die_temp_c": 55.368,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.245,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6316,
+   "round": 1,
+   "us_per_measurement": 163.2,
+   "utc_unaligned": "2020-12-06T18:56:27.357Z",
+   "xadc_end": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9895
+   },
+   "xadc_start": {
+    "die_temp_c": 55.368,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3374,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7842,
+   "round": 1,
+   "us_per_measurement": 178.4,
+   "utc_unaligned": "2020-12-06T18:56:29.156Z",
+   "xadc_end": {
+    "die_temp_c": 55.368,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6306,
+   "round": 2,
+   "us_per_measurement": 163.1,
+   "utc_unaligned": "2020-12-06T18:56:30.802Z",
+   "xadc_end": {
+    "die_temp_c": 55.368,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3345,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.8476,
+   "round": 2,
+   "us_per_measurement": 184.8,
+   "utc_unaligned": "2020-12-06T18:56:32.664Z",
+   "xadc_end": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.368,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6314,
+   "round": 3,
+   "us_per_measurement": 163.1,
+   "utc_unaligned": "2020-12-06T18:56:34.311Z",
+   "xadc_end": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3345,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.8046,
+   "round": 3,
+   "us_per_measurement": 180.5,
+   "utc_unaligned": "2020-12-06T18:56:36.131Z",
+   "xadc_end": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6415,
+   "round": 4,
+   "us_per_measurement": 164.1,
+   "utc_unaligned": "2020-12-06T18:56:37.787Z",
+   "xadc_end": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3345,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7981,
+   "round": 4,
+   "us_per_measurement": 179.8,
+   "utc_unaligned": "2020-12-06T18:56:39.601Z",
+   "xadc_end": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6425,
+   "round": 5,
+   "us_per_measurement": 164.2,
+   "utc_unaligned": "2020-12-06T18:56:41.259Z",
+   "xadc_end": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7908,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7945,
+   "round": 5,
+   "us_per_measurement": 179.5,
+   "utc_unaligned": "2020-12-06T18:56:43.068Z",
+   "xadc_end": {
+    "die_temp_c": 55.984,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7031,
+   "round": 6,
+   "us_per_measurement": 170.3,
+   "utc_unaligned": "2020-12-06T18:56:44.787Z",
+   "xadc_end": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9895
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7946,
+   "round": 6,
+   "us_per_measurement": 179.5,
+   "utc_unaligned": "2020-12-06T18:56:46.596Z",
+   "xadc_end": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6428,
+   "round": 7,
+   "us_per_measurement": 164.3,
+   "utc_unaligned": "2020-12-06T18:56:48.254Z",
+   "xadc_end": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7973,
+   "round": 7,
+   "us_per_measurement": 179.7,
+   "utc_unaligned": "2020-12-06T18:56:50.066Z",
+   "xadc_end": {
+    "die_temp_c": 55.491,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9917,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9917
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.643,
+   "round": 8,
+   "us_per_measurement": 164.3,
+   "utc_unaligned": "2020-12-06T18:56:51.724Z",
+   "xadc_end": {
+    "die_temp_c": 55.614,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9917
+   },
+   "xadc_start": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7886,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.8058,
+   "round": 8,
+   "us_per_measurement": 180.6,
+   "utc_unaligned": "2020-12-06T18:56:53.545Z",
+   "xadc_end": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6423,
+   "round": 9,
+   "us_per_measurement": 164.2,
+   "utc_unaligned": "2020-12-06T18:56:55.202Z",
+   "xadc_end": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3352,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.984,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.8568,
+   "round": 9,
+   "us_per_measurement": 185.7,
+   "utc_unaligned": "2020-12-06T18:56:57.074Z",
+   "xadc_end": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3359,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "apuf",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.6443,
+   "round": 10,
+   "us_per_measurement": 164.4,
+   "utc_unaligned": "2020-12-06T18:56:58.733Z",
+   "xadc_end": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.861,
+    "vccaux_v": 1.79,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.991
+   }
+  },
+  {
+   "bank": "ff",
+   "challenge_readback_checks": 10000,
+   "done_checks": 10000,
+   "duration_s": 1.7962,
+   "round": 10,
+   "us_per_measurement": 179.6,
+   "utc_unaligned": "2020-12-06T18:57:00.544Z",
+   "xadc_end": {
+    "die_temp_c": 55.984,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.79,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.737,
+    "vccaux_v": 1.7908,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccoddr_v": 1.3367,
+    "vccpaux_v": 1.7893,
+    "vccpint_v": 0.9902
+   }
+  }
+ ],
+ "script_sha256": "87e23e7859ae6c99b87fcef5464ed2f457e4d9f888cb835bc5f675825fb9302b",
+ "server_fw_version": "pynq-ps-apuf64-multifamily-1.2-apuf-xor-ff",
+ "server_module_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+ "shapes": {
+  "apuf_resp_u8.bin": [
+   10000,
+   11,
+   4
+  ],
+  "apuf_respword_u16.bin": [
+   10000,
+   11
+  ],
+  "ff_resp_u8.bin": [
+   10000,
+   11,
+   4
+  ],
+  "ff_respword_u16.bin": [
+   10000,
+   11
+  ],
+  "ff_tap_u8.bin": [
+   10000,
+   11,
+   4
+  ],
+  "layout": "C order, uint16 little-endian / uint8; axis 0 = challenge in file order, 1 = round, 2 = lane"
+ },
+ "started_utc_unaligned": "2020-12-06T18:46:11.805Z",
+ "status": "complete",
+ "total_reads": 220000,
+ "uptime_s_at_start": 509355.64,
+ "warmup": {
+  "finished_utc_unaligned": "2020-12-06T18:56:22.246Z",
+  "seconds": 600.0,
+  "started_utc_unaligned": "2020-12-06T18:46:22.179Z",
+  "xadc_end": {
+   "die_temp_c": 54.63,
+   "vccaux_v": 1.79,
+   "vccbram_v": 0.9932,
+   "vccint_v": 0.9924,
+   "vccoddr_v": 1.3367,
+   "vccpaux_v": 1.7893,
+   "vccpint_v": 0.991
+  },
+  "xadc_start": {
+   "die_temp_c": 55.491,
+   "vccaux_v": 1.7915,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9924,
+   "vccoddr_v": 1.3352,
+   "vccpaux_v": 1.79,
+   "vccpint_v": 0.9902
+  }
+ },
+ "warmup_s": 600.0
+}

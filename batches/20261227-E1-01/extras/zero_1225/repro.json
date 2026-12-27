@@ -1,0 +1,713 @@
+{
+ "utc_unaligned": "2020-12-06T18:45:16.450Z",
+ "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+ "uptime_s": 509300.29,
+ "pilot_bin": "puf_E2_apuf_k16.bin",
+ "pilot_bin_sha256": "01d09580b38249b98be6e4f53183b0ae5e5016b42fb6b8ef08cdb87feb2c5113",
+ "challenges": [
+  "0x22A5BC15BCD9C6CF",
+  "0x07C6504D1374F37D",
+  "0x06560F1CB7F329FB",
+  "0x7B3B9B78F3CF7A4F",
+  "0xABEC95B8BA7BF0E2",
+  "0xDDA685B6B7D2C752",
+  "0x4E44B0C004E0A998",
+  "0x48BF71D35C88902B"
+ ],
+ "kernel_log_fpga_before": [
+  "[421008.935981] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421017.473260] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421026.060416] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421034.643138] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421043.193709] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager"
+ ],
+ "fpga_state_before": "operating",
+ "regs_original_image": {
+  "0x00": "0x986BFE56",
+  "0x04": "0x9739D3C9",
+  "0x08": "0x00000000",
+  "0x0C": "0x00000000",
+  "0x10": "0x00080804",
+  "0x14": "0x00000000",
+  "0x30": "0x00000000",
+  "0x34": "0x00000017",
+  "0x40": "0x00000000",
+  "0x44": "0x0000037E"
+ },
+ "server_functions_on_original_image": {
+  "measure_apuf_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 177.4
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "us": 129.9
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "us": 125.4
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 121.6
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "us": 122.3
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 119.0
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "us": 120.6
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "us": 121.6
+    }
+   ],
+   "total_s": 0.0013
+  },
+  "measure_ff_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "us": 131.8
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 120.4
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 120.9
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 118.7
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "us": 120.9
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "us": 119.0
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "us": 119.4
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "us": 118.0
+    }
+   ],
+   "total_s": 0.0012
+  },
+  "measure_one": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": 1,
+     "us": 105.4
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": 0,
+     "us": 101.3
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": 0,
+     "us": 100.1
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": 1,
+     "us": 99.7
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": 0,
+     "us": 99.2
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": 1,
+     "us": 97.8
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": 1,
+     "us": 98.0
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": 1,
+     "us": 98.9
+    }
+   ],
+   "total_s": 0.001
+  }
+ },
+ "pilot_image_load": {
+  "utc_unaligned": "2020-12-06T18:45:17.078Z",
+  "uptime_s": 509300.92,
+  "duration_s": 0.542,
+  "fpga_state": "operating"
+ },
+ "regs_pilot_image": {
+  "0x00": "0x01104000",
+  "0x04": "0x00000000",
+  "0x08": "0x00000000",
+  "0x0C": "0x00000000",
+  "0x10": "0x00000000",
+  "0x14": "0x00000000",
+  "0x30": "0x00000000",
+  "0x34": "0x00000000",
+  "0x40": "0x20200810",
+  "0x44": "0x00000000"
+ },
+ "server_functions_on_pilot_image": {
+  "measure_apuf_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 155.7
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 124.5
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 120.9
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 119.7
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 118.5
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 119.0
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 118.0
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 148.3
+    }
+   ],
+   "total_s": 0.0012
+  },
+  "measure_ff_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 122.8
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 119.2
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 118.3
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 118.5
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 117.8
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 118.5
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 117.5
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "us": 119.9
+    }
+   ],
+   "total_s": 0.0012
+  },
+  "measure_one": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "error": "ProtocolError: PUF measurement timeout (busy stuck); PL \u672a\u914d\u7f6e?",
+     "us": 2030089.9
+    }
+   ],
+   "total_s": 2.0302
+  }
+ },
+ "regs_pilot_image_after": {
+  "0x00": "0x01104000",
+  "0x04": "0x22A5BC15",
+  "0x08": "0x00000001",
+  "0x0C": "0x00000000",
+  "0x10": "0x00000000",
+  "0x14": "0x00000000",
+  "0x30": "0x00000000",
+  "0x34": "0x00000000",
+  "0x40": "0x20200810",
+  "0x44": "0x00000000"
+ },
+ "restore": {
+  "utc_unaligned": "2020-12-06T18:45:23.037Z",
+  "uptime_s": 509306.87,
+  "duration_s": 3.79,
+  "bit_sha256": "224cc1fdd3234b070ef7f6568c21fecf1683cbe45508593597e3e2b1bb7b26dd",
+  "fpga_state": "operating"
+ },
+ "regs_original_image_after_restore": {
+  "0x00": "0x00000000",
+  "0x04": "0x00000000",
+  "0x08": "0x00000000",
+  "0x0C": "0x00000000",
+  "0x10": "0x00080804",
+  "0x14": "0x00000000",
+  "0x30": "0x00000000",
+  "0x34": "0x00000000",
+  "0x40": "0x00000000",
+  "0x44": "0x00000000"
+ },
+ "server_functions_on_original_image_after_restore": {
+  "measure_apuf_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 148.8
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "us": 125.4
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "us": 122.8
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 121.4
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "us": 135.7
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 122.3
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "us": 121.8
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "us": 120.2
+    }
+   ],
+   "total_s": 0.0012
+  },
+  "measure_ff_lanes": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "us": 125.4
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 121.4
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "us": 118.7
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "us": 118.7
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "us": 119.2
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "us": 121.1
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "us": 121.4
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "us": 120.6
+    }
+   ],
+   "total_s": 0.0012
+  },
+  "measure_one": {
+   "rows": [
+    {
+     "challenge": "0x22A5BC15BCD9C6CF",
+     "result": 1,
+     "us": 103.2
+    },
+    {
+     "challenge": "0x07C6504D1374F37D",
+     "result": 0,
+     "us": 100.4
+    },
+    {
+     "challenge": "0x06560F1CB7F329FB",
+     "result": 0,
+     "us": 101.1
+    },
+    {
+     "challenge": "0x7B3B9B78F3CF7A4F",
+     "result": 1,
+     "us": 100.1
+    },
+    {
+     "challenge": "0xABEC95B8BA7BF0E2",
+     "result": 0,
+     "us": 100.4
+    },
+    {
+     "challenge": "0xDDA685B6B7D2C752",
+     "result": 1,
+     "us": 98.9
+    },
+    {
+     "challenge": "0x4E44B0C004E0A998",
+     "result": 1,
+     "us": 99.2
+    },
+    {
+     "challenge": "0x48BF71D35C88902B",
+     "result": 1,
+     "us": 100.1
+    }
+   ],
+   "total_s": 0.001
+  }
+ },
+ "kernel_log_fpga_after": [
+  "[421008.935981] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421017.473260] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421026.060416] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421034.643138] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421043.193709] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+  "[509300.459053] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+  "[509306.225071] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager"
+ ]
+}
