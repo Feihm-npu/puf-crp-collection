@@ -1,0 +1,1802 @@
+{
+ "after_capture": {
+  "cfg": "0x00080804",
+  "fpga_state": "operating",
+  "id": "0x02204003",
+  "kernel_log_fpga": [
+   "[514775.424379] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[514807.833221] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[514844.325205] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager"
+  ],
+  "seq": [
+   1540000,
+   720896
+  ],
+  "uptime_s": 515565.83,
+  "utc_unaligned": "2020-12-06T20:29:41.991Z",
+  "xadc": {
+   "die_temp_c": 57.214,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9932,
+   "vccpint_v": 0.9902
+  }
+ },
+ "before_programming": {
+  "firmware_files": [
+   {
+    "name": "PUF.bin",
+    "sha256": "f0a34b8ec1df01c6e991742f7ce83763cc219509305539a76fceec2f9e269ffb",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_1020.bin",
+    "sha256": "014fae33bc3df00f3cbcfc6eb0af93cebaae9f32e844a4f180ffb06bc9284c98",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_XOR.bin",
+    "sha256": "98fd76313c0587ba8a128b6858c74156e483e6d233a8bd836ea95bc3a670e8a5",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_XOR2.bin",
+    "sha256": "088c1e2faec972e26b44d758696bedc0327f6e897d2698a443deaeccec352049",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_XOR7_stable.bin",
+    "sha256": "91e87c9c80584b45a7312f32ed752044f4b4dd20ce85e380846e2ad4d8df3189",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_XOR7_stable2.bin",
+    "sha256": "91e87c9c80584b45a7312f32ed752044f4b4dd20ce85e380846e2ad4d8df3189",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_axi.bin",
+    "sha256": "950d7f5436a85053d043d8b0bfa7b4cebd7a70024958968f7d5b2aa451c362e7",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_check.bin",
+    "sha256": "5bf3c93c27466593b3ff1340978283e17f91abd776612cefea43da3b8c49a398",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_debug.bin",
+    "sha256": "0a8148a9b731ddd2cfadb850a5e2723ec62aaf5370d6a0696fbec629154f301f",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_debug_test.bin",
+    "sha256": "55a12bd80fb827a9b0534c68739c7fc3e73bdcba7a0ded9a996836984e338155",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_no_opt.bin",
+    "sha256": "3ce0eb65cc488ae87a82f2637825e30444c83716a74fa2731926a3b91f6d4cdb",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_no_opt_v2.bin",
+    "sha256": "c9022bc0ed6c2f6509e6b8dd9a7dec4181d92ec170a28389e8972738f6420ddd",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_only_C.bin",
+    "sha256": "11c612c4517f5fa38a6eee7bc396e9bb8e7e3dcc7cfea3306e9340ea3c933960",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_only_C2.bin",
+    "sha256": "cbf4f639958f7ce47e0076bb8e32f33d75695270341f59b6e7c001f831605161",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v10.bin",
+    "sha256": "179bc09131d12abc6e7131280feb2ad6c917b3e6f15d31b65cfff070bd69a612",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v11.bin",
+    "sha256": "17826a017d63204aca97037be1aae951efe37b9efb96a88325d60256352a6bbe",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v12.bin",
+    "sha256": "6ae57ed1cd21110753dde865b75d879bd849b2e9eebf7c93b3daa0f001a70867",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v13.bin",
+    "sha256": "622d36e605eefc67f857efc37c8932e71abef62bd4b2392f3933638398075fa3",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v14.bin",
+    "sha256": "965d741efa5c8cb72ee54fcf2ece3fb7cfb61d37a4326605dae62f020c0ba285",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v15.bin",
+    "sha256": "70165e6bb7a972c561d89175d3a3b9cc234a39561685fcb93fa847cd0ad2a14f",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v16.bin",
+    "sha256": "ab076a1872aa378f0a7b0a4f1a3f28e5151a52bac88aff298c6823d84dac3fc7",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v17.bin",
+    "sha256": "6a93fa2bcefb0841bffbcd86e954db429c5ef0f212d5b59300f717ee3712dc4c",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v2.bin",
+    "sha256": "17826a017d63204aca97037be1aae951efe37b9efb96a88325d60256352a6bbe",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v3.bin",
+    "sha256": "0354fb4a13f5c4f2b437cc2c731e79d2c8e2fad3599a138cbc764efac7cec872",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v4.bin",
+    "sha256": "377905e1679619be429a8108c09c44d64d5072e4a25e33cd2c14713d8fd7e298",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v5.bin",
+    "sha256": "55d7f630ced4ddba56a88f36ff336cef3730050c79f0805e8cefb9175067cbdd",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v6.bin",
+    "sha256": "57fafe61712554acced1e3db5bc53385a605c54ba79923a83f402e1f754c243e",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v7.bin",
+    "sha256": "469ef75de07f00b5c3b5e9766b20e1d0fe59bc93bd3ecd9bb3749e92047bf4e6",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v7_ni.bin",
+    "sha256": "d791b5a8955814bb8193fbda2806556558d38ffc4e6ba6186aba1071ef9cf630",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v8.bin",
+    "sha256": "e455cea39db3eb173293b4466b4546569dbb8be6e905f769440c3260edb4ac1b",
+    "size": 2083740
+   },
+   {
+    "name": "PUF_v9.bin",
+    "sha256": "683377dd65531efadd9debbbffc7b28e649d29a3e1c03273548e71560e1dfc8e",
+    "size": 2083740
+   },
+   {
+    "name": "axi_gpio.bin",
+    "sha256": "ac62f2f0cdb7d68f723bd5f23a573c3e4b1f69fd42b5071fc8d5e482db781b45",
+    "size": 2083740
+   },
+   {
+    "name": "base.bin",
+    "sha256": "c73e1ae737496082cc9f2275290ac14233623c9973d0d48782c4654fbef92bef",
+    "size": 2083740
+   },
+   {
+    "name": "breath_led.bin",
+    "sha256": "6fb8eaf7a6d69806e2fedc85594dd6ccd36a637bc0effb83baeb43da8b55035a",
+    "size": 2083740
+   },
+   {
+    "name": "dma.bin",
+    "sha256": "f80ac718f010d7d0b355277d62f93d82daa98ea22205f59ac73da9bd7a33a5d1",
+    "size": 2083740
+   },
+   {
+    "name": "dma_tutorial.bin",
+    "sha256": "a60dcba2a3ffa0ceefbeba261b82b29837fc5d6f94c10b3b78b8867f4d46c28e",
+    "size": 4045564
+   },
+   {
+    "name": "dma_v3.bin",
+    "sha256": "f80ac718f010d7d0b355277d62f93d82daa98ea22205f59ac73da9bd7a33a5d1",
+    "size": 2083740
+   },
+   {
+    "name": "fifo.bin",
+    "sha256": "0822c1b04f28e15fadc037ff3d2eb44ba30ac497e06844829147146f585b3d16",
+    "size": 2083740
+   },
+   {
+    "name": "fifo1018.bin",
+    "sha256": "e612534d897196134b86ad9417d980da4260e760f6963d7e57f25926ee118403",
+    "size": 2083740
+   },
+   {
+    "name": "fifo_1019.bin",
+    "sha256": "8a134100e1c9a1ea02629b132d0712a0d2c5e61025c7caa9d1bc550b99c0102c",
+    "size": 2083740
+   },
+   {
+    "name": "fifo_1019_64.bin",
+    "sha256": "9119c7fe4b761e1c384a16c21952f613d033e7165ae564775ef190857a897612",
+    "size": 2083740
+   },
+   {
+    "name": "fifo_intr.bin",
+    "sha256": "00471d26510971c1eae3d86fdedb2a510a6c8244d4cf16e3b534bd63e310df49",
+    "size": 2083740
+   },
+   {
+    "name": "fifo_tt.bin",
+    "sha256": "41e3bca3d09a39435a5ea73cb3afb532203433975872e255ac7f308820866cf0",
+    "size": 2083740
+   },
+   {
+    "name": "fifo_ttt.bin",
+    "sha256": "41e3bca3d09a39435a5ea73cb3afb532203433975872e255ac7f308820866cf0",
+    "size": 2083740
+   },
+   {
+    "name": "microblaze.bin",
+    "sha256": "a4a4b188219fd2411b400d09740af723a9df262f72b6a3bb347bbbab8c9b8317",
+    "size": 2083740
+   },
+   {
+    "name": "phanfw.bin",
+    "sha256": "68a55514b067dda5a1d12b8f8b27ce44a0046486890d2c517a9402b9316c06fb",
+    "size": 1845305
+   },
+   {
+    "name": "ps_gpio.bin",
+    "sha256": "da2340d9bc83f1cdf53d3ea3e51872ad2f2885b9ad30382305e4a624b5684765",
+    "size": 2083740
+   },
+   {
+    "name": "puf-ff-quality.GNyWAQIJ_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "name": "puf-ff-quality.GNyWAQIJ_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "name": "puf-ff-quality.GNyWAQIJ_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "name": "puf-ff-quality.GNyWAQIJ_restore.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   },
+   {
+    "name": "puf1015.bin",
+    "sha256": "449a6cc12a09faaef84e9e491baa2ffb675181aa1f6771b599774e92ea00540f",
+    "size": 2083740
+   },
+   {
+    "name": "puf1017.bin",
+    "sha256": "099a7c8c5683156b7791b372cf5952b7d611efb8e7fbdb1f86f9dc02db2f2edc",
+    "size": 2083740
+   },
+   {
+    "name": "puf1018.bin",
+    "sha256": "bc01a9cb35bd60d832dc9d6c3ffaf91664eec0a81f92f3eb972105c593af5450",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E1_apuf_k64.bin",
+    "sha256": "922cf1aa1f30a706fe3b33dc37acda40202d09ae2ef1a86705f6f162d9a40514",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E1_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E1_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E1_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E2_apuf_k16.bin",
+    "sha256": "01d09580b38249b98be6e4f53183b0ae5e5016b42fb6b8ef08cdb87feb2c5113",
+    "size": 2083740
+   },
+   {
+    "name": "puf_E2_apuf_k64.bin",
+    "sha256": "922cf1aa1f30a706fe3b33dc37acda40202d09ae2ef1a86705f6f162d9a40514",
+    "size": 2083740
+   },
+   {
+    "name": "puf_flam.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   },
+   {
+    "name": "puf_multi.bin",
+    "sha256": "cc11442b2f01ad0cc6b34103df6c5066537e5f7d2a5e29c342b3cf78a51847b7",
+    "size": 2083740
+   },
+   {
+    "name": "puf_v1.bin",
+    "sha256": "98c0b591be23b19fb331649a905fe1c57b8e4416d67ec13cb79ce5fcf6d471f7",
+    "size": 2083740
+   },
+   {
+    "name": "puf_v2.bin",
+    "sha256": "4990b24907f1ad0814a4b2d1d1f67320f41b79b43c04c46c9ab6e8a2e934f2f5",
+    "size": 2083740
+   },
+   {
+    "name": "resizer.bin",
+    "sha256": "e66c69c5d30a39ae059c247b70da3e4c563e0f382d40712954b458438937f39f",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf.bin",
+    "sha256": "62a3ef525507f80ee6b6d9b3d6df18bebed58967c05314dc39adb21baa5dbb7f",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf_v2.bin",
+    "sha256": "9c7f87baea0773cf62a0873c46406d6d80cca4d3967b7d35349e95a8539dc030",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf_v3.bin",
+    "sha256": "8dce6234dd0603ea12277919523003ba9d4e4c8763f555fddb40431cc2609797",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf_v4.bin",
+    "sha256": "e0b9299286f5bf4467740e5d20608d1db9e862940e7ce2f15ea06bd84d53d425",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf_v5.bin",
+    "sha256": "58269057baee14dd94370a8591d4611b78e36c81a4164914f0efd241b11a84c9",
+    "size": 2083740
+   },
+   {
+    "name": "spongepuf_v6.bin",
+    "sha256": "0e0264563c3376b86d779dc00ec683529e106f3b00d1089472684362291ca044",
+    "size": 2083740
+   },
+   {
+    "name": "spuf.bin",
+    "sha256": "de3424e7df6217cbd23923ece72daf41ccd870d521e740e0cde696bf82af6921",
+    "size": 2083740
+   },
+   {
+    "name": "system_wrapper.bin",
+    "sha256": "d645eec9d1b34d9e1d57287712a97304181bbfdc72c77d11d59f9f13a47edb0f",
+    "size": 4045564
+   },
+   {
+    "name": "vpu_d.bin",
+    "sha256": "478327265920f8e99104b505aba6765d7570229374374cc012384db6bb50a454",
+    "size": 2977008
+   },
+   {
+    "name": "z7010_rel.EOcH1cic_ff_24_40.bin",
+    "sha256": "f867a7c1caaaae16b2180118b6e3ade205fbd1032de1a753f6350e3b4b5bbc31",
+    "size": 2083740
+   },
+   {
+    "name": "z7010_rel.EOcH1cic_ff_4_8.bin",
+    "sha256": "4316a3b627106e02f14d1df3c30ccc7dc204e13942ad157a59535c26ec2d1915",
+    "size": 2083740
+   },
+   {
+    "name": "z7010_rel.EOcH1cic_ff_8_12.bin",
+    "sha256": "e04c98ff5b854f3d8196f2c06bde67bf657081d80bd33c9b0a780061c45e0797",
+    "size": 2083740
+   },
+   {
+    "name": "z7010_rel.EOcH1cic_restore.bin",
+    "sha256": "4d793dd863272e9978ab7319a57104edbb0260f0c466bcd5bd499aa94397514d",
+    "size": 2083740
+   }
+  ],
+  "fpga_state": "operating",
+  "kernel_log_fpga": [
+   "[    1.326862] fpga_manager fpga0: Xilinx Zynq FPGA Manager registered",
+   "[   44.403636] fpga_manager fpga0: writing base.bin to Xilinx Zynq FPGA Manager",
+   "[21058.233224] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21069.966217] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21101.034985] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21175.103630] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21588.113535] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21621.835578] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21677.577914] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21733.599282] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21789.548717] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21811.467292] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21823.311348] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21841.569159] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[21873.131918] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22875.762168] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[22944.508247] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23064.247788] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23215.446206] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23250.970719] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23327.425022] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[23372.850279] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[269460.664228] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269492.395168] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[269768.888801] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273195.424822] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273264.746559] fpga_manager fpga0: writing puf_E1_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[273307.627010] fpga_manager fpga0: writing puf_E1_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[273350.600546] fpga_manager fpga0: writing puf_E1_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[273393.556993] fpga_manager fpga0: writing puf_E1_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273433.734899] fpga_manager fpga0: writing puf_E2_apuf_k64.bin to Xilinx Zynq FPGA Manager",
+   "[273474.479522] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[315229.093822] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[315235.292038] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[315241.445412] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[315247.647393] fpga_manager fpga0: writing puf-ff-quality.GNyWAQIJ_restore.bin to Xilinx Zynq FPGA Manager",
+   "[399360.877483] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_24_40.bin to Xilinx Zynq FPGA Manager",
+   "[399366.927486] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_8_12.bin to Xilinx Zynq FPGA Manager",
+   "[399372.973764] fpga_manager fpga0: writing z7010_rel.EOcH1cic_ff_4_8.bin to Xilinx Zynq FPGA Manager",
+   "[399379.014189] fpga_manager fpga0: writing z7010_rel.EOcH1cic_restore.bin to Xilinx Zynq FPGA Manager",
+   "[421008.935981] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421017.473260] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421026.060416] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421034.643138] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421043.193709] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[421056.523406] fpga_manager fpga0: writing quality_pilot_Bz3jx7XC.bin to Xilinx Zynq FPGA Manager",
+   "[509300.459053] fpga_manager fpga0: writing puf_E2_apuf_k16.bin to Xilinx Zynq FPGA Manager",
+   "[509306.225071] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[509364.848163] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[513609.555471] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[513652.077410] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[513704.864604] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[514080.338765] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[514371.279558] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[514403.852128] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[514429.486613] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[514448.472249] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager",
+   "[514775.424379] fpga_manager fpga0: writing puf_multi.bin to Xilinx Zynq FPGA Manager",
+   "[514807.833221] fpga_manager fpga0: writing puf_flam.bin to Xilinx Zynq FPGA Manager"
+  ],
+  "uptime_s": 514836.13,
+  "utc_unaligned": "2020-12-06T20:17:32.292Z",
+  "xadc": {
+   "die_temp_c": 55.368,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9924,
+   "vccpint_v": 0.9902
+  }
+ },
+ "bit_path": "system_wrapper_multi.bit",
+ "bit_sha256": "ecc9e8f8f5ce573e023c337623d7e74d55d66b3f6ce364f509dcb82b2909704d",
+ "board_python": "3.6.5",
+ "boot_id": "b0ba8bdc-2c46-4844-97f8-1f78af736e72",
+ "cfg_register": "0x00080804",
+ "files": {
+  "E1_apuf_k64_resp_u32.npy": {
+   "bytes": 440080,
+   "sha256": "eee829b86a601e5cae7c696bf9f1b43765d4d1b2b4e91f4dc593d70a140230ff"
+  },
+  "E1_ff_24_40_resp_u32.npy": {
+   "bytes": 440080,
+   "sha256": "bb05cffa13dd1459ea66e923a927b48b4d7a76b70f6b8003640197c53f54a349"
+  },
+  "E1_ff_24_40_tap_u32.npy": {
+   "bytes": 440080,
+   "sha256": "8db26d30a9259d8b86360d0c22c4d9be10c7386177e799614ede88507ccb2352"
+  },
+  "E1_ff_4_8_resp_u32.npy": {
+   "bytes": 440080,
+   "sha256": "557b7029e2f1249c2078cb7fa71ccdd7914c00c2129702f48ca7c4676bbbecdc"
+  },
+  "E1_ff_4_8_tap_u32.npy": {
+   "bytes": 440080,
+   "sha256": "fcd0d56a41457b70ee272c8a0e943ec52dcd70abd2ef1933c3c85befc6194522"
+  },
+  "E1_ff_8_12_resp_u32.npy": {
+   "bytes": 440080,
+   "sha256": "52152a5911374af2850f479bf7bd811eebc4db96802abc7f70d1e274d7820889"
+  },
+  "E1_ff_8_12_tap_u32.npy": {
+   "bytes": 440080,
+   "sha256": "4dc6f2b4d5e3ba10c514ce028ebc88e1410293a6cc00bbe70c783c0ce6a026d2"
+  },
+  "E2_apuf_k16_resp_hi_u32.npy": {
+   "bytes": 2883664,
+   "sha256": "acb2fa36197574a66d6332a5b97489ecb80e55b967727dc8f3ae0f29c0e96f2b"
+  },
+  "E2_apuf_k16_resp_u32.npy": {
+   "bytes": 2883664,
+   "sha256": "9155e15e373d29589a23f8cfbea941bb06687d1ec255f336273a6d1a1555b130"
+  },
+  "E2_apuf_k64_resp_u32.npy": {
+   "bytes": 4400080,
+   "sha256": "56cce4b5115a2480c53ac25f476a6fc597548e729e57e3773e7f904855d33325"
+  }
+ },
+ "finished_utc_unaligned": "2020-12-06T20:29:42.423Z",
+ "host_utc_at_start": "2026-12-27T11:10:31Z",
+ "id_register": "0x02204003",
+ "jobs": {
+  "E1_apuf_k64": {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "duration_s": 4.311,
+   "files": {
+    "E1_apuf_k64_resp_u32.npy": 440080
+   },
+   "finished_utc_unaligned": "2020-12-06T20:27:47.153Z",
+   "mode": 0,
+   "n_challenges": 10000,
+   "ones_per_position": [
+    63713,
+    60591,
+    67424,
+    63771,
+    66813,
+    63015,
+    70027,
+    67087,
+    60170,
+    62723,
+    63542,
+    60980,
+    66584,
+    67669,
+    63589,
+    63712,
+    69966,
+    64913,
+    67016,
+    65514,
+    64649,
+    67437,
+    63232,
+    63220,
+    63247,
+    63705,
+    66546,
+    59211,
+    64013,
+    64756,
+    67697,
+    64681
+   ],
+   "polls": 0,
+   "positions": 32,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 0.3878,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:27:42.554Z",
+     "xadc": {
+      "die_temp_c": 55.368,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3844,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:27:42.943Z",
+     "xadc": {
+      "die_temp_c": 55.614,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3839,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:27:43.332Z",
+     "xadc": {
+      "die_temp_c": 55.614,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3869,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:27:43.724Z",
+     "xadc": {
+      "die_temp_c": 55.614,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3873,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:27:44.117Z",
+     "xadc": {
+      "die_temp_c": 55.614,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 0.3874,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:27:44.509Z",
+     "xadc": {
+      "die_temp_c": 55.491,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3876,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:27:44.902Z",
+     "xadc": {
+      "die_temp_c": 55.861,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3879,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:27:45.294Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3872,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:27:45.687Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3875,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:27:46.079Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.3875,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:27:46.472Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    }
+   ],
+   "seq_after": 110000,
+   "seq_before": 0,
+   "started_utc_unaligned": "2020-12-06T20:27:42.166Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 39.19,
+   "xadc_end": {
+    "die_temp_c": 55.984,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 55.368,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.991
+   }
+  },
+  "E1_ff_24_40": {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "duration_s": 5.174,
+   "files": {
+    "E1_ff_24_40_resp_u32.npy": 440080,
+    "E1_ff_24_40_tap_u32.npy": 440080
+   },
+   "finished_utc_unaligned": "2020-12-06T20:27:53.369Z",
+   "mode": 1,
+   "n_challenges": 10000,
+   "ones_per_position": [
+    63004,
+    60838,
+    66473,
+    63937,
+    66032,
+    62671,
+    70070,
+    66402,
+    58604,
+    61631,
+    63618,
+    60393,
+    66110,
+    66787,
+    62023,
+    63427,
+    69090,
+    63837,
+    65793,
+    65104,
+    63811,
+    66444,
+    63447,
+    62793,
+    62989,
+    63247,
+    65886,
+    59385,
+    63053,
+    63459,
+    67476,
+    64042
+   ],
+   "polls": 0,
+   "positions": 32,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 0.4583,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:27:48.006Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4804,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:27:48.491Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9888
+     }
+    },
+    {
+     "duration_s": 0.488,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:27:48.984Z",
+     "xadc": {
+      "die_temp_c": 56.353,
+      "vccbram_v": 0.991,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9888
+     }
+    },
+    {
+     "duration_s": 0.4684,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:27:49.464Z",
+     "xadc": {
+      "die_temp_c": 56.353,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 0.4875,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:27:49.956Z",
+     "xadc": {
+      "die_temp_c": 56.353,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4537,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:27:50.415Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4536,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:27:50.873Z",
+     "xadc": {
+      "die_temp_c": 55.861,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4546,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:27:51.333Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4535,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:27:51.791Z",
+     "xadc": {
+      "die_temp_c": 55.861,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4539,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:27:52.250Z",
+     "xadc": {
+      "die_temp_c": 55.737,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4605,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:27:52.715Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.991,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9895
+     }
+    }
+   ],
+   "seq_after": 220000,
+   "seq_before": 110000,
+   "started_utc_unaligned": "2020-12-06T20:27:47.547Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 47.04,
+   "xadc_end": {
+    "die_temp_c": 56.353,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 55.861,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.9902
+   }
+  },
+  "E1_ff_4_8": {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "duration_s": 5.174,
+   "files": {
+    "E1_ff_4_8_resp_u32.npy": 440080,
+    "E1_ff_4_8_tap_u32.npy": 440080
+   },
+   "finished_utc_unaligned": "2020-12-06T20:28:05.490Z",
+   "mode": 4,
+   "n_challenges": 10000,
+   "ones_per_position": [
+    63822,
+    60170,
+    67741,
+    63608,
+    66362,
+    63028,
+    69875,
+    66830,
+    60720,
+    62177,
+    63227,
+    61303,
+    66910,
+    66985,
+    63063,
+    63961,
+    69465,
+    64951,
+    66398,
+    64761,
+    64571,
+    67496,
+    63807,
+    63049,
+    63009,
+    63897,
+    66390,
+    59835,
+    63821,
+    64652,
+    67319,
+    64710
+   ],
+   "polls": 0,
+   "positions": 32,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 0.4924,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:28:00.258Z",
+     "xadc": {
+      "die_temp_c": 56.476,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 0.4695,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:28:00.733Z",
+     "xadc": {
+      "die_temp_c": 56.599,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.991,
+      "vccpint_v": 0.9888
+     }
+    },
+    {
+     "duration_s": 0.4875,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:28:01.226Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9888
+     }
+    },
+    {
+     "duration_s": 0.4635,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:28:01.694Z",
+     "xadc": {
+      "die_temp_c": 56.476,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4581,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:28:02.157Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4582,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:28:02.620Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4579,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:28:03.083Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4581,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:28:03.546Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4581,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:28:04.009Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4585,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:28:04.472Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4574,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:28:04.935Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    }
+   ],
+   "seq_after": 440000,
+   "seq_before": 330000,
+   "started_utc_unaligned": "2020-12-06T20:27:59.766Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 47.04,
+   "xadc_end": {
+    "die_temp_c": 56.23,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.991
+   },
+   "xadc_start": {
+    "die_temp_c": 56.23,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.991
+   }
+  },
+  "E1_ff_8_12": {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "duration_s": 5.064,
+   "files": {
+    "E1_ff_8_12_resp_u32.npy": 440080,
+    "E1_ff_8_12_tap_u32.npy": 440080
+   },
+   "finished_utc_unaligned": "2020-12-06T20:27:59.372Z",
+   "mode": 2,
+   "n_challenges": 10000,
+   "ones_per_position": [
+    63445,
+    60231,
+    66698,
+    63045,
+    66348,
+    63140,
+    69401,
+    66131,
+    59682,
+    62411,
+    62663,
+    61139,
+    66323,
+    66836,
+    62958,
+    63655,
+    69078,
+    64326,
+    66297,
+    65062,
+    63636,
+    66922,
+    63422,
+    62936,
+    62888,
+    63831,
+    66201,
+    58954,
+    63721,
+    64258,
+    67432,
+    65131
+   ],
+   "polls": 0,
+   "positions": 32,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 0.4568,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:27:54.220Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 0.4539,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:27:54.679Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4537,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:27:55.137Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.457,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:27:55.599Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4595,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:27:56.064Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4598,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:27:56.529Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4534,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:27:56.987Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4537,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:27:57.446Z",
+     "xadc": {
+      "die_temp_c": 55.861,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 0.4534,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:27:57.905Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4537,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:27:58.363Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 0.4539,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:27:58.822Z",
+     "xadc": {
+      "die_temp_c": 55.984,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9895
+     }
+    }
+   ],
+   "seq_after": 330000,
+   "seq_before": 220000,
+   "started_utc_unaligned": "2020-12-06T20:27:53.763Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 46.04,
+   "xadc_end": {
+    "die_temp_c": 55.984,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9932,
+    "vccpint_v": 0.9902
+   },
+   "xadc_start": {
+    "die_temp_c": 56.107,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9917,
+    "vccpint_v": 0.9902
+   }
+  },
+  "E2_apuf_k16": {
+   "bank": 1,
+   "challenge_file": "E2_k16_all65536.csv.gz",
+   "challenge_file_sha256": "8541e6bf5b03ac1b17b32fce31b5408917d39586c6bbed370c6eb66d60c0195e",
+   "duration_s": 32.881,
+   "files": {
+    "E2_apuf_k16_resp_hi_u32.npy": 2883664,
+    "E2_apuf_k16_resp_u32.npy": 2883664
+   },
+   "finished_utc_unaligned": "2020-12-06T20:29:41.986Z",
+   "mode": 0,
+   "n_challenges": 65536,
+   "ones_per_position": [
+    452559,
+    431614,
+    450382,
+    385046,
+    460731,
+    374022,
+    429155,
+    477826,
+    404010,
+    429898,
+    419035,
+    461738,
+    416966,
+    401472,
+    405814,
+    391529,
+    502244,
+    408268,
+    432960,
+    446965,
+    442688,
+    435363,
+    402258,
+    433469,
+    568398,
+    424183,
+    435107,
+    409912,
+    417865,
+    410296,
+    421352,
+    395323,
+    397595,
+    419809,
+    402475,
+    339423,
+    405561,
+    381486,
+    389782,
+    432246,
+    473087,
+    383343,
+    489399,
+    392051,
+    436500,
+    399498,
+    491191,
+    454571,
+    413025,
+    402484,
+    433035,
+    387949,
+    414646,
+    520878,
+    383179,
+    394656,
+    437227,
+    430486,
+    402966,
+    437683,
+    448481,
+    430266,
+    408981,
+    466358
+   ],
+   "polls": 0,
+   "positions": 64,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 2.9644,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:29:03.446Z",
+     "xadc": {
+      "die_temp_c": 56.599,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 2.9396,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:29:06.391Z",
+     "xadc": {
+      "die_temp_c": 56.845,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 2.9915,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:29:09.388Z",
+     "xadc": {
+      "die_temp_c": 56.968,
+      "vccbram_v": 0.991,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.988
+     }
+    },
+    {
+     "duration_s": 3.0842,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:29:12.483Z",
+     "xadc": {
+      "die_temp_c": 56.845,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 2.9371,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:29:15.425Z",
+     "xadc": {
+      "die_temp_c": 56.845,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 2.9559,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:29:18.386Z",
+     "xadc": {
+      "die_temp_c": 56.968,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 2.9958,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:29:21.399Z",
+     "xadc": {
+      "die_temp_c": 57.46,
+      "vccbram_v": 0.991,
+      "vccint_v": 0.991,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 3.0452,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:29:24.449Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 2.9367,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:29:27.391Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 2.9374,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:29:30.333Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 3.0195,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:29:33.358Z",
+     "xadc": {
+      "die_temp_c": 57.337,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    }
+   ],
+   "seq_after": 720896,
+   "seq_before": 0,
+   "started_utc_unaligned": "2020-12-06T20:29:00.482Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 45.61,
+   "xadc_end": {
+    "die_temp_c": 57.091,
+    "vccbram_v": 0.9932,
+    "vccint_v": 0.9932,
+    "vccpint_v": 0.9895
+   },
+   "xadc_start": {
+    "die_temp_c": 56.845,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.991
+   }
+  },
+  "E2_apuf_k64": {
+   "bank": 0,
+   "challenge_file": "E2_k64_n100000.csv.gz",
+   "challenge_file_sha256": "a6221bee4e1ab5bc3ba8df3871d0b3218135fd5ed8af0144a573945b3d08e524",
+   "duration_s": 42.691,
+   "files": {
+    "E2_apuf_k64_resp_u32.npy": 4400080
+   },
+   "finished_utc_unaligned": "2020-12-06T20:28:58.080Z",
+   "mode": 0,
+   "n_challenges": 100000,
+   "ones_per_position": [
+    624245,
+    605284,
+    672023,
+    637195,
+    654692,
+    624956,
+    702357,
+    656470,
+    594977,
+    620579,
+    634913,
+    605636,
+    663011,
+    669679,
+    626252,
+    635690,
+    694919,
+    637631,
+    666990,
+    644877,
+    642459,
+    663199,
+    637867,
+    616935,
+    631846,
+    641381,
+    659502,
+    598252,
+    636132,
+    640785,
+    674678,
+    646890
+   ],
+   "polls": 0,
+   "positions": 32,
+   "repeats": 11,
+   "rounds": [
+    {
+     "duration_s": 3.9383,
+     "round": 0,
+     "utc_unaligned": "2020-12-06T20:28:13.339Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 3.8332,
+     "round": 1,
+     "utc_unaligned": "2020-12-06T20:28:17.177Z",
+     "xadc": {
+      "die_temp_c": 56.23,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 3.8859,
+     "round": 2,
+     "utc_unaligned": "2020-12-06T20:28:21.068Z",
+     "xadc": {
+      "die_temp_c": 56.107,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 3.9111,
+     "round": 3,
+     "utc_unaligned": "2020-12-06T20:28:24.984Z",
+     "xadc": {
+      "die_temp_c": 56.353,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 3.8277,
+     "round": 4,
+     "utc_unaligned": "2020-12-06T20:28:28.817Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 3.8769,
+     "round": 5,
+     "utc_unaligned": "2020-12-06T20:28:32.699Z",
+     "xadc": {
+      "die_temp_c": 56.722,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 3.9159,
+     "round": 6,
+     "utc_unaligned": "2020-12-06T20:28:36.620Z",
+     "xadc": {
+      "die_temp_c": 56.599,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9932,
+      "vccpint_v": 0.991
+     }
+    },
+    {
+     "duration_s": 3.8284,
+     "round": 7,
+     "utc_unaligned": "2020-12-06T20:28:40.453Z",
+     "xadc": {
+      "die_temp_c": 56.599,
+      "vccbram_v": 0.9917,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.9895
+     }
+    },
+    {
+     "duration_s": 3.8661,
+     "round": 8,
+     "utc_unaligned": "2020-12-06T20:28:44.326Z",
+     "xadc": {
+      "die_temp_c": 56.599,
+      "vccbram_v": 0.991,
+      "vccint_v": 0.9917,
+      "vccpint_v": 0.988
+     }
+    },
+    {
+     "duration_s": 3.9237,
+     "round": 9,
+     "utc_unaligned": "2020-12-06T20:28:48.255Z",
+     "xadc": {
+      "die_temp_c": 56.353,
+      "vccbram_v": 0.9924,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    },
+    {
+     "duration_s": 3.8266,
+     "round": 10,
+     "utc_unaligned": "2020-12-06T20:28:52.087Z",
+     "xadc": {
+      "die_temp_c": 56.476,
+      "vccbram_v": 0.9932,
+      "vccint_v": 0.9924,
+      "vccpint_v": 0.9902
+     }
+    }
+   ],
+   "seq_after": 1540000,
+   "seq_before": 440000,
+   "started_utc_unaligned": "2020-12-06T20:28:09.401Z",
+   "unused_bits_zero": true,
+   "us_per_measurement": 38.81,
+   "xadc_end": {
+    "die_temp_c": 57.583,
+    "vccbram_v": 0.9917,
+    "vccint_v": 0.991,
+    "vccpint_v": 0.988
+   },
+   "xadc_start": {
+    "die_temp_c": 56.23,
+    "vccbram_v": 0.9924,
+    "vccint_v": 0.9924,
+    "vccpint_v": 0.9902
+   }
+  }
+ },
+ "limit": 0,
+ "n16": 64,
+ "n64": 32,
+ "numpy": "1.13.3",
+ "plan": [
+  {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "mode": 0,
+   "name": "E1_apuf_k64",
+   "read_taps": false,
+   "repeats": 11
+  },
+  {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "mode": 1,
+   "name": "E1_ff_24_40",
+   "read_taps": true,
+   "repeats": 11
+  },
+  {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "mode": 2,
+   "name": "E1_ff_8_12",
+   "read_taps": true,
+   "repeats": 11
+  },
+  {
+   "bank": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "mode": 4,
+   "name": "E1_ff_4_8",
+   "read_taps": true,
+   "repeats": 11
+  },
+  {
+   "bank": 0,
+   "challenge_file": "E2_k64_n100000.csv.gz",
+   "mode": 0,
+   "name": "E2_apuf_k64",
+   "read_taps": false,
+   "repeats": 11
+  },
+  {
+   "bank": 1,
+   "challenge_file": "E2_k16_all65536.csv.gz",
+   "mode": 0,
+   "name": "E2_apuf_k16",
+   "read_taps": false,
+   "repeats": 11
+  }
+ ],
+ "programmed": true,
+ "programming": {
+  "bin_sha256": "cc11442b2f01ad0cc6b34103df6c5066537e5f7d2a5e29c342b3cf78a51847b7",
+  "duration_s": 3.396,
+  "fpga_state_after": "operating",
+  "tag": "puf_multi",
+  "uptime_s": 514844.47,
+  "utc_unaligned": "2020-12-06T20:17:40.637Z"
+ },
+ "purpose": "CRP capture of the Z7010 E1/E2 image puf_orig_multi (configurable 64-stage chain x N64, apuf_core(16) x N16)",
+ "register_checks": "challenge read-back on 4 patterns, MODE one-hot filter: ok",
+ "script_sha256": "32d1e05534832e2ba94f0c11f80a86144dbbb96ff48408ff55eb77bc5c251936",
+ "seq_at_start": [
+  0,
+  0
+ ],
+ "server_module_sha256": "a057df2c6136e72ed9ae10be55dbcbc2ab12f8a16f15d656e7bc1e17c488c1c5",
+ "started_utc_unaligned": "2020-12-06T20:17:32.229Z",
+ "status": "complete",
+ "uptime_s_at_start": 514836.07,
+ "warmup": {
+  "finished_utc_unaligned": "2020-12-06T20:27:41.773Z",
+  "seconds": 600.0,
+  "started_utc_unaligned": "2020-12-06T20:17:41.702Z",
+  "xadc_end": {
+   "die_temp_c": 54.999,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9924,
+   "vccpint_v": 0.9902
+  },
+  "xadc_start": {
+   "die_temp_c": 55.491,
+   "vccbram_v": 0.9924,
+   "vccint_v": 0.9932,
+   "vccpint_v": 0.991
+  }
+ },
+ "warmup_s": 600.0
+}

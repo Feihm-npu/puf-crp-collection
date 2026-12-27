@@ -1,0 +1,52 @@
+{
+ "jobs": [
+  {
+   "name": "E1_apuf_k64",
+   "bank": 0,
+   "mode": 0,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "repeats": 11,
+   "read_taps": false
+  },
+  {
+   "name": "E1_ff_24_40",
+   "bank": 0,
+   "mode": 1,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "repeats": 11,
+   "read_taps": true
+  },
+  {
+   "name": "E1_ff_8_12",
+   "bank": 0,
+   "mode": 2,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "repeats": 11,
+   "read_taps": true
+  },
+  {
+   "name": "E1_ff_4_8",
+   "bank": 0,
+   "mode": 4,
+   "challenge_file": "E1_k64_n10000.csv.gz",
+   "repeats": 11,
+   "read_taps": true
+  },
+  {
+   "name": "E2_apuf_k64",
+   "bank": 0,
+   "mode": 0,
+   "challenge_file": "E2_k64_n100000.csv.gz",
+   "repeats": 11,
+   "read_taps": false
+  },
+  {
+   "name": "E2_apuf_k16",
+   "bank": 1,
+   "mode": 0,
+   "challenge_file": "E2_k16_all65536.csv.gz",
+   "repeats": 11,
+   "read_taps": false
+  }
+ ]
+}
