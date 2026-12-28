@@ -1,0 +1,84 @@
+[warmup] 2020-12-06T20:18:41.758Z uptime 514906 {"die_temp_c": 55.368, "vccint_v": 0.9917, "vccbram_v": 0.9917, "vccpint_v": 0.9888}
+[warmup] 2020-12-06T20:19:41.824Z uptime 514966 {"die_temp_c": 54.999, "vccint_v": 0.9924, "vccbram_v": 0.9924, "vccpint_v": 0.9902}
+[warmup] 2020-12-06T20:20:41.890Z uptime 515026 {"die_temp_c": 54.753, "vccint_v": 0.9924, "vccbram_v": 0.9924, "vccpint_v": 0.9902}
+[warmup] 2020-12-06T20:21:41.956Z uptime 515086 {"die_temp_c": 54.999, "vccint_v": 0.9924, "vccbram_v": 0.9932, "vccpint_v": 0.991}
+[warmup] 2020-12-06T20:22:42.018Z uptime 515146 {"die_temp_c": 55.737, "vccint_v": 0.9917, "vccbram_v": 0.9917, "vccpint_v": 0.9895}
+[warmup] 2020-12-06T20:23:42.078Z uptime 515206 {"die_temp_c": 55.245, "vccint_v": 0.9932, "vccbram_v": 0.9932, "vccpint_v": 0.9902}
+[warmup] 2020-12-06T20:24:42.144Z uptime 515266 {"die_temp_c": 54.876, "vccint_v": 0.9924, "vccbram_v": 0.9924, "vccpint_v": 0.9895}
+[warmup] 2020-12-06T20:25:42.210Z uptime 515326 {"die_temp_c": 54.876, "vccint_v": 0.9932, "vccbram_v": 0.9932, "vccpint_v": 0.9902}
+[warmup] 2020-12-06T20:26:42.275Z uptime 515386 {"die_temp_c": 55.245, "vccint_v": 0.9932, "vccbram_v": 0.9932, "vccpint_v": 0.991}
+[warmup] 2020-12-06T20:27:41.767Z uptime 515446 {"die_temp_c": 54.876, "vccint_v": 0.9932, "vccbram_v": 0.9932, "vccpint_v": 0.9902}
+[capture] E1_apuf_k64 round 1/11 10000 challenges in 0.39 s (39.3 us each)
+[capture] E1_apuf_k64 round 2/11 10000 challenges in 0.39 s (38.9 us each)
+[capture] E1_apuf_k64 round 3/11 10000 challenges in 0.39 s (38.9 us each)
+[capture] E1_apuf_k64 round 4/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 5/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 6/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 7/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 8/11 10000 challenges in 0.39 s (39.3 us each)
+[capture] E1_apuf_k64 round 9/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 10/11 10000 challenges in 0.39 s (39.2 us each)
+[capture] E1_apuf_k64 round 11/11 10000 challenges in 0.39 s (39.2 us each)
+[job done] E1_apuf_k64 ones per position [63713, 60591, 67424, 63771, 66813, 63015, 70027, 67087, 60170, 62723, 63542, 60980, 66584, 67669, 63589, 63712, 69966, 64913, 67016, 65514, 64649, 67437, 63232, 63220, 63247, 63705, 66546, 59211, 64013, 64756, 67697, 64681]
+[capture] E1_ff_24_40 round 1/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_24_40 round 2/11 10000 challenges in 0.49 s (48.6 us each)
+[capture] E1_ff_24_40 round 3/11 10000 challenges in 0.49 s (49.3 us each)
+[capture] E1_ff_24_40 round 4/11 10000 challenges in 0.47 s (47.3 us each)
+[capture] E1_ff_24_40 round 5/11 10000 challenges in 0.49 s (49.2 us each)
+[capture] E1_ff_24_40 round 6/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_24_40 round 7/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_24_40 round 8/11 10000 challenges in 0.46 s (45.9 us each)
+[capture] E1_ff_24_40 round 9/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_24_40 round 10/11 10000 challenges in 0.46 s (45.9 us each)
+[capture] E1_ff_24_40 round 11/11 10000 challenges in 0.47 s (46.7 us each)
+[job done] E1_ff_24_40 ones per position [63004, 60838, 66473, 63937, 66032, 62671, 70070, 66402, 58604, 61631, 63618, 60393, 66110, 66787, 62023, 63427, 69090, 63837, 65793, 65104, 63811, 66444, 63447, 62793, 62989, 63247, 65886, 59385, 63053, 63459, 67476, 64042]
+[capture] E1_ff_8_12 round 1/11 10000 challenges in 0.46 s (46.2 us each)
+[capture] E1_ff_8_12 round 2/11 10000 challenges in 0.46 s (45.9 us each)
+[capture] E1_ff_8_12 round 3/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_8_12 round 4/11 10000 challenges in 0.46 s (46.2 us each)
+[capture] E1_ff_8_12 round 5/11 10000 challenges in 0.46 s (46.4 us each)
+[capture] E1_ff_8_12 round 6/11 10000 challenges in 0.46 s (46.5 us each)
+[capture] E1_ff_8_12 round 7/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_8_12 round 8/11 10000 challenges in 0.46 s (45.9 us each)
+[capture] E1_ff_8_12 round 9/11 10000 challenges in 0.46 s (45.8 us each)
+[capture] E1_ff_8_12 round 10/11 10000 challenges in 0.46 s (45.9 us each)
+[capture] E1_ff_8_12 round 11/11 10000 challenges in 0.46 s (45.9 us each)
+[job done] E1_ff_8_12 ones per position [63445, 60231, 66698, 63045, 66348, 63140, 69401, 66131, 59682, 62411, 62663, 61139, 66323, 66836, 62958, 63655, 69078, 64326, 66297, 65062, 63636, 66922, 63422, 62936, 62888, 63831, 66201, 58954, 63721, 64258, 67432, 65131]
+[capture] E1_ff_4_8 round 1/11 10000 challenges in 0.50 s (49.7 us each)
+[capture] E1_ff_4_8 round 2/11 10000 challenges in 0.47 s (47.5 us each)
+[capture] E1_ff_4_8 round 3/11 10000 challenges in 0.49 s (49.2 us each)
+[capture] E1_ff_4_8 round 4/11 10000 challenges in 0.47 s (46.8 us each)
+[capture] E1_ff_4_8 round 5/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 6/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 7/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 8/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 9/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 10/11 10000 challenges in 0.46 s (46.3 us each)
+[capture] E1_ff_4_8 round 11/11 10000 challenges in 0.46 s (46.2 us each)
+[job done] E1_ff_4_8 ones per position [63822, 60170, 67741, 63608, 66362, 63028, 69875, 66830, 60720, 62177, 63227, 61303, 66910, 66985, 63063, 63961, 69465, 64951, 66398, 64761, 64571, 67496, 63807, 63049, 63009, 63897, 66390, 59835, 63821, 64652, 67319, 64710]
+[capture] E2_apuf_k64 round 1/11 100000 challenges in 3.94 s (39.4 us each)
+[capture] E2_apuf_k64 round 2/11 100000 challenges in 3.84 s (38.4 us each)
+[capture] E2_apuf_k64 round 3/11 100000 challenges in 3.89 s (38.9 us each)
+[capture] E2_apuf_k64 round 4/11 100000 challenges in 3.92 s (39.2 us each)
+[capture] E2_apuf_k64 round 5/11 100000 challenges in 3.83 s (38.3 us each)
+[capture] E2_apuf_k64 round 6/11 100000 challenges in 3.88 s (38.8 us each)
+[capture] E2_apuf_k64 round 7/11 100000 challenges in 3.92 s (39.2 us each)
+[capture] E2_apuf_k64 round 8/11 100000 challenges in 3.83 s (38.3 us each)
+[capture] E2_apuf_k64 round 9/11 100000 challenges in 3.87 s (38.7 us each)
+[capture] E2_apuf_k64 round 10/11 100000 challenges in 3.93 s (39.3 us each)
+[capture] E2_apuf_k64 round 11/11 100000 challenges in 3.83 s (38.3 us each)
+[job done] E2_apuf_k64 ones per position [624245, 605284, 672023, 637195, 654692, 624956, 702357, 656470, 594977, 620579, 634913, 605636, 663011, 669679, 626252, 635690, 694919, 637631, 666990, 644877, 642459, 663199, 637867, 616935, 631846, 641381, 659502, 598252, 636132, 640785, 674678, 646890]
+[capture] E2_apuf_k16 round 1/11 65536 challenges in 2.97 s (45.3 us each)
+[capture] E2_apuf_k16 round 2/11 65536 challenges in 2.94 s (44.9 us each)
+[capture] E2_apuf_k16 round 3/11 65536 challenges in 3.00 s (45.8 us each)
+[capture] E2_apuf_k16 round 4/11 65536 challenges in 3.09 s (47.1 us each)
+[capture] E2_apuf_k16 round 5/11 65536 challenges in 2.94 s (44.9 us each)
+[capture] E2_apuf_k16 round 6/11 65536 challenges in 2.96 s (45.2 us each)
+[capture] E2_apuf_k16 round 7/11 65536 challenges in 3.00 s (45.8 us each)
+[capture] E2_apuf_k16 round 8/11 65536 challenges in 3.05 s (46.5 us each)
+[capture] E2_apuf_k16 round 9/11 65536 challenges in 2.94 s (44.9 us each)
+[capture] E2_apuf_k16 round 10/11 65536 challenges in 2.94 s (44.9 us each)
+[capture] E2_apuf_k16 round 11/11 65536 challenges in 3.02 s (46.1 us each)
+[job done] E2_apuf_k16 ones per position [452559, 431614, 450382, 385046, 460731, 374022, 429155, 477826, 404010, 429898, 419035, 461738, 416966, 401472, 405814, 391529, 502244, 408268, 432960, 446965, 442688, 435363, 402258, 433469, 568398, 424183, 435107, 409912, 417865, 410296, 421352, 395323, 397595, 419809, 402475, 339423, 405561, 381486, 389782, 432246, 473087, 383343, 489399, 392051, 436500, 399498, 491191, 454571, 413025, 402484, 433035, 387949, 414646, 520878, 383179, 394656, 437227, 430486, 402966, 437683, 448481, 430266, 408981, 466358]
+[done] {"E1_apuf_k64": [63713, 60591, 67424, 63771, 66813, 63015, 70027, 67087], "E1_ff_24_40": [63004, 60838, 66473, 63937, 66032, 62671, 70070, 66402], "E1_ff_8_12": [63445, 60231, 66698, 63045, 66348, 63140, 69401, 66131], "E1_ff_4_8": [63822, 60170, 67741, 63608, 66362, 63028, 69875, 66830], "E2_apuf_k64": [624245, 605284, 672023, 637195, 654692, 624956, 702357, 656470], "E2_apuf_k16": [452559, 431614, 450382, 385046, 460731, 374022, 429155, 477826]}
+{"restored": "/home/xilinx/puf/system_wrapper_apuf_ff_20260917.bit", "state": "operating", "cfg_0x10": "0x00080804", "uptime_s": 515571.2}

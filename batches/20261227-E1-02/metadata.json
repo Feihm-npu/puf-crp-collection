@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "batch_id": "20261227-E1-02",
+ "experiment": "E1",
+ "synthetic": false,
+ "supersedes": null,
+ "date_measured": "2026-12-27",
+ "repeats": 11,
+ "hardware": {
+  "board_id": "Z7010",
+  "fpga_part": "xc7z010clg400-1",
+  "board_model": "Digilent Zybo Z7-10 (PYNQ 2.5.6 image, Python 3.6.5)",
+  "arbiter_circuit": "D flip-flop arbiter (FDCE): rail 0 (top_p) on D, rail 1 (bot_p) on CLK, asynchronous clear; Q = 1 when the rail-0 edge arrives first. Same circuit and orientation for the final arbiters and the tap arbiters (puf_orig_chain64.v, apuf_core.v)",
+  "toolchain": "Vivado v2025.2 (64-bit) SW Build 6299465, default synthesis and implementation settings; measurement: Linux FPGA manager and /dev/mem register access",
+  "rtl_commit": "not under version control; identified by SHA-256 (sources in extras/rtl of the E1 batch): puf_orig_chain64.v 8f7b9473154eb269, puf_orig_fsm.v d1315d4256ef6ec6, puf_orig_multi.v ae0343360c9d6fcd, apuf_core.v a57d907b0d510b81; bitstream SHA-256 ecc9e8f8f5ce573e023c337623d7e74d55d66b3f6ce364f509dcb82b2909704d",
+  "clock_mhz": 100,
+  "notes": "LAYOUT DIFFERS BETWEEN PLACEMENTS: no stage macro, no pblock, no LOC, no locked routes. Every placement was placed and routed independently by Vivado (default settings, as in the 2026-09-17 image), so placements do not share relative placement or routing, which docs/E1_feedforward.md section 3 items 1 and 3 and docs/E2_apuf.md section 2 item 2 ask for. The Hamming distance between placements therefore contains deterministic layout differences as well as process variation, and cannot be read as process-only uniqueness. Within one placement the four k = 64 designs use exactly the same 64 stages, cells and routes (same bitstream, only the MODE register differs). Two launches per measurement in the FF modes: launch 1 latches the tap arbiter after stage a, its output is stored in a register that drives the select of stage b, the arbiters are cleared, released for 50 ns, and launch 2 runs the race that gives the response (same scheme as the U200 image). A single-launch version was built first and rejected: STA gave a negative tap settling slack for (8,12) and (4,8) on most placements. APUF modes use one launch. The clear of the arbiters is released 50 ns before every launch: with the original sequence (release on the launch edge) the clear reached the tap after stage 4 at about the same time as the race edge and that tap read 0 on some placements. Image: ps7 (FCLK0 100 MHz) + puf_orig_multi AXI4-Lite slave at 0x40000000, 32 placements of a 64-stage chain and 64 placements of apuf_core(16). Per stage two LUT3 switches (INIT 8'hCA, bit 1 = cross); stages 40, 12 and 8 use LUT5 switches with the same rail function whose select is challenge[b] or the stored tap. hardware_id: register 0x00 = 0x02204003 = {type 0x02, N64 = 32, N16 = 64, version 0x03}. timing_register: register 0x14 = 0x00080804 = arb_clr 4+1 (followed by a gap of 4+1 before the launch), launch 8+1, settle 8+1 clock cycles of 10 ns. MODE 0x10: 0 = APUF, 1 = (24,40), 2 = (8,12), 4 = (4,8)."
+ },
+ "conditions": {
+  "temperature_c": 56.01,
+  "supply_voltage_v": 0.9925,
+  "warmup_minutes": 10,
+  "notes": "Room temperature and nominal voltage only. The PL was programmed 10 min before the first reading. Repeats interleaved by round: 11 passes over the whole challenge file in file order per design, designs one after the other (order: E1 apuf_k64, ff_24_40, ff_8_12, ff_4_8, then E2 apuf_k64, apuf_k16). Capture started (programming) at 2026-12-27T11:10:31Z host UTC; the board clock is not synchronised, its times in extras/capture/capture.json are offsets only. XADC die temperature 55.37..56.72 C (temperature_c = mean; ambient not measured), VCCINT 0.9910..0.9932 V (supply_voltage_v = mean)."
+ },
+ "designs": [
+  {
+   "design_id": "ff_24_40",
+   "type": "ff",
+   "k": 64,
+   "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "tap_after_stage": 24,
+   "ff_stage": 40,
+   "ff_mode": "replace",
+   "tap_one_means": "cross",
+   "arbiters_same_orientation": true,
+   "tap_output_observed": true,
+   "tap_settling_checked": true,
+   "tap_settling_slack_ns": 109.88,
+   "conventions_confirmed_against_rtl": true,
+   "notes": "Two launches; tap arbiter after stage 24, stored output replaces challenge bit 40. tap_ones = tap value that selected stage 40. tap_settling_slack_ns: earliest second-launch edge at stage 40 minus arrival of the stored tap at its select, minimum over placements and corners. Measured: ones fraction 0.533..0.637, reliability >= 0.9977, mean pairwise Hamming distance 0.363 (0.290..0.450). STA delay model with these conventions predicts 84.1 % of the majority responses."
+  },
+  {
+   "design_id": "ff_8_12",
+   "type": "ff",
+   "k": 64,
+   "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "tap_after_stage": 8,
+   "ff_stage": 12,
+   "ff_mode": "replace",
+   "tap_one_means": "cross",
+   "arbiters_same_orientation": true,
+   "tap_output_observed": true,
+   "tap_settling_checked": true,
+   "tap_settling_slack_ns": 103.23,
+   "conventions_confirmed_against_rtl": true,
+   "notes": "Two launches; tap arbiter after stage 8, stored output replaces challenge bit 12. tap_ones = tap value that selected stage 12. tap_settling_slack_ns: earliest second-launch edge at stage 12 minus arrival of the stored tap at its select, minimum over placements and corners. Measured: ones fraction 0.536..0.631, reliability >= 0.9980, mean pairwise Hamming distance 0.392 (0.265..0.495). STA delay model with these conventions predicts 86.6 % of the majority responses."
+  },
+  {
+   "design_id": "ff_4_8",
+   "type": "ff",
+   "k": 64,
+   "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "tap_after_stage": 4,
+   "ff_stage": 8,
+   "ff_mode": "replace",
+   "tap_one_means": "cross",
+   "arbiters_same_orientation": true,
+   "tap_output_observed": true,
+   "tap_settling_checked": true,
+   "tap_settling_slack_ns": 102.37,
+   "conventions_confirmed_against_rtl": true,
+   "notes": "Two launches; tap arbiter after stage 4, stored output replaces challenge bit 8. tap_ones = tap value that selected stage 8. tap_settling_slack_ns: earliest second-launch edge at stage 8 minus arrival of the stored tap at its select, minimum over placements and corners. Measured: ones fraction 0.544..0.635, reliability >= 0.9977, mean pairwise Hamming distance 0.399 (0.276..0.516). STA delay model with these conventions predicts 86.7 % of the majority responses."
+  },
+  {
+   "design_id": "apuf_k64",
+   "type": "apuf",
+   "k": 64,
+   "challenge_file": "challenges/E1_k64_n10000.csv.gz",
+   "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "conventions_confirmed_against_rtl": true,
+   "notes": "Same chains as the FF designs with every loop disabled (MODE 0), one launch. Measured: ones fraction 0.538..0.636, reliability >= 0.9986, mean pairwise Hamming distance 0.403 (0.276..0.524). STA delay model with these conventions predicts 87.3 % of the majority responses."
+  }
+ ],
+ "devices": [
+  {
+   "device_id": "Z7010-P00",
+   "board_id": "Z7010",
+   "placement": "pos64_00: 29 slices in SLICE_X2..X19 / Y24..Y60, stage 0 top SLICE_X2Y24/C5LUT, stage 63 top SLICE_X6Y57/A6LUT, final arbiter SLICE_X6Y57/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P01",
+   "board_id": "Z7010",
+   "placement": "pos64_01: 32 slices in SLICE_X2..X21 / Y24..Y62, stage 0 top SLICE_X2Y24/D5LUT, stage 63 top SLICE_X2Y57/A6LUT, final arbiter SLICE_X2Y57/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P02",
+   "board_id": "Z7010",
+   "placement": "pos64_02: 26 slices in SLICE_X0..X20 / Y30..Y60, stage 0 top SLICE_X0Y30/B5LUT, stage 63 top SLICE_X6Y55/A6LUT, final arbiter SLICE_X6Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P03",
+   "board_id": "Z7010",
+   "placement": "pos64_03: 27 slices in SLICE_X2..X11 / Y27..Y62, stage 0 top SLICE_X2Y27/B5LUT, stage 63 top SLICE_X7Y55/A6LUT, final arbiter SLICE_X7Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P04",
+   "board_id": "Z7010",
+   "placement": "pos64_04: 24 slices in SLICE_X4..X25 / Y30..Y59, stage 0 top SLICE_X4Y30/B5LUT, stage 63 top SLICE_X17Y55/A6LUT, final arbiter SLICE_X17Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P05",
+   "board_id": "Z7010",
+   "placement": "pos64_05: 27 slices in SLICE_X0..X16 / Y31..Y58, stage 0 top SLICE_X0Y31/C5LUT, stage 63 top SLICE_X10Y55/A6LUT, final arbiter SLICE_X10Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P06",
+   "board_id": "Z7010",
+   "placement": "pos64_06: 24 slices in SLICE_X2..X20 / Y35..Y58, stage 0 top SLICE_X3Y35/B5LUT, stage 63 top SLICE_X12Y55/A6LUT, final arbiter SLICE_X12Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P07",
+   "board_id": "Z7010",
+   "placement": "pos64_07: 28 slices in SLICE_X0..X11 / Y31..Y59, stage 0 top SLICE_X0Y31/D5LUT, stage 63 top SLICE_X8Y54/A6LUT, final arbiter SLICE_X8Y54/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P08",
+   "board_id": "Z7010",
+   "placement": "pos64_08: 25 slices in SLICE_X0..X14 / Y33..Y61, stage 0 top SLICE_X0Y33/B5LUT, stage 63 top SLICE_X9Y56/A6LUT, final arbiter SLICE_X9Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P09",
+   "board_id": "Z7010",
+   "placement": "pos64_09: 24 slices in SLICE_X11..X20 / Y33..Y59, stage 0 top SLICE_X11Y33/B5LUT, stage 63 top SLICE_X14Y56/A6LUT, final arbiter SLICE_X14Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P10",
+   "board_id": "Z7010",
+   "placement": "pos64_10: 26 slices in SLICE_X2..X24 / Y31..Y54, stage 0 top SLICE_X2Y31/B5LUT, stage 63 top SLICE_X12Y54/A6LUT, final arbiter SLICE_X12Y54/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P11",
+   "board_id": "Z7010",
+   "placement": "pos64_11: 22 slices in SLICE_X10..X30 / Y31..Y54, stage 0 top SLICE_X10Y31/B5LUT, stage 63 top SLICE_X18Y53/A6LUT, final arbiter SLICE_X18Y53/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P12",
+   "board_id": "Z7010",
+   "placement": "pos64_12: 28 slices in SLICE_X14..X39 / Y31..Y55, stage 0 top SLICE_X14Y31/B5LUT, stage 63 top SLICE_X27Y51/A6LUT, final arbiter SLICE_X27Y51/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P13",
+   "board_id": "Z7010",
+   "placement": "pos64_13: 28 slices in SLICE_X17..X40 / Y32..Y54, stage 0 top SLICE_X17Y32/B5LUT, stage 63 top SLICE_X26Y51/A6LUT, final arbiter SLICE_X26Y51/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P14",
+   "board_id": "Z7010",
+   "placement": "pos64_14: 28 slices in SLICE_X4..X21 / Y26..Y62, stage 0 top SLICE_X5Y26/B5LUT, stage 63 top SLICE_X6Y56/A6LUT, final arbiter SLICE_X6Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P15",
+   "board_id": "Z7010",
+   "placement": "pos64_15: 25 slices in SLICE_X16..X40 / Y33..Y53, stage 0 top SLICE_X16Y33/B5LUT, stage 63 top SLICE_X22Y52/A6LUT, final arbiter SLICE_X22Y52/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P16",
+   "board_id": "Z7010",
+   "placement": "pos64_16: 28 slices in SLICE_X20..X38 / Y37..Y59, stage 0 top SLICE_X20Y37/B5LUT, stage 63 top SLICE_X20Y55/A6LUT, final arbiter SLICE_X20Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P17",
+   "board_id": "Z7010",
+   "placement": "pos64_17: 30 slices in SLICE_X23..X39 / Y35..Y56, stage 0 top SLICE_X25Y35/B5LUT, stage 63 top SLICE_X26Y52/A6LUT, final arbiter SLICE_X26Y52/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P18",
+   "board_id": "Z7010",
+   "placement": "pos64_18: 25 slices in SLICE_X24..X38 / Y33..Y58, stage 0 top SLICE_X26Y33/B5LUT, stage 63 top SLICE_X24Y53/A6LUT, final arbiter SLICE_X24Y53/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P19",
+   "board_id": "Z7010",
+   "placement": "pos64_19: 21 slices in SLICE_X18..X25 / Y40..Y59, stage 0 top SLICE_X18Y40/B5LUT, stage 63 top SLICE_X18Y56/A6LUT, final arbiter SLICE_X18Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P20",
+   "board_id": "Z7010",
+   "placement": "pos64_20: 28 slices in SLICE_X24..X35 / Y40..Y61, stage 0 top SLICE_X26Y40/B5LUT, stage 63 top SLICE_X24Y56/A6LUT, final arbiter SLICE_X24Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P21",
+   "board_id": "Z7010",
+   "placement": "pos64_21: 26 slices in SLICE_X0..X24 / Y29..Y57, stage 0 top SLICE_X0Y29/B5LUT, stage 63 top SLICE_X12Y57/A6LUT, final arbiter SLICE_X12Y57/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P22",
+   "board_id": "Z7010",
+   "placement": "pos64_22: 24 slices in SLICE_X22..X40 / Y41..Y61, stage 0 top SLICE_X26Y41/A5LUT, stage 63 top SLICE_X22Y56/A6LUT, final arbiter SLICE_X22Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P23",
+   "board_id": "Z7010",
+   "placement": "pos64_23: 25 slices in SLICE_X22..X36 / Y41..Y60, stage 0 top SLICE_X24Y41/B5LUT, stage 63 top SLICE_X22Y55/A6LUT, final arbiter SLICE_X22Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P24",
+   "board_id": "Z7010",
+   "placement": "pos64_24: 29 slices in SLICE_X10..X37 / Y26..Y62, stage 0 top SLICE_X10Y26/B5LUT, stage 63 top SLICE_X28Y56/A6LUT, final arbiter SLICE_X28Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P25",
+   "board_id": "Z7010",
+   "placement": "pos64_25: 24 slices in SLICE_X8..X25 / Y25..Y57, stage 0 top SLICE_X8Y25/B5LUT, stage 63 top SLICE_X12Y56/A6LUT, final arbiter SLICE_X12Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P26",
+   "board_id": "Z7010",
+   "placement": "pos64_26: 25 slices in SLICE_X8..X37 / Y26..Y59, stage 0 top SLICE_X8Y26/B5LUT, stage 63 top SLICE_X25Y55/A6LUT, final arbiter SLICE_X25Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P27",
+   "board_id": "Z7010",
+   "placement": "pos64_27: 25 slices in SLICE_X16..X33 / Y23..Y61, stage 0 top SLICE_X16Y23/B5LUT, stage 63 top SLICE_X21Y55/A6LUT, final arbiter SLICE_X21Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P28",
+   "board_id": "Z7010",
+   "placement": "pos64_28: 26 slices in SLICE_X10..X41 / Y24..Y59, stage 0 top SLICE_X10Y24/B5LUT, stage 63 top SLICE_X26Y55/A6LUT, final arbiter SLICE_X26Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P29",
+   "board_id": "Z7010",
+   "placement": "pos64_29: 24 slices in SLICE_X14..X33 / Y23..Y60, stage 0 top SLICE_X14Y23/B5LUT, stage 63 top SLICE_X20Y56/A6LUT, final arbiter SLICE_X20Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P30",
+   "board_id": "Z7010",
+   "placement": "pos64_30: 33 slices in SLICE_X14..X38 / Y22..Y59, stage 0 top SLICE_X14Y22/C5LUT, stage 63 top SLICE_X25Y56/A6LUT, final arbiter SLICE_X25Y56/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  },
+  {
+   "device_id": "Z7010-P31",
+   "board_id": "Z7010",
+   "placement": "pos64_31: 29 slices in SLICE_X6..X40 / Y26..Y60, stage 0 top SLICE_X6Y26/B5LUT, stage 63 top SLICE_X24Y55/A6LUT, final arbiter SLICE_X24Y55/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); the same physical chain in all four designs"
+  }
+ ],
+ "missing": []
+}

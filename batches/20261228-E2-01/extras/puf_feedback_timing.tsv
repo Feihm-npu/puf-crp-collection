@@ -1,0 +1,4 @@
+stage	max_delay_ns	worst_slack_ns
+8	40.0	31.341
+12	40.0	32.300
+40	40.0	32.769

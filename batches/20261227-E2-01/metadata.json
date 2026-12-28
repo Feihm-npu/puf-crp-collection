@@ -1,0 +1,597 @@
+{
+ "schema_version": 1,
+ "batch_id": "20261227-E2-01",
+ "experiment": "E2",
+ "synthetic": false,
+ "supersedes": null,
+ "date_measured": "2026-12-27",
+ "repeats": 11,
+ "hardware": {
+  "board_id": "Z7010",
+  "fpga_part": "xc7z010clg400-1",
+  "board_model": "Digilent Zybo Z7-10 (PYNQ 2.5.6 image, Python 3.6.5)",
+  "arbiter_circuit": "D flip-flop arbiter (FDCE): rail 0 (top_p) on D, rail 1 (bot_p) on CLK, asynchronous clear; Q = 1 when the rail-0 edge arrives first. Same circuit and orientation for the final arbiters and the tap arbiters (puf_orig_chain64.v, apuf_core.v)",
+  "toolchain": "Vivado v2025.2 (64-bit) SW Build 6299465, default synthesis and implementation settings; measurement: Linux FPGA manager and /dev/mem register access",
+  "rtl_commit": "not under version control; identified by SHA-256 (sources in extras/rtl of the E1 batch): puf_orig_chain64.v 8f7b9473154eb269, puf_orig_fsm.v d1315d4256ef6ec6, puf_orig_multi.v ae0343360c9d6fcd, apuf_core.v a57d907b0d510b81; bitstream SHA-256 ecc9e8f8f5ce573e023c337623d7e74d55d66b3f6ce364f509dcb82b2909704d",
+  "clock_mhz": 100,
+  "notes": "LAYOUT DIFFERS BETWEEN PLACEMENTS: no stage macro, no pblock, no LOC, no locked routes. Every placement was placed and routed independently by Vivado (default settings, as in the 2026-09-17 image), so placements do not share relative placement or routing, which docs/E1_feedforward.md section 3 items 1 and 3 and docs/E2_apuf.md section 2 item 2 ask for. The Hamming distance between placements therefore contains deterministic layout differences as well as process variation, and cannot be read as process-only uniqueness. Within one placement the four k = 64 designs use exactly the same 64 stages, cells and routes (same bitstream, only the MODE register differs). Two launches per measurement in the FF modes: launch 1 latches the tap arbiter after stage a, its output is stored in a register that drives the select of stage b, the arbiters are cleared, released for 50 ns, and launch 2 runs the race that gives the response (same scheme as the U200 image). A single-launch version was built first and rejected: STA gave a negative tap settling slack for (8,12) and (4,8) on most placements. APUF modes use one launch. The clear of the arbiters is released 50 ns before every launch: with the original sequence (release on the launch edge) the clear reached the tap after stage 4 at about the same time as the race edge and that tap read 0 on some placements. Image: ps7 (FCLK0 100 MHz) + puf_orig_multi AXI4-Lite slave at 0x40000000, 32 placements of a 64-stage chain and 64 placements of apuf_core(16). Per stage two LUT3 switches (INIT 8'hCA, bit 1 = cross); stages 40, 12 and 8 use LUT5 switches with the same rail function whose select is challenge[b] or the stored tap. hardware_id: register 0x00 = 0x02204003 = {type 0x02, N64 = 32, N16 = 64, version 0x03}. timing_register: register 0x14 = 0x00080804 = arb_clr 4+1 (followed by a gap of 4+1 before the launch), launch 8+1, settle 8+1 clock cycles of 10 ns. MODE 0x10: 0 = APUF, 1 = (24,40), 2 = (8,12), 4 = (4,8)."
+ },
+ "conditions": {
+  "temperature_c": 56.68,
+  "supply_voltage_v": 0.9924,
+  "warmup_minutes": 10,
+  "notes": "Room temperature and nominal voltage only. The PL was programmed 10 min before the first reading. Repeats interleaved by round: 11 passes over the whole challenge file in file order per design, designs one after the other (order: E1 apuf_k64, ff_24_40, ff_8_12, ff_4_8, then E2 apuf_k64, apuf_k16). Capture started (programming) at 2026-12-27T11:10:31Z host UTC; the board clock is not synchronised, its times in extras/capture/capture.json are offsets only. XADC die temperature 56.11..57.46 C (temperature_c = mean; ambient not measured), VCCINT 0.9910..0.9932 V (supply_voltage_v = mean)."
+ },
+ "designs": [
+  {
+   "design_id": "apuf_k64",
+   "type": "apuf",
+   "k": 64,
+   "challenge_file": "challenges/E2_k64_n100000.csv.gz",
+   "challenge_file_sha256": "a6221bee4e1ab5bc3ba8df3871d0b3218135fd5ed8af0144a573945b3d08e524",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "conventions_confirmed_against_rtl": true,
+   "notes": "Same chains as the FF designs with every loop disabled (MODE 0), one launch. Measured: ones fraction 0.541..0.638, reliability >= 0.9985, mean pairwise Hamming distance 0.403 (0.274..0.526). STA delay model with these conventions predicts 87.3 % of the majority responses."
+  },
+  {
+   "design_id": "apuf_k16",
+   "type": "apuf",
+   "k": 16,
+   "challenge_file": "challenges/E2_k16_all65536.csv.gz",
+   "challenge_file_sha256": "8541e6bf5b03ac1b17b32fce31b5408917d39586c6bbed370c6eb66d60c0195e",
+   "bit_to_stage": "identity",
+   "bit_one_means": "cross",
+   "conventions_confirmed_against_rtl": true,
+   "notes": "apuf_core.v of the 2026-09-17 image with N_STAGES = 16, one launch, 64 placements. Measured: ones fraction 0.471..0.788, reliability >= 0.9985, mean pairwise Hamming distance 0.343 (0.054..0.629). STA delay model with these conventions predicts 87.3 % of the majority responses."
+  }
+ ],
+ "devices": [
+  {
+   "device_id": "Z7010-P00",
+   "board_id": "Z7010",
+   "placement": "pos64_00: 29 slices in SLICE_X2..X19 / Y24..Y60, stage 0 top SLICE_X2Y24/C5LUT, stage 63 top SLICE_X6Y57/A6LUT, final arbiter SLICE_X6Y57/AFF; pos16_00: 6 slices in SLICE_X8..X11 / Y16..Y22, stage 0 top SLICE_X10Y16/B5LUT, stage 15 top SLICE_X8Y18/A5LUT, final arbiter SLICE_X11Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P01",
+   "board_id": "Z7010",
+   "placement": "pos64_01: 32 slices in SLICE_X2..X21 / Y24..Y62, stage 0 top SLICE_X2Y24/D5LUT, stage 63 top SLICE_X2Y57/A6LUT, final arbiter SLICE_X2Y57/AFF; pos16_01: 7 slices in SLICE_X10..X14 / Y11..Y21, stage 0 top SLICE_X14Y11/B5LUT, stage 15 top SLICE_X10Y20/B5LUT, final arbiter SLICE_X10Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P02",
+   "board_id": "Z7010",
+   "placement": "pos64_02: 26 slices in SLICE_X0..X20 / Y30..Y60, stage 0 top SLICE_X0Y30/B5LUT, stage 63 top SLICE_X6Y55/A6LUT, final arbiter SLICE_X6Y55/AFF; pos16_02: 7 slices in SLICE_X6..X7 / Y16..Y24, stage 0 top SLICE_X6Y16/B5LUT, stage 15 top SLICE_X7Y22/A5LUT, final arbiter SLICE_X7Y24/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P03",
+   "board_id": "Z7010",
+   "placement": "pos64_03: 27 slices in SLICE_X2..X11 / Y27..Y62, stage 0 top SLICE_X2Y27/B5LUT, stage 63 top SLICE_X7Y55/A6LUT, final arbiter SLICE_X7Y55/AFF; pos16_03: 6 slices in SLICE_X8..X12 / Y13..Y20, stage 0 top SLICE_X12Y13/B5LUT, stage 15 top SLICE_X9Y15/A5LUT, final arbiter SLICE_X8Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P04",
+   "board_id": "Z7010",
+   "placement": "pos64_04: 24 slices in SLICE_X4..X25 / Y30..Y59, stage 0 top SLICE_X4Y30/B5LUT, stage 63 top SLICE_X17Y55/A6LUT, final arbiter SLICE_X17Y55/AFF; pos16_04: 8 slices in SLICE_X20..X35 / Y21..Y25, stage 0 top SLICE_X34Y21/B5LUT, stage 15 top SLICE_X24Y24/A5LUT, final arbiter SLICE_X20Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P05",
+   "board_id": "Z7010",
+   "placement": "pos64_05: 27 slices in SLICE_X0..X16 / Y31..Y58, stage 0 top SLICE_X0Y31/C5LUT, stage 63 top SLICE_X10Y55/A6LUT, final arbiter SLICE_X10Y55/AFF; pos16_05: 6 slices in SLICE_X16..X28 / Y14..Y20, stage 0 top SLICE_X28Y14/B5LUT, stage 15 top SLICE_X22Y17/A5LUT, final arbiter SLICE_X16Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P06",
+   "board_id": "Z7010",
+   "placement": "pos64_06: 24 slices in SLICE_X2..X20 / Y35..Y58, stage 0 top SLICE_X3Y35/B5LUT, stage 63 top SLICE_X12Y55/A6LUT, final arbiter SLICE_X12Y55/AFF; pos16_06: 6 slices in SLICE_X18..X28 / Y11..Y19, stage 0 top SLICE_X28Y11/B5LUT, stage 15 top SLICE_X22Y18/A5LUT, final arbiter SLICE_X18Y19/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P07",
+   "board_id": "Z7010",
+   "placement": "pos64_07: 28 slices in SLICE_X0..X11 / Y31..Y59, stage 0 top SLICE_X0Y31/D5LUT, stage 63 top SLICE_X8Y54/A6LUT, final arbiter SLICE_X8Y54/AFF; pos16_07: 6 slices in SLICE_X10..X15 / Y12..Y20, stage 0 top SLICE_X14Y12/B5LUT, stage 15 top SLICE_X10Y20/C5LUT, final arbiter SLICE_X10Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P08",
+   "board_id": "Z7010",
+   "placement": "pos64_08: 25 slices in SLICE_X0..X14 / Y33..Y61, stage 0 top SLICE_X0Y33/B5LUT, stage 63 top SLICE_X9Y56/A6LUT, final arbiter SLICE_X9Y56/AFF; pos16_08: 6 slices in SLICE_X16..X23 / Y11..Y21, stage 0 top SLICE_X22Y11/D5LUT, stage 15 top SLICE_X16Y21/B5LUT, final arbiter SLICE_X16Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P09",
+   "board_id": "Z7010",
+   "placement": "pos64_09: 24 slices in SLICE_X11..X20 / Y33..Y59, stage 0 top SLICE_X11Y33/B5LUT, stage 63 top SLICE_X14Y56/A6LUT, final arbiter SLICE_X14Y56/AFF; pos16_09: 6 slices in SLICE_X13..X16 / Y12..Y21, stage 0 top SLICE_X16Y12/B5LUT, stage 15 top SLICE_X13Y20/B5LUT, final arbiter SLICE_X13Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P10",
+   "board_id": "Z7010",
+   "placement": "pos64_10: 26 slices in SLICE_X2..X24 / Y31..Y54, stage 0 top SLICE_X2Y31/B5LUT, stage 63 top SLICE_X12Y54/A6LUT, final arbiter SLICE_X12Y54/AFF; pos16_10: 8 slices in SLICE_X18..X24 / Y11..Y22, stage 0 top SLICE_X24Y11/B5LUT, stage 15 top SLICE_X19Y19/A5LUT, final arbiter SLICE_X18Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P11",
+   "board_id": "Z7010",
+   "placement": "pos64_11: 22 slices in SLICE_X10..X30 / Y31..Y54, stage 0 top SLICE_X10Y31/B5LUT, stage 63 top SLICE_X18Y53/A6LUT, final arbiter SLICE_X18Y53/AFF; pos16_11: 6 slices in SLICE_X20..X30 / Y15..Y22, stage 0 top SLICE_X30Y15/B5LUT, stage 15 top SLICE_X27Y16/A5LUT, final arbiter SLICE_X20Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P12",
+   "board_id": "Z7010",
+   "placement": "pos64_12: 28 slices in SLICE_X14..X39 / Y31..Y55, stage 0 top SLICE_X14Y31/B5LUT, stage 63 top SLICE_X27Y51/A6LUT, final arbiter SLICE_X27Y51/AFF; pos16_12: 6 slices in SLICE_X28..X40 / Y14..Y22, stage 0 top SLICE_X40Y14/B5LUT, stage 15 top SLICE_X28Y22/B5LUT, final arbiter SLICE_X28Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P13",
+   "board_id": "Z7010",
+   "placement": "pos64_13: 28 slices in SLICE_X17..X40 / Y32..Y54, stage 0 top SLICE_X17Y32/B5LUT, stage 63 top SLICE_X26Y51/A6LUT, final arbiter SLICE_X26Y51/AFF; pos16_13: 5 slices in SLICE_X24..X34 / Y13..Y20, stage 0 top SLICE_X34Y13/B5LUT, stage 15 top SLICE_X24Y20/B5LUT, final arbiter SLICE_X24Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P14",
+   "board_id": "Z7010",
+   "placement": "pos64_14: 28 slices in SLICE_X4..X21 / Y26..Y62, stage 0 top SLICE_X5Y26/B5LUT, stage 63 top SLICE_X6Y56/A6LUT, final arbiter SLICE_X6Y56/AFF; pos16_14: 5 slices in SLICE_X10..X18 / Y11..Y22, stage 0 top SLICE_X18Y11/B5LUT, stage 15 top SLICE_X10Y22/B5LUT, final arbiter SLICE_X10Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P15",
+   "board_id": "Z7010",
+   "placement": "pos64_15: 25 slices in SLICE_X16..X40 / Y33..Y53, stage 0 top SLICE_X16Y33/B5LUT, stage 63 top SLICE_X22Y52/A6LUT, final arbiter SLICE_X22Y52/AFF; pos16_15: 5 slices in SLICE_X22..X35 / Y12..Y19, stage 0 top SLICE_X32Y12/B5LUT, stage 15 top SLICE_X22Y19/B5LUT, final arbiter SLICE_X22Y19/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P16",
+   "board_id": "Z7010",
+   "placement": "pos64_16: 28 slices in SLICE_X20..X38 / Y37..Y59, stage 0 top SLICE_X20Y37/B5LUT, stage 63 top SLICE_X20Y55/A6LUT, final arbiter SLICE_X20Y55/AFF; pos16_16: 7 slices in SLICE_X26..X40 / Y17..Y25, stage 0 top SLICE_X39Y17/B5LUT, stage 15 top SLICE_X32Y17/A5LUT, final arbiter SLICE_X26Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P17",
+   "board_id": "Z7010",
+   "placement": "pos64_17: 30 slices in SLICE_X23..X39 / Y35..Y56, stage 0 top SLICE_X25Y35/B5LUT, stage 63 top SLICE_X26Y52/A6LUT, final arbiter SLICE_X26Y52/AFF; pos16_17: 8 slices in SLICE_X32..X42 / Y19..Y25, stage 0 top SLICE_X42Y19/B5LUT, stage 15 top SLICE_X32Y25/B5LUT, final arbiter SLICE_X32Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P18",
+   "board_id": "Z7010",
+   "placement": "pos64_18: 25 slices in SLICE_X24..X38 / Y33..Y58, stage 0 top SLICE_X26Y33/B5LUT, stage 63 top SLICE_X24Y53/A6LUT, final arbiter SLICE_X24Y53/AFF; pos16_18: 9 slices in SLICE_X30..X40 / Y20..Y26, stage 0 top SLICE_X40Y20/B5LUT, stage 15 top SLICE_X33Y25/A5LUT, final arbiter SLICE_X30Y26/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P19",
+   "board_id": "Z7010",
+   "placement": "pos64_19: 21 slices in SLICE_X18..X25 / Y40..Y59, stage 0 top SLICE_X18Y40/B5LUT, stage 63 top SLICE_X18Y56/A6LUT, final arbiter SLICE_X18Y56/AFF; pos16_19: 6 slices in SLICE_X30..X40 / Y21..Y27, stage 0 top SLICE_X40Y21/B5LUT, stage 15 top SLICE_X35Y23/A5LUT, final arbiter SLICE_X30Y27/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P20",
+   "board_id": "Z7010",
+   "placement": "pos64_20: 28 slices in SLICE_X24..X35 / Y40..Y61, stage 0 top SLICE_X26Y40/B5LUT, stage 63 top SLICE_X24Y56/A6LUT, final arbiter SLICE_X24Y56/AFF; pos16_20: 9 slices in SLICE_X32..X42 / Y24..Y32, stage 0 top SLICE_X42Y24/B5LUT, stage 15 top SLICE_X33Y29/A5LUT, final arbiter SLICE_X32Y32/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P21",
+   "board_id": "Z7010",
+   "placement": "pos64_21: 26 slices in SLICE_X0..X24 / Y29..Y57, stage 0 top SLICE_X0Y29/B5LUT, stage 63 top SLICE_X12Y57/A6LUT, final arbiter SLICE_X12Y57/AFF; pos16_21: 8 slices in SLICE_X16..X31 / Y23..Y31, stage 0 top SLICE_X31Y23/B5LUT, stage 15 top SLICE_X19Y27/A5LUT, final arbiter SLICE_X16Y31/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P22",
+   "board_id": "Z7010",
+   "placement": "pos64_22: 24 slices in SLICE_X22..X40 / Y41..Y61, stage 0 top SLICE_X26Y41/A5LUT, stage 63 top SLICE_X22Y56/A6LUT, final arbiter SLICE_X22Y56/AFF; pos16_22: 6 slices in SLICE_X28..X39 / Y29..Y31, stage 0 top SLICE_X39Y29/B5LUT, stage 15 top SLICE_X28Y31/B5LUT, final arbiter SLICE_X28Y31/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P23",
+   "board_id": "Z7010",
+   "placement": "pos64_23: 25 slices in SLICE_X22..X36 / Y41..Y60, stage 0 top SLICE_X24Y41/B5LUT, stage 63 top SLICE_X22Y55/A6LUT, final arbiter SLICE_X22Y55/AFF; pos16_23: 8 slices in SLICE_X30..X40 / Y30..Y32, stage 0 top SLICE_X40Y30/B5LUT, stage 15 top SLICE_X34Y31/A5LUT, final arbiter SLICE_X30Y32/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P24",
+   "board_id": "Z7010",
+   "placement": "pos64_24: 29 slices in SLICE_X10..X37 / Y26..Y62, stage 0 top SLICE_X10Y26/B5LUT, stage 63 top SLICE_X28Y56/A6LUT, final arbiter SLICE_X28Y56/AFF; pos16_24: 7 slices in SLICE_X16..X30 / Y21..Y25, stage 0 top SLICE_X30Y21/B5LUT, stage 15 top SLICE_X23Y23/A5LUT, final arbiter SLICE_X16Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P25",
+   "board_id": "Z7010",
+   "placement": "pos64_25: 24 slices in SLICE_X8..X25 / Y25..Y57, stage 0 top SLICE_X8Y25/B5LUT, stage 63 top SLICE_X12Y56/A6LUT, final arbiter SLICE_X12Y56/AFF; pos16_25: 8 slices in SLICE_X19..X34 / Y18..Y24, stage 0 top SLICE_X34Y18/B5LUT, stage 15 top SLICE_X22Y21/A5LUT, final arbiter SLICE_X19Y24/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P26",
+   "board_id": "Z7010",
+   "placement": "pos64_26: 25 slices in SLICE_X8..X37 / Y26..Y59, stage 0 top SLICE_X8Y26/B5LUT, stage 63 top SLICE_X25Y55/A6LUT, final arbiter SLICE_X25Y55/AFF; pos16_26: 8 slices in SLICE_X24..X38 / Y23..Y28, stage 0 top SLICE_X38Y23/B5LUT, stage 15 top SLICE_X27Y27/A5LUT, final arbiter SLICE_X24Y28/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P27",
+   "board_id": "Z7010",
+   "placement": "pos64_27: 25 slices in SLICE_X16..X33 / Y23..Y61, stage 0 top SLICE_X16Y23/B5LUT, stage 63 top SLICE_X21Y55/A6LUT, final arbiter SLICE_X21Y55/AFF; pos16_27: 7 slices in SLICE_X28..X40 / Y30..Y32, stage 0 top SLICE_X40Y31/B5LUT, stage 15 top SLICE_X28Y32/B5LUT, final arbiter SLICE_X28Y32/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P28",
+   "board_id": "Z7010",
+   "placement": "pos64_28: 26 slices in SLICE_X10..X41 / Y24..Y59, stage 0 top SLICE_X10Y24/B5LUT, stage 63 top SLICE_X26Y55/A6LUT, final arbiter SLICE_X26Y55/AFF; pos16_28: 6 slices in SLICE_X22..X33 / Y24..Y27, stage 0 top SLICE_X32Y24/B5LUT, stage 15 top SLICE_X27Y26/A5LUT, final arbiter SLICE_X22Y27/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P29",
+   "board_id": "Z7010",
+   "placement": "pos64_29: 24 slices in SLICE_X14..X33 / Y23..Y60, stage 0 top SLICE_X14Y23/B5LUT, stage 63 top SLICE_X20Y56/A6LUT, final arbiter SLICE_X20Y56/AFF; pos16_29: 7 slices in SLICE_X26..X40 / Y27..Y29, stage 0 top SLICE_X40Y27/B5LUT, stage 15 top SLICE_X26Y29/B5LUT, final arbiter SLICE_X26Y29/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P30",
+   "board_id": "Z7010",
+   "placement": "pos64_30: 33 slices in SLICE_X14..X38 / Y22..Y59, stage 0 top SLICE_X14Y22/C5LUT, stage 63 top SLICE_X25Y56/A6LUT, final arbiter SLICE_X25Y56/AFF; pos16_30: 6 slices in SLICE_X26..X42 / Y25..Y28, stage 0 top SLICE_X42Y25/B5LUT, stage 15 top SLICE_X35Y25/A5LUT, final arbiter SLICE_X26Y28/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P31",
+   "board_id": "Z7010",
+   "placement": "pos64_31: 29 slices in SLICE_X6..X40 / Y26..Y60, stage 0 top SLICE_X6Y26/B5LUT, stage 63 top SLICE_X24Y55/A6LUT, final arbiter SLICE_X24Y55/AFF; pos16_31: 6 slices in SLICE_X19..X30 / Y22..Y26, stage 0 top SLICE_X30Y22/B5LUT, stage 15 top SLICE_X20Y26/A5LUT, final arbiter SLICE_X19Y26/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P32",
+   "board_id": "Z7010",
+   "placement": "pos16_32: 6 slices in SLICE_X5..X6 / Y14..Y22, stage 0 top SLICE_X6Y14/B5LUT, stage 15 top SLICE_X6Y22/B5LUT, final arbiter SLICE_X6Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P33",
+   "board_id": "Z7010",
+   "placement": "pos16_33: 6 slices in SLICE_X7..X8 / Y12..Y23, stage 0 top SLICE_X8Y12/B5LUT, stage 15 top SLICE_X8Y23/B5LUT, final arbiter SLICE_X8Y23/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P34",
+   "board_id": "Z7010",
+   "placement": "pos16_34: 7 slices in SLICE_X5..X9 / Y12..Y22, stage 0 top SLICE_X9Y12/B5LUT, stage 15 top SLICE_X8Y22/B5LUT, final arbiter SLICE_X8Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P35",
+   "board_id": "Z7010",
+   "placement": "pos16_35: 6 slices in SLICE_X7..X13 / Y12..Y23, stage 0 top SLICE_X10Y12/B5LUT, stage 15 top SLICE_X9Y23/B5LUT, final arbiter SLICE_X9Y23/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P36",
+   "board_id": "Z7010",
+   "placement": "pos16_36: 8 slices in SLICE_X22..X34 / Y17..Y25, stage 0 top SLICE_X34Y17/B5LUT, stage 15 top SLICE_X24Y22/A5LUT, final arbiter SLICE_X22Y24/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P37",
+   "board_id": "Z7010",
+   "placement": "pos16_37: 6 slices in SLICE_X14..X23 / Y11..Y19, stage 0 top SLICE_X22Y11/C5LUT, stage 15 top SLICE_X14Y19/B5LUT, final arbiter SLICE_X14Y19/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P38",
+   "board_id": "Z7010",
+   "placement": "pos16_38: 5 slices in SLICE_X18..X27 / Y12..Y20, stage 0 top SLICE_X26Y12/B5LUT, stage 15 top SLICE_X18Y20/B5LUT, final arbiter SLICE_X18Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P39",
+   "board_id": "Z7010",
+   "placement": "pos16_39: 7 slices in SLICE_X12..X18 / Y16..Y21, stage 0 top SLICE_X18Y16/B5LUT, stage 15 top SLICE_X12Y20/A5LUT, final arbiter SLICE_X12Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P40",
+   "board_id": "Z7010",
+   "placement": "pos16_40: 6 slices in SLICE_X17..X25 / Y12..Y20, stage 0 top SLICE_X22Y12/B5LUT, stage 15 top SLICE_X21Y15/A5LUT, final arbiter SLICE_X17Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P41",
+   "board_id": "Z7010",
+   "placement": "pos16_41: 7 slices in SLICE_X14..X27 / Y21..Y22, stage 0 top SLICE_X27Y21/B5LUT, stage 15 top SLICE_X14Y22/B5LUT, final arbiter SLICE_X14Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P42",
+   "board_id": "Z7010",
+   "placement": "pos16_42: 8 slices in SLICE_X13..X19 / Y15..Y22, stage 0 top SLICE_X19Y15/B5LUT, stage 15 top SLICE_X13Y20/A5LUT, final arbiter SLICE_X13Y22/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P43",
+   "board_id": "Z7010",
+   "placement": "pos16_43: 7 slices in SLICE_X18..X28 / Y18..Y21, stage 0 top SLICE_X28Y18/B5LUT, stage 15 top SLICE_X18Y21/B5LUT, final arbiter SLICE_X18Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P44",
+   "board_id": "Z7010",
+   "placement": "pos16_44: 6 slices in SLICE_X26..X38 / Y14..Y21, stage 0 top SLICE_X38Y14/B5LUT, stage 15 top SLICE_X31Y18/A5LUT, final arbiter SLICE_X26Y21/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P45",
+   "board_id": "Z7010",
+   "placement": "pos16_45: 6 slices in SLICE_X21..X35 / Y12..Y20, stage 0 top SLICE_X34Y12/B5LUT, stage 15 top SLICE_X24Y17/A5LUT, final arbiter SLICE_X21Y20/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P46",
+   "board_id": "Z7010",
+   "placement": "pos16_46: 7 slices in SLICE_X12..X18 / Y24..Y26, stage 0 top SLICE_X18Y25/A5LUT, stage 15 top SLICE_X13Y24/A5LUT, final arbiter SLICE_X12Y26/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P47",
+   "board_id": "Z7010",
+   "placement": "pos16_47: 8 slices in SLICE_X20..X30 / Y12..Y19, stage 0 top SLICE_X30Y12/B5LUT, stage 15 top SLICE_X25Y18/A5LUT, final arbiter SLICE_X20Y19/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P48",
+   "board_id": "Z7010",
+   "placement": "pos16_48: 6 slices in SLICE_X27..X38 / Y15..Y25, stage 0 top SLICE_X38Y15/B5LUT, stage 15 top SLICE_X35Y18/A5LUT, final arbiter SLICE_X27Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P49",
+   "board_id": "Z7010",
+   "placement": "pos16_49: 10 slices in SLICE_X31..X40 / Y18..Y25, stage 0 top SLICE_X38Y18/B5LUT, stage 15 top SLICE_X34Y22/A5LUT, final arbiter SLICE_X31Y25/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P50",
+   "board_id": "Z7010",
+   "placement": "pos16_50: 8 slices in SLICE_X28..X38 / Y17..Y26, stage 0 top SLICE_X38Y17/B5LUT, stage 15 top SLICE_X32Y22/A5LUT, final arbiter SLICE_X28Y26/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P51",
+   "board_id": "Z7010",
+   "placement": "pos16_51: 7 slices in SLICE_X30..X40 / Y22..Y28, stage 0 top SLICE_X40Y22/B5LUT, stage 15 top SLICE_X34Y22/B5LUT, final arbiter SLICE_X30Y28/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P52",
+   "board_id": "Z7010",
+   "placement": "pos16_52: 8 slices in SLICE_X30..X40 / Y25..Y30, stage 0 top SLICE_X40Y25/B5LUT, stage 15 top SLICE_X33Y29/B5LUT, final arbiter SLICE_X30Y30/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P53",
+   "board_id": "Z7010",
+   "placement": "pos16_53: 6 slices in SLICE_X16..X27 / Y29..Y32, stage 0 top SLICE_X27Y29/B5LUT, stage 15 top SLICE_X23Y30/A5LUT, final arbiter SLICE_X16Y32/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P54",
+   "board_id": "Z7010",
+   "placement": "pos16_54: 7 slices in SLICE_X26..X41 / Y27..Y30, stage 0 top SLICE_X41Y27/B5LUT, stage 15 top SLICE_X26Y30/B5LUT, final arbiter SLICE_X26Y30/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P55",
+   "board_id": "Z7010",
+   "placement": "pos16_55: 7 slices in SLICE_X26..X34 / Y28..Y31, stage 0 top SLICE_X34Y28/B5LUT, stage 15 top SLICE_X26Y31/B5LUT, final arbiter SLICE_X26Y31/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P56",
+   "board_id": "Z7010",
+   "placement": "pos16_56: 8 slices in SLICE_X32..X42 / Y35..Y39, stage 0 top SLICE_X42Y35/C5LUT, stage 15 top SLICE_X32Y39/B5LUT, final arbiter SLICE_X32Y39/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P57",
+   "board_id": "Z7010",
+   "placement": "pos16_57: 7 slices in SLICE_X18..X33 / Y15..Y23, stage 0 top SLICE_X32Y15/B5LUT, stage 15 top SLICE_X22Y20/A5LUT, final arbiter SLICE_X18Y23/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P58",
+   "board_id": "Z7010",
+   "placement": "pos16_58: 5 slices in SLICE_X32..X38 / Y32..Y34, stage 0 top SLICE_X38Y32/B5LUT, stage 15 top SLICE_X32Y34/B5LUT, final arbiter SLICE_X32Y34/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P59",
+   "board_id": "Z7010",
+   "placement": "pos16_59: 8 slices in SLICE_X34..X39 / Y36..Y38, stage 0 top SLICE_X39Y37/A5LUT, stage 15 top SLICE_X34Y37/A5LUT, final arbiter SLICE_X34Y38/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P60",
+   "board_id": "Z7010",
+   "placement": "pos16_60: 8 slices in SLICE_X32..X42 / Y41..Y42, stage 0 top SLICE_X42Y42/B5LUT, stage 15 top SLICE_X33Y41/A5LUT, final arbiter SLICE_X32Y42/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P61",
+   "board_id": "Z7010",
+   "placement": "pos16_61: 7 slices in SLICE_X34..X40 / Y33..Y35, stage 0 top SLICE_X40Y33/B5LUT, stage 15 top SLICE_X34Y34/A5LUT, final arbiter SLICE_X34Y35/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P62",
+   "board_id": "Z7010",
+   "placement": "pos16_62: 8 slices in SLICE_X34..X42 / Y34..Y36, stage 0 top SLICE_X42Y35/D5LUT, stage 15 top SLICE_X34Y36/B5LUT, final arbiter SLICE_X34Y36/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  },
+  {
+   "device_id": "Z7010-P63",
+   "board_id": "Z7010",
+   "placement": "pos16_63: 10 slices in SLICE_X32..X42 / Y39..Y40, stage 0 top SLICE_X42Y40/B5LUT, stage 15 top SLICE_X34Y40/A5LUT, final arbiter SLICE_X32Y40/AFF",
+   "notes": "placement and routing differ from every other device_id (see hardware.notes); P00..P31 of apuf_k64 are the chains of the E1 batch measured in the same session; the apuf_k16 chain of the same number is a different set of cells"
+  }
+ ],
+ "missing": [
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P32",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P33",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P34",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P35",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P36",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P37",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P38",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P39",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P40",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P41",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P42",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P43",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P44",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P45",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P46",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P47",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P48",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P49",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P50",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P51",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P52",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P53",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P54",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P55",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P56",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P57",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P58",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P59",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P60",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P61",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P62",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  },
+  {
+   "design_id": "apuf_k64",
+   "device_id": "Z7010-P63",
+   "reason": "the image holds 32 placements of this design (Z7010-P00..Z7010-P31)"
+  }
+ ]
+}

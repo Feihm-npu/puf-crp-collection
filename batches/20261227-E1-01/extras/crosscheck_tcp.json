@@ -1,0 +1,87 @@
+{
+ "utc": "2026-12-27T09:51:00.202650+00:00",
+ "host": "192.168.1.2",
+ "port": 3040,
+ "n_challenges": 2000,
+ "challenge_file_sha256": "e0d3529e20d888dacf1d055151668cb8bf796354e55fe3c75deebe918e34eafc",
+ "repeats_of_capture": 11,
+ "hello": {
+  "board": "Zybo Z7-10",
+  "part": "xc7z010clg400-1",
+  "clock_MHz": 100,
+  "fw_version": "pynq-ps-apuf64-multifamily-1.2-apuf-xor-ff",
+  "families": [
+   "ct",
+   "flam",
+   "puf4x4",
+   "oi",
+   "oi_lanes",
+   "tpdoa",
+   "apuf_lanes",
+   "ff_lanes"
+  ],
+  "physical_core": "shared APUF, four independent APUFs, four feed-forward APUFs, 24-stage 4x4 PUF, and TP-DOA race core"
+ },
+ "apuf_lanes": {
+  "lanes_shape": [
+   2000,
+   4
+  ],
+  "xor_consistent": true,
+  "ones_per_lane": [
+   1067,
+   1251,
+   1160,
+   1157
+  ],
+  "agreement_with_capture_majority_per_lane": [
+   0.999,
+   0.9995,
+   0.999,
+   0.997
+  ],
+  "agreement_with_each_capture_round_per_lane": [
+   0.9985,
+   0.9974,
+   0.9983,
+   0.9964
+  ],
+  "challenges_where_tcp_differs_from_majority_per_lane": [
+   2,
+   1,
+   2,
+   6
+  ]
+ },
+ "ff_lanes": {
+  "lanes_shape": [
+   2000,
+   4
+  ],
+  "xor_consistent": true,
+  "ones_per_lane": [
+   1220,
+   1225,
+   1259,
+   1208
+  ],
+  "agreement_with_capture_majority_per_lane": [
+   0.9985,
+   0.999,
+   0.999,
+   0.997
+  ],
+  "agreement_with_each_capture_round_per_lane": [
+   0.9976,
+   0.9973,
+   0.9971,
+   0.9965
+  ],
+  "challenges_where_tcp_differs_from_majority_per_lane": [
+   3,
+   2,
+   2,
+   6
+  ]
+ }
+}

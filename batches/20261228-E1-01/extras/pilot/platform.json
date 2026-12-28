@@ -1,0 +1,91 @@
+{
+    "schema_version": {
+        "schema": "JSON",
+        "creation_date": "Mon Dec 28 08:01:03 2026 GMT"
+    },
+    "devices": [
+        {
+            "interface_type": "pcie",
+            "device_id": "0000:44:00.1",
+            "device_status": "HEALTHY",
+            "platforms": [
+                {
+                    "static_region": {
+                        "vbnv": "xilinx_u200_xdma_201830_2",
+                        "logic_uuid": "0x5d1211e8",
+                        "jtag_idcode": "0x14b37093",
+                        "fpga_name": "xcu200-fsgd2104-2-e"
+                    },
+                    "status": {
+                        "mig_calibrated": "true",
+                        "p2p_status": "disabled",
+                        "host_memory_status": "disabled"
+                    },
+                    "off_chip_board_info": {
+                        "ddr_size_bytes": "68719476736",
+                        "ddr_count": "4"
+                    },
+                    "controller": {
+                        "satellite_controller": {
+                            "version": "4.2.0",
+                            "expected_version": "4.2.0"
+                        },
+                        "card_mgmt_controller": {
+                            "version": "30.207.35",
+                            "serial_number": "(removed)",
+                            "oem_id": "N\/A"
+                        }
+                    },
+                    "macs": [
+                        {
+                            "address": "(removed)"
+                        },
+                        {
+                            "address": "(removed)"
+                        }
+                    ],
+                    "clocks": {
+                        "clocks": [
+                            {
+                                "id": "DATA_CLK",
+                                "description": "Data",
+                                "freq_mhz": "100"
+                            },
+                            {
+                                "id": "KERNEL_CLK",
+                                "description": "Kernel",
+                                "freq_mhz": "500"
+                            }
+                        ]
+                    },
+                    "config": {
+                        "p2p": {
+                            "bar": "256 MB",
+                            "exp_bar": "64 GB",
+                            "max_bar": "64 GB",
+                            "rbar": "256 MB"
+                        }
+                    }
+                }
+            ],
+            "dynamic_regions": [
+                {
+                    "id": "0",
+                    "xclbin_uuid": "84BE7BC1-5CAB-847E-A0DA-37116CCEA782",
+                    "compute_units": [
+                        {
+                            "name": "puf_quality:puf_quality_1",
+                            "base_address": "0x1c00000",
+                            "usage": "0",
+                            "type": "PL",
+                            "status": {
+                                "bit_mask": "0x0"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+

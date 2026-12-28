@@ -1,0 +1,17 @@
+{
+ "ff_24_40": {
+  "fraction_negative_slack": 0.0001,
+  "agree_tap1_slack_negative": 1.0,
+  "agree_tap1_slack_positive": 0.8523
+ },
+ "ff_8_12": {
+  "fraction_negative_slack": 0.3673,
+  "agree_tap1_slack_negative": 0.7024,
+  "agree_tap1_slack_positive": 0.8563
+ },
+ "ff_4_8": {
+  "fraction_negative_slack": 0.2778,
+  "agree_tap1_slack_negative": 0.7678,
+  "agree_tap1_slack_positive": 0.868
+ }
+}

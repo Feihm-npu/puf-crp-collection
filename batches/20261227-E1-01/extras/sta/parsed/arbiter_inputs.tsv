@@ -1,0 +1,157 @@
+core	corner	arbiter	input	path	net	load_slice	net_delay_ns	arrival_ns
+apuf_lane0	max	q_reg	C	cross_a	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.765	68.815
+apuf_lane0	max	q_reg	C	straight_bot	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.765	59.518
+apuf_lane0	max	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.765	76.696
+apuf_lane0	max	q_reg	D	cross_b	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	60.16
+apuf_lane0	max	q_reg	D	straight_top	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	68.335
+apuf_lane0	max	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	76.691
+apuf_lane0	min	q_reg	C	cross_a	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.261	23.773
+apuf_lane0	min	q_reg	C	straight_bot	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.261	20.993
+apuf_lane0	min	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[0].u_oi_core/bot_final	SLICE_X26Y36	0.261	18.494
+apuf_lane0	min	q_reg	D	cross_b	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	21.126
+apuf_lane0	min	q_reg	D	straight_top	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	23.543
+apuf_lane0	min	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[0].u_oi_core/top_final	SLICE_X26Y36	0.0	18.479
+apuf_lane1	max	q_reg	C	cross_a	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.765	64.357
+apuf_lane1	max	q_reg	C	straight_bot	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.765	58.292
+apuf_lane1	max	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.765	72.921
+apuf_lane1	max	q_reg	D	cross_b	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	61.581
+apuf_lane1	max	q_reg	D	straight_top	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	64.723
+apuf_lane1	max	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	72.622
+apuf_lane1	min	q_reg	C	cross_a	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.261	22.023
+apuf_lane1	min	q_reg	C	straight_bot	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.261	20.072
+apuf_lane1	min	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[1].u_oi_core/bot_final	SLICE_X28Y36	0.261	18.084
+apuf_lane1	min	q_reg	D	cross_b	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	21.109
+apuf_lane1	min	q_reg	D	straight_top	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	22.259
+apuf_lane1	min	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[1].u_oi_core/top_final	SLICE_X28Y36	0.0	17.959
+apuf_lane2	max	q_reg	C	cross_a	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.527	60.177
+apuf_lane2	max	q_reg	C	straight_bot	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.527	59.808
+apuf_lane2	max	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.527	73.93
+apuf_lane2	max	q_reg	D	cross_b	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	64.254
+apuf_lane2	max	q_reg	D	straight_top	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	65.829
+apuf_lane2	max	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	73.509
+apuf_lane2	min	q_reg	C	cross_a	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.194	20.78
+apuf_lane2	min	q_reg	C	straight_bot	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.194	20.565
+apuf_lane2	min	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[2].u_oi_core/bot_final	SLICE_X24Y35	0.194	17.863
+apuf_lane2	min	q_reg	D	cross_b	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	21.979
+apuf_lane2	min	q_reg	D	straight_top	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	22.465
+apuf_lane2	min	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[2].u_oi_core/top_final	SLICE_X24Y35	0.0	17.711
+apuf_lane3	max	q_reg	C	cross_a	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.575	62.412
+apuf_lane3	max	q_reg	C	straight_bot	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.575	61.213
+apuf_lane3	max	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.575	76.467
+apuf_lane3	max	q_reg	D	cross_b	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	62.959
+apuf_lane3	max	q_reg	D	straight_top	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	63.018
+apuf_lane3	max	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	76.279
+apuf_lane3	min	q_reg	C	cross_a	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.2	21.439
+apuf_lane3	min	q_reg	C	straight_bot	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.2	21.116
+apuf_lane3	min	q_reg	C	worst (path chosen by the tool)	g_oi_apuf[3].u_oi_core/bot_final	SLICE_X28Y37	0.2	17.028
+apuf_lane3	min	q_reg	D	cross_b	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	21.576
+apuf_lane3	min	q_reg	D	straight_top	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	21.751
+apuf_lane3	min	q_reg	D	worst (path chosen by the tool)	g_oi_apuf[3].u_oi_core/top_final	SLICE_X28Y37	0.0	16.956
+apuf_shared	max	q_reg	C	cross_a	u_core/bot_final	SLICE_X17Y32	0.547	35.969
+apuf_shared	max	q_reg	C	straight_bot	u_core/bot_final	SLICE_X17Y32	0.547	38.111
+apuf_shared	max	q_reg	C	worst (path chosen by the tool)	u_core/bot_final	SLICE_X17Y32	0.547	41.128
+apuf_shared	max	q_reg	D	cross_b	u_core/top_final	SLICE_X17Y32	0.623	34.976
+apuf_shared	max	q_reg	D	straight_top	u_core/top_final	SLICE_X17Y32	0.623	38.188
+apuf_shared	max	q_reg	D	worst (path chosen by the tool)	u_core/top_final	SLICE_X17Y32	0.623	41.096
+apuf_shared	min	q_reg	C	cross_a	u_core/bot_final	SLICE_X17Y32	0.196	12.786
+apuf_shared	min	q_reg	C	straight_bot	u_core/bot_final	SLICE_X17Y32	0.196	13.514
+apuf_shared	min	q_reg	C	worst (path chosen by the tool)	u_core/bot_final	SLICE_X17Y32	0.196	11.443
+apuf_shared	min	q_reg	D	cross_b	u_core/top_final	SLICE_X17Y32	0.226	12.669
+apuf_shared	min	q_reg	D	straight_top	u_core/top_final	SLICE_X17Y32	0.226	13.519
+apuf_shared	min	q_reg	D	worst (path chosen by the tool)	u_core/top_final	SLICE_X17Y32	0.226	11.432
+ff_lane0	max	final_q_reg	C	cross_a	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.604	65.655
+ff_lane0	max	final_q_reg	C	straight_bot	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.604	67.96
+ff_lane0	max	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.604	76.868
+ff_lane0	max	final_q_reg	D	cross_b	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	64.251
+ff_lane0	max	final_q_reg	D	straight_top	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	66.409
+ff_lane0	max	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	76.331
+ff_lane0	max	feed_q_reg	C	cross_a	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.413	22.048
+ff_lane0	max	feed_q_reg	C	straight_bot	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.413	21.606
+ff_lane0	max	feed_q_reg	C	worst_C	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.413	23.361
+ff_lane0	max	feed_q_reg	D	cross_b	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.644	20.218
+ff_lane0	max	feed_q_reg	D	straight_top	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.644	21.26
+ff_lane0	max	feed_q_reg	D	worst_D	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.644	23.412
+ff_lane0	min	final_q_reg	C	cross_a	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.224	22.779
+ff_lane0	min	final_q_reg	C	straight_bot	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.224	23.465
+ff_lane0	min	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[0].u_ff_core/bot_p[64]	SLICE_X26Y35	0.224	19.787
+ff_lane0	min	final_q_reg	D	cross_b	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	22.302
+ff_lane0	min	final_q_reg	D	straight_top	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	23.158
+ff_lane0	min	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[0].u_ff_core/top_p[64]	SLICE_X26Y35	0.0	19.513
+ff_lane0	min	feed_q_reg	C	cross_a	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.167	7.767
+ff_lane0	min	feed_q_reg	C	straight_bot	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.167	7.645
+ff_lane0	min	feed_q_reg	C	worst_C	g_ff_apuf[0].u_ff_core/bot_p[16]	SLICE_X17Y24	0.167	6.659
+ff_lane0	min	feed_q_reg	D	cross_b	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.544	16.979
+ff_lane0	min	feed_q_reg	D	straight_top	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.544	17.839
+ff_lane0	min	feed_q_reg	D	worst_D	g_ff_apuf[0].u_ff_core/top_p[16]	SLICE_X17Y24	0.544	15.797
+ff_lane1	max	final_q_reg	C	cross_a	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.776	61.406
+ff_lane1	max	final_q_reg	C	straight_bot	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.776	60.904
+ff_lane1	max	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.776	75.793
+ff_lane1	max	final_q_reg	D	cross_b	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	67.564
+ff_lane1	max	final_q_reg	D	straight_top	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	64.404
+ff_lane1	max	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	75.512
+ff_lane1	max	feed_q_reg	C	cross_a	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.828	20.248
+ff_lane1	max	feed_q_reg	C	straight_bot	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.828	19.158
+ff_lane1	max	feed_q_reg	C	worst_C	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.828	24.524
+ff_lane1	max	feed_q_reg	D	cross_b	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.769	22.324
+ff_lane1	max	feed_q_reg	D	straight_top	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.769	21.411
+ff_lane1	max	feed_q_reg	D	worst_D	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.769	24.447
+ff_lane1	min	final_q_reg	C	cross_a	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.287	21.682
+ff_lane1	min	final_q_reg	C	straight_bot	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.287	21.574
+ff_lane1	min	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[1].u_ff_core/bot_p[64]	SLICE_X26Y33	0.287	18.868
+ff_lane1	min	final_q_reg	D	cross_b	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	23.614
+ff_lane1	min	final_q_reg	D	straight_top	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	22.747
+ff_lane1	min	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[1].u_ff_core/top_p[64]	SLICE_X26Y33	0.0	18.503
+ff_lane1	min	feed_q_reg	C	cross_a	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.415	7.168
+ff_lane1	min	feed_q_reg	C	straight_bot	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.415	6.83
+ff_lane1	min	feed_q_reg	C	worst_C	g_ff_apuf[1].u_ff_core/bot_p[16]	SLICE_X14Y22	0.415	6.376
+ff_lane1	min	feed_q_reg	D	cross_b	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.673	18.643
+ff_lane1	min	feed_q_reg	D	straight_top	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.673	17.824
+ff_lane1	min	feed_q_reg	D	worst_D	g_ff_apuf[1].u_ff_core/top_p[16]	SLICE_X14Y22	0.673	14.698
+ff_lane2	max	final_q_reg	C	cross_a	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.579	63.125
+ff_lane2	max	final_q_reg	C	straight_bot	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.579	61.246
+ff_lane2	max	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.579	74.068
+ff_lane2	max	final_q_reg	D	cross_b	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	62.794
+ff_lane2	max	final_q_reg	D	straight_top	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	65.431
+ff_lane2	max	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	73.459
+ff_lane2	max	feed_q_reg	C	cross_a	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.761	20.775
+ff_lane2	max	feed_q_reg	C	straight_bot	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.761	19.287
+ff_lane2	max	feed_q_reg	C	worst_C	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.761	23.945
+ff_lane2	max	feed_q_reg	D	cross_b	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.495	21.03
+ff_lane2	max	feed_q_reg	D	straight_top	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.495	20.891
+ff_lane2	max	feed_q_reg	D	worst_D	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.495	23.822
+ff_lane2	min	final_q_reg	C	cross_a	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.204	21.968
+ff_lane2	min	final_q_reg	C	straight_bot	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.204	21.286
+ff_lane2	min	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[2].u_ff_core/bot_p[64]	SLICE_X23Y31	0.204	18.681
+ff_lane2	min	final_q_reg	D	cross_b	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	21.792
+ff_lane2	min	final_q_reg	D	straight_top	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	22.777
+ff_lane2	min	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[2].u_ff_core/top_p[64]	SLICE_X23Y31	0.0	18.519
+ff_lane2	min	feed_q_reg	C	cross_a	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.381	7.319
+ff_lane2	min	feed_q_reg	C	straight_bot	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.381	6.797
+ff_lane2	min	feed_q_reg	C	worst_C	g_ff_apuf[2].u_ff_core/bot_p[16]	SLICE_X14Y21	0.381	6.023
+ff_lane2	min	feed_q_reg	D	cross_b	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.418	17.475
+ff_lane2	min	feed_q_reg	D	straight_top	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.418	17.469
+ff_lane2	min	feed_q_reg	D	worst_D	g_ff_apuf[2].u_ff_core/top_p[16]	SLICE_X14Y21	0.418	14.299
+ff_lane3	max	final_q_reg	C	cross_a	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.604	61.44
+ff_lane3	max	final_q_reg	C	straight_bot	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.604	60.37
+ff_lane3	max	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.604	76.627
+ff_lane3	max	final_q_reg	D	cross_b	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	65.84
+ff_lane3	max	final_q_reg	D	straight_top	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	67.608
+ff_lane3	max	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	76.311
+ff_lane3	max	feed_q_reg	C	cross_a	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.744	21.038
+ff_lane3	max	feed_q_reg	C	straight_bot	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.744	20.58
+ff_lane3	max	feed_q_reg	C	worst_C	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.744	24.486
+ff_lane3	max	feed_q_reg	D	cross_b	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.356	21.457
+ff_lane3	max	feed_q_reg	D	straight_top	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.356	22.38
+ff_lane3	max	feed_q_reg	D	worst_D	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.356	24.45
+ff_lane3	min	final_q_reg	C	cross_a	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.224	21.526
+ff_lane3	min	final_q_reg	C	straight_bot	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.224	21.064
+ff_lane3	min	final_q_reg	C	worst (path chosen by the tool)	g_ff_apuf[3].u_ff_core/bot_p[64]	SLICE_X26Y34	0.224	18.178
+ff_lane3	min	final_q_reg	D	cross_b	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	22.715
+ff_lane3	min	final_q_reg	D	straight_top	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	23.429
+ff_lane3	min	final_q_reg	D	worst (path chosen by the tool)	g_ff_apuf[3].u_ff_core/top_p[64]	SLICE_X26Y34	0.0	17.88
+ff_lane3	min	feed_q_reg	C	cross_a	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.301	7.451
+ff_lane3	min	feed_q_reg	C	straight_bot	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.301	7.258
+ff_lane3	min	feed_q_reg	C	worst_C	g_ff_apuf[3].u_ff_core/bot_p[16]	SLICE_X14Y20	0.301	6.708
+ff_lane3	min	feed_q_reg	D	cross_b	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.302	17.834
+ff_lane3	min	feed_q_reg	D	straight_top	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.302	18.581
+ff_lane3	min	feed_q_reg	D	worst_D	g_ff_apuf[3].u_ff_core/top_p[16]	SLICE_X14Y20	0.302	14.957
