@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "batch_id": "20261228-E2-01",
+  "experiment": "E2",
+  "synthetic": false,
+  "supersedes": null,
+  "date_measured": "2026-12-28",
+  "repeats": 11,
+  "hardware": {
+    "board_id": "U200",
+    "fpga_part": "xcu200-fsgd2104-2-e",
+    "board_model": "Xilinx Alveo U200",
+    "arbiter_circuit": "D flip-flop arbiter, rail 0 (upper) on D, rail 1 (lower) on CLK, output 1 when rail 0 arrives first. The tap and final arbiters use the same cells and relative routes. Each rail passes one buffer LUT and two LUT6 delay selectors before the flip-flop. Their static codes offset the fixed delay difference between the D and CLK pins and are the same at all placements.",
+    "toolchain": "Vivado and Vitis 2020.2, XRT 2.19.194",
+    "rtl_commit": "RTL source SHA-256 d34938abaf8dd635c032d3e66f3554d2607651fa61db54452d5511c3bf1c5341",
+    "clock_mhz": 100,
+    "notes": "Each stage has six LUT2 cells in two CLEL_R slices of one column. A rail passes a straight or a cross gate, chosen by the select, and then the OR LUT of its new rail, so only one input of each LUT changes during a race. The lower rail is the upper rail moved up by three rows, so the straight paths have the same cells, pins and relative routes. Both rails skip two rows before stages 27 and 56 to cross a clock row together. All race nets use FIXED_ROUTE with identical relative routes at every placement. One launch register starts both rails. Trim word ef7f7f4d6d6 was chosen from the mean over placements on random challenges, see extras/trim.json. All modes share the physical chain. The 16-stage mode reads the arbiter after stage 15. FF uses two launches: the first captures the tap, then the controller replaces the driven stage select with the registered value before the second launch. Hardware ID 0x50554605. Timing register 0x00100b40 encodes 16 settling cycles, 11 repeats and 64 placements."
+  },
+  "conditions": {
+    "temperature_c": 51.0,
+    "supply_voltage_v": 0.851,
+    "warmup_minutes": 11.0,
+    "notes": "temperature_c is the FPGA die temperature, 51 degC before and 51 degC after the capture in the XRT telemetry. The card stood at room temperature, which was not measured. supply_voltage_v is VCCINT. Each placement's 11 repeats are consecutive within each challenge. Timestamps use host UTC."
+  },
+  "designs": [
+    {
+      "design_id": "apuf_k64",
+      "type": "apuf",
+      "k": 64,
+      "challenge_file": "challenges/E2_k64_n100000.csv.gz",
+      "challenge_file_sha256": "a6221bee4e1ab5bc3ba8df3871d0b3218135fd5ed8af0144a573945b3d08e524",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "conventions_confirmed_against_rtl": true,
+      "notes": ""
+    },
+    {
+      "design_id": "apuf_k16",
+      "type": "apuf",
+      "k": 16,
+      "challenge_file": "challenges/E2_k16_all65536.csv.gz",
+      "challenge_file_sha256": "8541e6bf5b03ac1b17b32fce31b5408917d39586c6bbed370c6eb66d60c0195e",
+      "bit_to_stage": "identity",
+      "bit_one_means": "cross",
+      "conventions_confirmed_against_rtl": true,
+      "notes": ""
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "U200-P00",
+      "board_id": "U200",
+      "placement": "SLICE_X167Y92:SLICE_X167Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P01",
+      "board_id": "U200",
+      "placement": "SLICE_X164Y92:SLICE_X164Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P02",
+      "board_id": "U200",
+      "placement": "SLICE_X162Y92:SLICE_X162Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P03",
+      "board_id": "U200",
+      "placement": "SLICE_X160Y92:SLICE_X160Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P04",
+      "board_id": "U200",
+      "placement": "SLICE_X159Y92:SLICE_X159Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P05",
+      "board_id": "U200",
+      "placement": "SLICE_X157Y92:SLICE_X157Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P06",
+      "board_id": "U200",
+      "placement": "SLICE_X155Y92:SLICE_X155Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P07",
+      "board_id": "U200",
+      "placement": "SLICE_X154Y92:SLICE_X154Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P08",
+      "board_id": "U200",
+      "placement": "SLICE_X151Y92:SLICE_X151Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P09",
+      "board_id": "U200",
+      "placement": "SLICE_X149Y92:SLICE_X149Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P10",
+      "board_id": "U200",
+      "placement": "SLICE_X147Y92:SLICE_X147Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P11",
+      "board_id": "U200",
+      "placement": "SLICE_X145Y92:SLICE_X145Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P12",
+      "board_id": "U200",
+      "placement": "SLICE_X143Y92:SLICE_X143Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P13",
+      "board_id": "U200",
+      "placement": "SLICE_X140Y92:SLICE_X140Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P14",
+      "board_id": "U200",
+      "placement": "SLICE_X139Y92:SLICE_X139Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P15",
+      "board_id": "U200",
+      "placement": "SLICE_X136Y92:SLICE_X136Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P16",
+      "board_id": "U200",
+      "placement": "SLICE_X134Y92:SLICE_X134Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P17",
+      "board_id": "U200",
+      "placement": "SLICE_X132Y92:SLICE_X132Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P18",
+      "board_id": "U200",
+      "placement": "SLICE_X130Y92:SLICE_X130Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P19",
+      "board_id": "U200",
+      "placement": "SLICE_X128Y92:SLICE_X128Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P20",
+      "board_id": "U200",
+      "placement": "SLICE_X126Y92:SLICE_X126Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P21",
+      "board_id": "U200",
+      "placement": "SLICE_X124Y92:SLICE_X124Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P22",
+      "board_id": "U200",
+      "placement": "SLICE_X122Y92:SLICE_X122Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P23",
+      "board_id": "U200",
+      "placement": "SLICE_X120Y92:SLICE_X120Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P24",
+      "board_id": "U200",
+      "placement": "SLICE_X118Y92:SLICE_X118Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P25",
+      "board_id": "U200",
+      "placement": "SLICE_X115Y92:SLICE_X115Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P26",
+      "board_id": "U200",
+      "placement": "SLICE_X114Y92:SLICE_X114Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P27",
+      "board_id": "U200",
+      "placement": "SLICE_X112Y92:SLICE_X112Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P28",
+      "board_id": "U200",
+      "placement": "SLICE_X111Y92:SLICE_X111Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P29",
+      "board_id": "U200",
+      "placement": "SLICE_X109Y92:SLICE_X109Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P30",
+      "board_id": "U200",
+      "placement": "SLICE_X106Y92:SLICE_X106Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P31",
+      "board_id": "U200",
+      "placement": "SLICE_X105Y92:SLICE_X105Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P32",
+      "board_id": "U200",
+      "placement": "SLICE_X103Y92:SLICE_X103Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P33",
+      "board_id": "U200",
+      "placement": "SLICE_X101Y92:SLICE_X101Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P34",
+      "board_id": "U200",
+      "placement": "SLICE_X98Y92:SLICE_X98Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P35",
+      "board_id": "U200",
+      "placement": "SLICE_X96Y92:SLICE_X96Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P36",
+      "board_id": "U200",
+      "placement": "SLICE_X94Y92:SLICE_X94Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P37",
+      "board_id": "U200",
+      "placement": "SLICE_X91Y92:SLICE_X91Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P38",
+      "board_id": "U200",
+      "placement": "SLICE_X89Y92:SLICE_X89Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P39",
+      "board_id": "U200",
+      "placement": "SLICE_X52Y92:SLICE_X52Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P40",
+      "board_id": "U200",
+      "placement": "SLICE_X49Y92:SLICE_X49Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P41",
+      "board_id": "U200",
+      "placement": "SLICE_X48Y92:SLICE_X48Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P42",
+      "board_id": "U200",
+      "placement": "SLICE_X46Y92:SLICE_X46Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P43",
+      "board_id": "U200",
+      "placement": "SLICE_X44Y92:SLICE_X44Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P44",
+      "board_id": "U200",
+      "placement": "SLICE_X41Y92:SLICE_X41Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P45",
+      "board_id": "U200",
+      "placement": "SLICE_X39Y92:SLICE_X39Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P46",
+      "board_id": "U200",
+      "placement": "SLICE_X37Y92:SLICE_X37Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P47",
+      "board_id": "U200",
+      "placement": "SLICE_X34Y92:SLICE_X34Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P48",
+      "board_id": "U200",
+      "placement": "SLICE_X32Y92:SLICE_X32Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P49",
+      "board_id": "U200",
+      "placement": "SLICE_X29Y92:SLICE_X29Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P50",
+      "board_id": "U200",
+      "placement": "SLICE_X28Y92:SLICE_X28Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P51",
+      "board_id": "U200",
+      "placement": "SLICE_X26Y92:SLICE_X26Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P52",
+      "board_id": "U200",
+      "placement": "SLICE_X23Y92:SLICE_X23Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P53",
+      "board_id": "U200",
+      "placement": "SLICE_X20Y92:SLICE_X20Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P54",
+      "board_id": "U200",
+      "placement": "SLICE_X18Y92:SLICE_X18Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P55",
+      "board_id": "U200",
+      "placement": "SLICE_X15Y92:SLICE_X15Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P56",
+      "board_id": "U200",
+      "placement": "SLICE_X14Y92:SLICE_X14Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P57",
+      "board_id": "U200",
+      "placement": "SLICE_X12Y92:SLICE_X12Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P58",
+      "board_id": "U200",
+      "placement": "SLICE_X10Y92:SLICE_X10Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P59",
+      "board_id": "U200",
+      "placement": "SLICE_X9Y92:SLICE_X9Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P60",
+      "board_id": "U200",
+      "placement": "SLICE_X7Y92:SLICE_X7Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P61",
+      "board_id": "U200",
+      "placement": "SLICE_X5Y92:SLICE_X5Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P62",
+      "board_id": "U200",
+      "placement": "SLICE_X3Y92:SLICE_X3Y227",
+      "notes": ""
+    },
+    {
+      "device_id": "U200-P63",
+      "board_id": "U200",
+      "placement": "SLICE_X0Y92:SLICE_X0Y227",
+      "notes": ""
+    }
+  ],
+  "missing": []
+}
