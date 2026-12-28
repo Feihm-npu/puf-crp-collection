@@ -1,0 +1,7 @@
+{
+  "device": "0000:44:00.1",
+  "shell": "xilinx_u200_xdma_201830_2",
+  "image_sha256": "0bbe7353498fba38354cc4fd9b77f7eadbb84da24de6fd4a7d03b0908da50769",
+  "collector_sha256": "1853d9b4ad46aee2e743e678b38f54604dd80dead6e023e629047dda4fd89f01",
+  "warmup_basis": "previous telemetry"
+}
